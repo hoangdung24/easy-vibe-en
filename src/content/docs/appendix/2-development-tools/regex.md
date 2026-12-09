@@ -23,8 +23,6 @@ Imagine these scenarios:
 
 👇 Try it out: Enter a regular expression and see matching results in real time.
 
-<RegexDemo />
-
 :::tip
 Regular expressions = **using special symbols to describe "what kind of text you want to find."** `\d` represents digits, `+` represents one or more, so `\d+` means "one or more digits."
 :::
@@ -129,6 +127,7 @@ text.replace(/\d{4}(?=\d{4}$)/, '****')
 ### Python
 
 ```python
+import re
 
 text = 'Price is 99 yuan, discount 20 yuan'
 numbers = re.findall(r'\d+', text)

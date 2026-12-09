@@ -104,12 +104,33 @@ function convertNavGrid(md) {
 	});
 }
 
+// <TabItem label="X">content</TabItem> -> "#### X\n\ncontent"; drop <Tabs> wrapper.
+function convertTabs(md) {
+	md = md.replace(/<TabItem\s+label="([^"]*)">([\s\S]*?)<\/TabItem>/g, (m, label, body) => `#### ${label}\n\n${body.replace(/^\s+|\s+$/g, '')}\n`);
+	md = md.replace(/<\/?Tabs\s*>/g, '');
+	return md;
+}
+
+// <ClientOnly><StepBar :items="[{ title: 'A', description: 'B' }, ...]" /></ClientOnly>
+// becomes an ordered list of steps.
+function convertStepBar(md) {
+	return md.replace(/<ClientOnly>\s*<StepBar[\s\S]*?\/>\s*<\/ClientOnly>/g, (block) => {
+		const items = [...block.matchAll(/title:\s*'([^']*)',\s*description:\s*'([^']*)'/g)];
+		if (!items.length) return '';
+		return `${items.map(([, t, d]) => `1. **${t}** — ${d}`).join('\n')}\n`;
+	});
+}
+
 // Remove any leftover standalone JSX/Vue components that we cannot render.
 function stripUnknownComponents(md) {
 	return md
 		.replace(/^\s*import\s[^\n]*\n/gm, '')
-		.replace(/<(ChapterIntroduction|ArticleGrid|ArticleCard|CategoryIndex|LearningPathCompact|StageAssignmentCard|ProductJourney|PageSlidesButton|ReadingProgress|GitHubStars|HomeFeatures)\b[\s\S]*?\/>\s*/g, '')
-		.replace(/<(ChapterIntroduction|ArticleGrid|ArticleCard|CategoryIndex|LearningPathCompact|StageAssignmentCard|ProductJourney)\b[^>]*>[\s\S]*?<\/\1>\s*/g, '');
+		// Self-closing custom components with a capitalized name -> drop.
+		.replace(/<[A-Z][A-Za-z0-9]*\b[^>]*\/>\s*/g, '')
+		// Paired custom components we cannot render -> keep inner content only.
+		.replace(/<\/?ClientOnly\s*>/g, '')
+		.replace(/<(ChapterIntroduction|ArticleGrid|ArticleCard|CategoryIndex|LearningPathCompact|StageAssignmentCard|ProductJourney|Tabs|TabItem)\b[^>]*>/g, '')
+		.replace(/<\/(ChapterIntroduction|ArticleGrid|ArticleCard|CategoryIndex|LearningPathCompact|StageAssignmentCard|ProductJourney|Tabs|TabItem)\s*>/g, '');
 }
 
 // Rewrite image/link paths and record assets to copy.
@@ -151,13 +172,25 @@ function ensureFrontmatter(md, slug) {
 	return `---\n${lines.join('\n')}\n---\n\n${body.replace(/^\s*\n/, '')}`;
 }
 
+// Apply `fn` only to the prose parts of the document, leaving fenced code
+// blocks untouched. Code blocks can legitimately contain JSX-like tags.
+function mapProse(md, fn) {
+	const parts = md.split(/(^```[\s\S]*?^```\s*$|^~~~[\s\S]*?^~~~\s*$)/m);
+	return parts
+		.map((part, i) => (i % 2 === 1 ? part : fn(part)))
+		.join('');
+}
+
 function convert(srcAbs) {
 	const slug = slugPath(srcAbs);
 	let md = fs.readFileSync(srcAbs, 'utf8');
 	md = stripScriptBlocks(md);
 	md = stripRelatedArticles(md);
-	md = convertNavGrid(md);
-	md = stripUnknownComponents(md);
+	// Component conversions run on prose only, so tags inside code samples stay.
+	md = mapProse(md, (s) => convertNavGrid(s));
+	md = mapProse(md, (s) => convertStepBar(s));
+	md = mapProse(md, (s) => convertTabs(s));
+	md = mapProse(md, (s) => stripUnknownComponents(s));
 	md = convertContainers(md);
 	md = rewritePaths(md, slug);
 	md = ensureFrontmatter(md, slug);

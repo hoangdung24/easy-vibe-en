@@ -121,8 +121,6 @@ let isStudent: boolean = true
 
 👇 **Try it yourself**: Add type annotations to variables
 
-<TypeAnnotationDemo />
-
 :::note
 TypeScript can automatically infer types based on assignment:
 
@@ -237,8 +235,6 @@ const user2: User = {
 ```
 
 👇 **Try it yourself**: Create objects that conform to an interface definition
-
-<InterfaceDemo />
 
 :::note
 ```typescript
@@ -444,8 +440,6 @@ const str2 = identity("hello")  // inferred as string
 
 👇 **Try it yourself**: Use generics to handle different types of data
 
-<GenericDemo />
-
 ### 5.2 Generic Constraints
 
 Restrict generics to meet certain conditions:
@@ -540,8 +534,6 @@ function add(a: number, b: number) {
 ```
 
 👇 **Try it yourself**: Observe how TypeScript infers types
-
-<TypeInferenceDemo />
 
 ### 6.2 When to Use Explicit Type Annotations
 

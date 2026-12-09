@@ -4,8 +4,6 @@ title: "Principles of Authentication and Authorization"
 
 > 💡 **Learning Guide**: This chapter takes you deep into the "access control system" of backend architecture — authentication and authorization. We'll start from the most basic "who are you" and progressively master modern authentication schemes like Session, JWT, OAuth 2.0, and more.
 
-<AuthEvolutionDemo />
-
 ## 0. Introduction: The System's "Gatekeeper"
 
 Why does WeChat still know who you are when you close and reopen the app?
@@ -27,13 +25,9 @@ There's only one reason: **to protect resources**.
 - **Permission Control**: An admin can delete users; a regular user cannot.
 - **Abuse Prevention**: Prevents malicious API calls and brute-forcing of endpoints.
 
-<AuthBasicsDemo />
-
 ### 0.2 Interactive Demo: Login Flow
 
 Let's understand how authentication and authorization work through a real login demonstration.
-
-<AuthInteractiveLoginDemo />
 
 **Key Point**: Authentication is the first line of defense — every sensitive operation must first verify identity.
 
@@ -65,8 +59,6 @@ User Request → Authentication (Who are you?) → Authorization (Can you do thi
           Verify identity                   Check permissions
           (Is the Token valid?)             (Does the user have delete permission?)
 ```
-
-<AuthNvsAuthZDemo />
 
 **Key Point**: Authenticate first, then authorize. Only after confirming "who you are" can you determine "what you can do."
 
@@ -146,8 +138,6 @@ def get_users():
     users = db.get_all_users()
     return {"users": users}
 ```
-
-<SessionCookieDemo />
 
 **Pros**:
 
@@ -235,8 +225,6 @@ def get_users():
     return {"users": users}
 ```
 
-<JWTWorkflowDemo />
-
 **Pros**:
 
 - **Stateless**: No Session storage on the server; easy to scale horizontally.
@@ -251,8 +239,6 @@ def get_users():
 - **Large Token size**: Must be sent with every request — several hundred bytes.
 
 **Verdict**: The standard approach for modern web and mobile applications.
-
-<SessionVsJWTDemo />
 
 ---
 
@@ -307,8 +293,6 @@ The most secure mode — suitable for servers with a backend.
      openid=OPENID
    → Returns: { "nickname": "Zhang San", "headimgurl": "..." }
 ```
-
-<OAuth2FlowDemo />
 
 **Code Example**:
 
@@ -392,8 +376,6 @@ def wechat_callback():
 | **Resource Owner Password**            | Highly trusted apps (e.g., official app) | ⭐⭐               |
 | **Client Credentials**                 | Server-to-server communication (no user) | ⭐⭐⭐⭐            |
 
-<OAuth2ModesDemo />
-
 ---
 
 ## 4. In Practice: Designing a Complete Authentication System
@@ -476,12 +458,12 @@ CREATE TABLE token_blacklist (
 );
 ```
 
-<AuthDatabaseDemo />
-
 ### 4.4 Code Implementation
 
 ```python
 # auth_service.py
+import bcrypt
+import jwt
 from datetime import datetime, timedelta
 
 SECRET_KEY = "your-secret-key-here"  # Use an environment variable in production
@@ -656,8 +638,6 @@ def refresh_token():
         return {"error": str(e)}, 401
 ```
 
-<CompleteAuthSystemDemo />
-
 ---
 
 ## 5. Security Best Practices
@@ -679,6 +659,7 @@ db.save_password(username, hash)
 
 ```python
 # bcrypt (adaptive hashing; slow hashing prevents brute-force attacks)
+import bcrypt
 
 password_hash = bcrypt.hashpw(
     password.encode('utf-8'),
@@ -696,8 +677,6 @@ if bcrypt.checkpw(password.encode('utf-8'), password_hash):
 - **Adaptive**: You can adjust the rounds to strengthen it as hardware improves.
 - **Salted**: Includes a built-in random salt to prevent rainbow table attacks.
 
-<PasswordHashingDemo />
-
 ### 5.2 Brute-Force Prevention
 
 - **Rate Limiting**: The same IP / username can only attempt 5 times per minute.
@@ -706,6 +685,7 @@ if bcrypt.checkpw(password.encode('utf-8'), password_hash):
 
 ```python
 from functools import lru_cache
+import time
 
 @lru_cache(maxsize=10000)
 def get_login_attempts(identifier: str) -> tuple:
@@ -801,8 +781,6 @@ app.config.update(
 3.  **Use JWT (no Cookies)**:
     - JWT is stored in `localStorage` and is not automatically attached to requests — naturally immune to CSRF.
 
-<CSRFDefenseDemo />
-
 ### 5.4 XSS Prevention (Cross-Site Scripting)
 
 **Attack Scenario**:
@@ -819,6 +797,7 @@ If the website renders this content directly, other users' Cookies will be stole
     - Convert `<` to `&lt;` and `>` to `&gt;`.
 
 ```python
+import html
 
 def render_comment(comment):
     # Escape HTML
@@ -841,8 +820,6 @@ app.config.update(
     SESSION_COOKIE_HTTPONLY=True
 )
 ```
-
-<XSSDefenseDemo />
 
 ---
 

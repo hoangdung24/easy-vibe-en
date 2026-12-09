@@ -806,6 +806,7 @@ For quick demos and switching between different Supabase projects, the homepage 
 After clicking "Save," this information is used to dynamically create a Supabase client instance, as shown in the code below:
 
 ```JavaScript
+import { createClient, type SupabaseClient } from '@supabase/supabase-js';
 
 // Optional client factory for demos: returns null when env is not set.
 export function maybeCreateBrowserClient(): SupabaseClient | null {
@@ -1339,6 +1340,8 @@ Refer to the code in `project-burger-shop-edge-function-5/scripts/llm-chat.ts`. 
 
 ```typescript
 // scripts/llm-chat.ts
+import "jsr:@supabase/functions-js/edge-runtime.d.ts";
+import { OpenAI } from "npm:openai";
 
 const OPENAI_API_KEY = Deno.env.get("OPENAI_API_KEY");
 

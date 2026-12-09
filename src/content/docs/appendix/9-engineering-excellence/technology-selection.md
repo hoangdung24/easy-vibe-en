@@ -32,8 +32,6 @@ Technology selection is not about "which technology is best" — it's about "whi
 :::
 Use the interactive component below to explore the landscape of the current technology ecosystem:
 
-<TechRadarDemo />
-
 ---
 
 ## 1. Selection Dimensions
@@ -70,8 +68,6 @@ Analysis:
 When multiple options are hard to judge by intuition alone, use a decision matrix for quantitative comparison.
 
 Use the interactive component below to experience the decision matrix method:
-
-<DecisionMatrixDemo />
 
 ### 2.1 How to Use a Decision Matrix
 

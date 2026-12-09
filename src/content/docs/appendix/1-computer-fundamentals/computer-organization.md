@@ -28,8 +28,6 @@ After completing this chapter, you will gain:
 
 In the previous chapter "From Transistors to CPU," we understood how the CPU works internally — from fetch, decode, execute to write-back. But the CPU itself is just an execution unit. To make a computer truly "usable," a series of peripheral components must work together.
 
-<CpuArchitectureDemo />
-
 :::tip
 - **Layer 1: CPU Core**
   Responsible for instruction execution, including the control unit (issuing control signals) and the arithmetic unit (performing arithmetic and logic operations)
@@ -64,8 +62,6 @@ This means:
 ### 1.2 Five Major Components
 
 The Von Neumann architecture divides a computer into five core components:
-
-<RegisterDemo />
 
 | Component | English | Function | Main Composition |
 |------|------|------|---------|
@@ -112,8 +108,6 @@ The answer is the **Instruction Set Architecture (ISA)**. If the CPU is a servic
 
 First, let's establish a holistic understanding: the code you write in an editor and what the CPU actually executes are separated by several layers of translation.
 
-<CodeToInstructionDemo />
-
 This translation chain is key to understanding instruction sets:
 
 | Layer | Content | Who Can Understand It |
@@ -148,8 +142,6 @@ Instruction:  ADD  R3, R1, R2
 
 Based on the number of operands, instruction formats range from simple to complex in four types:
 
-<InstructionFormatDemo />
-
 | Format | Structure | Example | Use Case |
 |------|------|------|---------|
 | Zero-address | Opcode only | `RET` (return) | Stack machines; operands implicit at stack top |
@@ -173,8 +165,6 @@ Using a real-life analogy of "finding someone":
 | **Direct addressing** | Know the address, go directly to the door | `MOV R1, [0x1000]` | Memory address is written in the instruction |
 | **Indirect addressing** | Ask the front desk "which room is Zhang San in?" | `MOV R1, [R2]` | The register contains an address; requires one extra lookup |
 | **Indexed addressing** | "Building 3 + Floor 5" to calculate the room | `MOV R1, [R2+10]` | Base address + offset; used for array access |
-
-<AddressingModeDemo />
 
 :::tip
 Different scenarios require different "find data" strategies:
@@ -209,8 +199,6 @@ There is a fundamental divide in instruction set design: **should each instructi
 
 This divide created two camps that directly affect every device you use today:
 
-<CISCvsRISCDemo />
-
 An analogy to understand this:
 - **CISC is like a Swiss Army knife**: One tool integrates scissors, a bottle opener, a screwdriver... lots of functions but each one may not be the best
 - **RISC is like a professional tool set**: Each tool does only one thing, but does it fast and well
@@ -235,8 +223,6 @@ An analogy to understand this:
 
 The control unit is the "brain" of the CPU, responsible for coordinating all components to work according to instruction requirements:
 
-<ControllerDemo />
-
 | Component | Function |
 |------|------|
 | **Program Counter (PC)** | Stores the address of the next instruction |
@@ -244,8 +230,6 @@ The control unit is the "brain" of the CPU, responsible for coordinating all com
 | **Instruction Decoder** | Parses the instruction's opcode and operands |
 | **Timing Generator** | Generates clock beat signals to control component timing |
 | **Micro-operation Sequence Generator** | Generates the series of control signals needed to execute instructions |
-
-<PSWFlagDemo />
 
 ### 3.2 Instruction Cycle
 
@@ -286,8 +270,6 @@ The CPU executes an instruction through a complete **instruction cycle**, typica
 
 A computer's storage devices form a pyramid structure:
 
-<StorageHierarchyDemo />
-
 | Level | Storage Type | Access Time | Typical Capacity | Location |
 |------|---------|---------|---------|------|
 | **Registers** | SRAM | <1ns | A few KB | Inside CPU |
@@ -324,8 +306,6 @@ Hit rate = Number of hits / Total number of accesses
 Average access time = Hit rate × Cache time + (1 - Hit rate) × Memory time
 ```
 
-<CacheDemo />
-
 ### 4.3 Cache Mapping Methods
 
 | Method | Principle | Advantage | Disadvantage |
@@ -357,8 +337,6 @@ Think of virtual memory as **a hotel managing rooms**:
 
 A **Bus** is the data channel connecting computer components:
 
-<BusSystemDemo />
-
 | Bus Type | Function | Direction | Typical Width |
 |------|------|------|---------|
 | **Address Bus** | Transfers memory addresses | Unidirectional (CPU→Memory) | 32-bit/64-bit |
@@ -382,13 +360,9 @@ When multiple devices simultaneously request bus access, an **arbitration** mech
 | **Interrupt-driven I/O** | I/O device actively notifies CPU when done | CPU can work in parallel | Interrupt handling has overhead |
 | **DMA** | I/O device accesses memory directly | CPU not involved at all | Requires a DMA controller |
 
-<IOMethodDemo />
-
 ### 5.4 DMA Principles
 
 **DMA (Direct Memory Access)** allows I/O devices to exchange data directly with memory:
-
-<NetworkOverviewDemo />
 
 - **Without DMA**: The CPU participates in the entire data transfer process and can't do anything else
 - **With DMA**: The CPU tells the DMA controller "transfer from where to where, how much," then goes to do other tasks. The DMA notifies the CPU when complete
@@ -414,8 +388,6 @@ This is like **ordering food delivery**:
 ### 6.1 Instruction Pipeline
 
 **Instruction pipelining** is a parallel technique that maximizes CPU efficiency:
-
-<PipelineDemo />
 
 #### How Pipelining Works
 

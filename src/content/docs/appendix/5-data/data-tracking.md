@@ -30,8 +30,6 @@ But here's a choice: should we **only place recorders at important locations** (
 
 Different choices correspond to different tracking approaches.
 
-<DataTrackingDemo tab="methods" />
-
 **Three mainstream tracking methods**
 
 There are three commonly used tracking approaches in the industry, each with its own pros and cons:
@@ -76,8 +74,6 @@ An analogy: it's like installing cameras in every corner of the bubble tea shop,
 **Goal**: Define a unified "recording template" so that all tracking records follow a consistent format.
 
 **Why do we need a unified format?** Imagine: if the bubble tea shop has three employees recording sales simultaneously — one writes "Xiao Ming bought pearl milk tea for 15 yuan," another writes "15, milk tea, pearl," and a third writes "one cup of pearl milk tea." At month-end, these completely different record formats would make consolidation extremely painful. That's why we need a unified "record form" that specifies which fields must be filled in for each record.
-
-<DataTrackingDemo tab="model" />
 
 **Core Principle: The 4W1H Recording Template**
 
@@ -128,8 +124,6 @@ This part records the specific business details of the action, called **custom a
 
 **Why can't we just send it directly?** If a network request is sent every time a record is generated, it's like running to the post office every time you write a letter — extremely inefficient. A more sensible approach: collect a batch of letters and send them all at once.
 
-<DataTrackingDemo tab="pipeline" />
-
 **Core Principle: Three Layers of Data Transmission Assurance**
 
 Data travels from the user's phone to the server through three assurance mechanisms, ensuring both efficiency and zero data loss:
@@ -170,8 +164,6 @@ This process is technically called **ETL**, an abbreviation of three English wor
 - **E**xtract: Retrieve data from the message queue
 - **T**ransform: Check and fix data formats
 - **L**oad: Write cleaned data into the database
-
-<DataTrackingDemo tab="overview" />
 
 **Core Principle: Two Key Actions in Data Cleaning**
 

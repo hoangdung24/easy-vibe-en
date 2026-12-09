@@ -38,8 +38,6 @@ Use an analogy to understand: you order a book online. This process is strikingl
 | Return response | Clerk hands you the book | HTTP response message |
 | Browser rendering | You open the book and start reading | HTML/CSS/JS parsing and rendering |
 
-<RequestJourneyFlow />
-
 ---
 
 ## 1. Browser Initiates the Request
@@ -231,8 +229,6 @@ After the browser receives the response:
 3. **Merge** → Generate render tree
 4. **Layout** → Calculate each element's position and size
 5. **Paint** → Draw pixels onto the screen
-
-<RequestTimeline />
 
 ---
 

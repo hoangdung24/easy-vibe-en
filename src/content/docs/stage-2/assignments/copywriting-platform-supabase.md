@@ -44,14 +44,11 @@ The backend uses Supabase for database and authentication, Stripe for payment pr
 The requirements document for this project is on GitHub: [View PRD](https://github.com/datawhalechina/easy-vibe/blob/main/docs/en/stage-2/assignments/copywriting-platform-supabase/PRD.md)
 :::
 <div style="margin: 32px 0;">
-  <ClientOnly>
-    <StepBar :active="0" :items="[
-      { title: 'Requirements', description: 'Read PRD, define pages, features, auth, and payment scope' },
-      { title: 'Scaffold', description: 'Use AI to generate three frontend skeletons (www / app / admin)' },
-      { title: 'Backend', description: 'Supabase auth, generation API, Stripe payments' },
-      { title: 'Launch', description: 'End-to-end testing, deploy, and prepare demo' }
-    ]" />
-  </ClientOnly>
+  1. **Requirements** — Read PRD, define pages, features, auth, and payment scope
+1. **Scaffold** — Use AI to generate three frontend skeletons (www / app / admin)
+1. **Backend** — Supabase auth, generation API, Stripe payments
+1. **Launch** — End-to-end testing, deploy, and prepare demo
+
 </div>
 
 ## Part 1: Requirements Analysis

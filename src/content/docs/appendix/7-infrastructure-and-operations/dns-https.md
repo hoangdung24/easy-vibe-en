@@ -43,8 +43,6 @@ But finding the server isn't enough. If communication is transmitted in plain te
 
 DNS (Domain Name System) works like looking up a phonebook: you know the other person's name (domain name) and need to find their phone number (IP address). But the internet's "phonebook" isn't a single book — it's a hierarchical, distributed system.
 
-<DnsResolutionDemo />
-
 :::tip
 1. **Browser Cache**: Check the local cache first. If you've visited this domain before, use the cached IP directly
 2. **Recursive Resolver**: If the cache misses, the request goes to the ISP's recursive resolver (like 8.8.8.8)
@@ -63,8 +61,6 @@ DNS (Domain Name System) works like looking up a phonebook: you know the other p
 ## 2. DNS Record Types: The "Configuration Table" Behind Domain Names
 
 DNS does more than just translate domain names to IPs. Through different types of DNS records, you can control email delivery, domain redirection, service discovery, and more. Understanding these record types is fundamental for configuring domain names and troubleshooting network issues.
-
-<DnsRecordTypeDemo />
 
 | Record Type | Purpose | Example |
 |------------|---------|---------|
@@ -89,8 +85,6 @@ HTTP protocol transmits data in plain text — like sending a postcard where the
 
 The TLS handshake is the critical step for establishing a secure connection. It completes identity verification and key negotiation before正式 transmitting data.
 
-<HttpsHandshakeDemo />
-
 :::tip
 1. **Client Hello**: The client sends a list of supported encryption algorithms and a random number
 2. **Server Hello**: The server selects an encryption algorithm, returns the digital certificate and a random number
@@ -111,8 +105,6 @@ The TLS handshake is the critical step for establishing a secure connection. It 
 
 The most critical step in the TLS handshake is "certificate verification." How does the browser determine whether a website's certificate is genuine and not forged by an attacker? The answer is the **certificate trust chain** — a system of endorsements at every level.
 
-<CertificateChainDemo />
-
 :::tip
 1. **Root Certificate (Root CA)**: Issued by trusted certificate authorities, pre-installed in operating systems and browsers. This is the "anchor" of trust.
 2. **Intermediate Certificate (Intermediate CA)**: Issued by the root CA, used to issue end-entity certificates. Root CAs don't directly issue website certificates for security isolation.
@@ -130,8 +122,6 @@ The most critical step in the TLS handshake is "certificate verification." How d
 ## 5. HTTP vs HTTPS: Why Encryption Is the Baseline
 
 In 2024, over 95% of global web traffic was transmitted via HTTPS. Chrome marks HTTP websites with a "Not Secure" warning, and search engines lower the ranking of HTTP websites. HTTPS is no longer an "optional extra" — it's the baseline requirement for the modern web.
-
-<DnsHttpsComparisonDemo />
 
 | Dimension | HTTP | HTTPS |
 |-----------|------|-------|

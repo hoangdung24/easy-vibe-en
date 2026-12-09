@@ -251,8 +251,6 @@ For Vite, React, and Vue, continue to upload only build output. Do not upload `n
 
 ## Use the Skill for troubleshooting too
 
-<ModelScopeTroubleshooter />
-
 ## Sources
 
 - [ModelScope Studio](https://modelscope.cn/studios) (page and screenshots checked August 11, 2026)

@@ -31,8 +31,6 @@ Imagine you're learning to cook. You can figure everything out from scratch each
 :::
 Use the interactive component below to browse the classification and uses of common design patterns:
 
-<DesignPatternCatalogDemo />
-
 ---
 
 ## 1. Creational Patterns: How to Elegantly Create Objects
@@ -185,8 +183,6 @@ calculatePrice(100, 'svip') // 60
 ```
 
 Use the interactive component below to try out the effects of different design patterns:
-
-<PatternPlaygroundDemo />
 
 ---
 

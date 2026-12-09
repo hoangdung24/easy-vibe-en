@@ -197,4 +197,3 @@ Modern systems typically use **multiple models together**:
 
 Don't try to find "one database to solve all problems" — instead, let each type of data find its most suitable home.
 :::
-<DataModelsDemo />

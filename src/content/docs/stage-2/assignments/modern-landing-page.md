@@ -44,14 +44,11 @@ The backend needs to support: user auth, image generation tasks, OSS object stor
 The requirements document for this project is on GitHub: [View PRD](https://github.com/datawhalechina/easy-vibe/blob/main/docs/en/stage-2/assignments/modern-landing-page/PRD.md)
 :::
 <div style="margin: 32px 0;">
-  <ClientOnly>
-    <StepBar :active="0" :items="[
-      { title: 'Requirements', description: 'Read PRD, extract pages, modules, data models, and scope' },
-      { title: 'Scaffold', description: 'Use AI to generate three frontend skeletons (www / app / admin)' },
-      { title: 'Iterate', description: 'Add APIs, auth, payments, monitoring module by module' },
-      { title: 'Launch', description: 'End-to-end testing, deploy, and prepare demo' }
-    ]" />
-  </ClientOnly>
+  1. **Requirements** — Read PRD, extract pages, modules, data models, and scope
+1. **Scaffold** — Use AI to generate three frontend skeletons (www / app / admin)
+1. **Iterate** — Add APIs, auth, payments, monitoring module by module
+1. **Launch** — End-to-end testing, deploy, and prepare demo
+
 </div>
 
 ## Part 1: Requirements Analysis

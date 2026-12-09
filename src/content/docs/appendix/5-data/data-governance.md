@@ -45,8 +45,6 @@ Imagine a company with 100 data tables, each maintained by different teams, with
 
 Data quality is not a vague concept — it can be measured across six specific dimensions. Each dimension has clear definitions and detection methods.
 
-<DataQualityDemo />
-
 | Dimension | Definition | Detection Method | Common Issues |
 |------|------|---------|---------|
 | Completeness | Whether data has missing values | Null rate check | Required fields are empty, related data missing |
@@ -68,8 +66,6 @@ The earlier you detect and fix data quality issues, the lower the cost.
 ## 2. Data Governance Framework: Full Lifecycle Management
 
 Data governance is not a one-time project but a continuous process that spans the entire data lifecycle. From data creation to destruction, each stage requires clear standards and responsible parties.
-
-<DataGovernanceFrameworkDemo />
 
 | Stage | Core Output | Key Roles |
 |------|---------|---------|
@@ -104,8 +100,6 @@ Data governance cannot be solved by simply buying a tool — it requires a compl
 ## 3. Data Lineage: Where It Comes From, Where It Goes
 
 Data Lineage records the complete flow path of data from its source to final consumption. It's like data's "family tree," allowing you to trace the origins and destinations of any piece of data.
-
-<DataLineageDemo />
 
 Data lineage has three core application scenarios in practice:
 

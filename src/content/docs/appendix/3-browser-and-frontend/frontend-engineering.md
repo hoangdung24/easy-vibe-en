@@ -38,8 +38,6 @@ But modern frontend development has completely changed. We now use TypeScript in
 
 **This is what "frontend engineering" aims to solve: how to manage complexity, improve development efficiency, ensure code quality, and deliver a better user experience.**
 
-<BuildPipelineDemo />
-
 ### 1.2 Case: You Need to Understand Build Principles
 
 You might say: "I use Vite or Create React App, it works out of the box — why do I need to understand these build principles?" Let me tell you a real story, and you'll understand why this knowledge matters so much.
@@ -156,6 +154,7 @@ export function add(a, b) { return a + b }
 export function subtract(a, b) { return a - b }
 
 // main.js - importing modules
+import { add, subtract } from './utils.js'
 console.log(add(1, 2))  // 3
 ```
 
@@ -195,8 +194,6 @@ The bundler analyzes dependencies between files, merges them in the correct orde
 👇 **Try it yourself**:
 The demo below shows how code splitting enables on-demand loading. Click different routes and observe which code gets loaded:
 
-<CodeSplittingDemo />
-
 ### 2.4 Build: The Complete "Assembly Line"
 
 Build is a broader concept that encompasses the complete transformation process from source code to deployable output. A complete build pipeline typically includes the following steps:
@@ -207,8 +204,6 @@ Build is a broader concept that encompasses the complete transformation process 
 
 👇 **See it in action**:
 The demo below shows the dependency relationship graph between modules in a project. Click different nodes and observe how modules reference each other:
-
-<DependencyGraphDemo />
 
 4. **Transpilation stage**: use tools like Babel to convert syntax and ensure compatibility
 5. **Bundling stage**: merge module files, apply Tree Shaking to remove dead code
@@ -456,6 +451,8 @@ my-project/
 **Configuration comparison** (how concise Vite config is):
 ```js
 // vite.config.js — the entire config file is just this
+import { defineConfig } from 'vite'
+import vue from '@vitejs/plugin-vue'
 
 export default defineConfig({
   plugins: [vue()],
@@ -572,12 +569,15 @@ This is one of the most common mistakes. Often we only need one function from a 
 
 ```js
 // ❌ Wrong: importing the entire moment.js (2.5MB!)
+import moment from 'moment'
 const formattedDate = moment(date).format('YYYY-MM-DD')
 
 // ✅ Right: use the lighter dayjs (2KB)
+import dayjs from 'dayjs'
 const formattedDate = dayjs(date).format('YYYY-MM-DD')
 
 // Or import only the needed function from date-fns
+import { format } from 'date-fns'
 const formattedDate = format(date, 'yyyy-MM-dd')
 ```
 
@@ -587,17 +587,18 @@ Tree Shaking is the bundler's ability to automatically remove unused code, but i
 
 ```js
 // ❌ Wrong: this imports the entire lodash (70KB+)
+import _ from 'lodash'
 _.debounce(fn, 200)
 
 // ✅ Right: import only the needed function
+import debounce from 'lodash/debounce'
 
 // Or use lodash-es (ES module version, supports Tree Shaking)
+import { debounce } from 'lodash-es'
 ```
 
 👇 **Try it yourself**:
 The demo below shows how Tree Shaking works. Check the functions you need and observe how the bundled size changes:
-
-<TreeShakingDemo />
 
 **Pitfall 3: No File Hash, Causing Cache Issues**
 
@@ -615,8 +616,6 @@ Browsers cache static assets to improve load speed, but if filenames don't chang
 ## 4. Deep Dive: Motivation for Viting So Fast
 
 Now that we've seen a real-world case study, let's dive deeper into how Vite works and understand why it's so much faster than traditional tools.
-
-<BundlerComparisonDemo />
 
 ### 4.1 Two Fundamentally Different Approaches
 
@@ -669,8 +668,6 @@ When you edit and save code, Vite notifies the browser via WebSocket, updating o
 👇 **See it in action**:
 The demo below compares traditional full-page refresh with HMR hot updates:
 
-<HotReloadDemo />
-
 :::tip
 You might ask: if not bundling is this fast, why does production still need bundling? There are several reasons: first, although HTTP/2 supports multiplexing, loading hundreds of small files still incurs performance overhead; second, the bundling process can apply more aggressive optimizations like minification, scope hoisting, and more thorough Tree Shaking; finally, bundled output enables better caching strategies and CDN distribution. That's why Vite uses Rollup for production builds.
 :::
@@ -708,6 +705,9 @@ That's enough theory. Below is a ready-to-use Vite configuration template that c
 :::note
 ```javascript
 // vite.config.js
+import { defineConfig } from 'vite'
+import vue from '@vitejs/plugin-vue'
+import { resolve } from 'path'
 
 export default defineConfig(({ mode }) => ({
   // Base path configuration
@@ -812,8 +812,6 @@ In production, our code gets minified, merged, and transpiled, ultimately becomi
 👇 **See it in action**:
 The demo below shows how SourceMap maps minified code back to the original source:
 
-<SourceMapDemo />
-
 ---
 
 ## 6.2 Asset Fingerprinting: Long-Term Caching and Version Control
@@ -822,9 +820,6 @@ In the configuration, you may have noticed filenames with `[hash]` — this is a
 
 👇 **Try it yourself**:
 The demo below shows how asset fingerprinting affects browser caching behavior. Click "Rebuild" to simulate code changes, and toggle Hash on/off to observe cache hit changes:
-
-<AssetFingerprintDemo />
-
 
 ## 7. Summary
 

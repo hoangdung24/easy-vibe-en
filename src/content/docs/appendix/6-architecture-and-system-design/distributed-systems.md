@@ -61,8 +61,6 @@ In 2000, Eric Brewer proposed the CAP conjecture (later proven as a theorem): a 
 | **A**vailability | Every request receives a non-error response | The system always responds to you; it never says "service unavailable" |
 | **P**artition tolerance | The system continues to operate during a network partition | Even if some network cables are cut, the system still works |
 
-<CAPTheoremDemo />
-
 ### Motivation for Onlying Choose Two
 
 In a distributed environment, network partitions (P) are inevitable — fiber optic cables get dug up, switches fail, data centers lose connectivity. So P is mandatory, and the real choice is a trade-off between C and A:
@@ -78,8 +76,6 @@ Real-world systems are not simply "CP or AP." Many systems make different choice
 ## 2. Consistency Models: The "Strictness" of Data Synchronization
 
 Consistency is not a binary switch (on or off); it is a spectrum. Different consistency models make different trade-offs between "correctness" and "performance."
-
-<ConsistencyModelsDemo />
 
 ### Consistency Model Comparison
 
@@ -99,8 +95,6 @@ The most common practical requirement is: after a user modifies their data, they
 ## 3. Eight Challenges: The "Minefield" of Distributed Systems
 
 The complexity of distributed systems doesn't come from any single problem but from multiple problems intertwining. Here are the eight core challenges.
-
-<DistributedChallengesDemo />
 
 ### Relationships Between Challenges
 

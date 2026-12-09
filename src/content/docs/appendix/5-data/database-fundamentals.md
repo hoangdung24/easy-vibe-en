@@ -187,8 +187,6 @@ Let's look at a real example:
 - **Easy maintenance**: If Zhang San changes his phone number, you only update the users table, and all orders automatically link to the new number
 - **Flexible queries**: You can easily answer complex questions like "what's each user's total spending?"
 
-<DatabaseRelationDemo />
-
 ---
 
 ## 3. Approach to talking to a Database SQL Basics and Practice
@@ -377,8 +375,6 @@ WHERE u.name = 'Zhang San';
 3. `JOIN products p ON o.product_id = p.product_id`: Link to products table via product_id
 4. `WHERE u.name = 'Zhang San'`: Filter for Zhang San's orders
 
-<SqlPlaygroundDemo />
-
 ---
 
 ## 4. Motivation for Databasesing So Fast Demystifying Indexes
@@ -470,8 +466,6 @@ This means: finding any single record among 1 billion records requires only **3 
 
 This is the secret behind lightning-fast database queries.
 
-<BPlusTreeDemo />
-
 ---
 
 ## 5. Transactions: Approach to ensuring Data Isn't Lost or Corrupted
@@ -545,8 +539,6 @@ Therefore, databases provide four **isolation levels**:
 - **Non-Repeatable Read**: You check your balance the first time and see 1,000 yuan, the second time it's 800 yuan (a deduction occurred)
 - **Phantom Read**: You find 5 transactions the first time, 6 the second time (a new transaction was added)
 :::
-<TransactionACIDDemo />
-
 ---
 
 ## 6. Performance Optimization: Practical Tips to Make Queries 1000x Faster
@@ -667,8 +659,6 @@ Basic principles of performance optimization:
 3. **Reduce database pressure**: Use caching where possible, make things async where possible
 4. **Divide and conquer**: Split large tables into small tables, split large queries into small queries
 :::
-<QueryOptimizationDemo />
-
 ---
 
 ## 7. Summary and Learning Path

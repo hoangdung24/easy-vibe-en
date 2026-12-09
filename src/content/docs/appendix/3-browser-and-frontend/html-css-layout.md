@@ -42,8 +42,6 @@ But modern web pages are completely different. They behave like **desktop applic
 
 👇 The demo below shows how HTML/CSS/JavaScript work together:
 
-<WebTechTriad />
-
 ---
 
 ## 2. HTML: The Skeleton of a Web Page
@@ -390,8 +388,6 @@ Every HTML element is treated as a "box" in CSS, composed of four layers. Imagin
 
 👇 **Try it yourself**: Drag the sliders to adjust each layer's size and observe how the box model changes:
 
-<CssBoxModel />
-
 **Solution**:
 
 ```css
@@ -410,8 +406,6 @@ This way, `width: 200px` is the final width, and padding and border are "squeeze
 Flexbox is the most commonly used layout method in modern CSS. It makes elements automatically align and arrange themselves, like books on a shelf that automatically stay aligned.
 
 👇 **Try it yourself**: Switch direction and alignment to see how boxes arrange themselves:
-
-<CssFlexbox />
 
 **Flex Core Concepts**:
 
@@ -467,8 +461,8 @@ You've built a project with a 2000-line CSS file. Later, you need to change the 
 
 **Scenario**: The theme color `#3b82f6` is used in 20 places and needs to change to red.
 
-<Tabs>
-<TabItem label="Vanilla CSS">
+
+
 
 ```css
 /* Need to change 20 places, easy to miss one */
@@ -477,8 +471,8 @@ You've built a project with a 2000-line CSS file. Later, you need to change the 
 .border { border-color: #3b82f6; }
 ```
 
-</TabItem>
-<TabItem label="SCSS">
+
+
 
 ```scss
 $primary: #3b82f6;
@@ -489,8 +483,8 @@ $primary: #3b82f6;
 /* Change $primary in one place only */
 ```
 
-</TabItem>
-<TabItem label="LESS">
+
+
 
 ```less
 @primary: #3b82f6;
@@ -501,15 +495,15 @@ $primary: #3b82f6;
 /* Change @primary in one place only */
 ```
 
-</TabItem>
-</Tabs>
+
+
 
 ##### 2. Nesting: Hierarchy at a Glance
 
 **Scenario**: A navigation bar with multiple layers of structure.
 
-<Tabs>
-<TabItem label="Vanilla CSS">
+
+
 
 ```css
 /* Written as a long chain, hard to see hierarchy */
@@ -517,8 +511,8 @@ $primary: #3b82f6;
 .navbar .nav-list .nav-item .nav-link:hover { }
 ```
 
-</TabItem>
-<TabItem label="SCSS">
+
+
 
 ```scss
 .navbar {
@@ -532,8 +526,8 @@ $primary: #3b82f6;
 }
 ```
 
-</TabItem>
-<TabItem label="LESS">
+
+
 
 ```less
 .navbar {
@@ -547,15 +541,15 @@ $primary: #3b82f6;
 }
 ```
 
-</TabItem>
-</Tabs>
+
+
 
 ##### 3. Mixins: Reusable Code Snippets
 
 **Scenario**: Multiple buttons all need "centered display" styles.
 
-<Tabs>
-<TabItem label="Vanilla CSS">
+
+
 
 ```css
 /* Copy-paste 3 times */
@@ -571,8 +565,8 @@ $primary: #3b82f6;
 }
 ```
 
-</TabItem>
-<TabItem label="SCSS">
+
+
 
 ```scss
 @mixin center {
@@ -585,8 +579,8 @@ $primary: #3b82f6;
 .btn-secondary { @include center; }
 ```
 
-</TabItem>
-<TabItem label="LESS">
+
+
 
 ```less
 .center() {
@@ -599,8 +593,8 @@ $primary: #3b82f6;
 .btn-secondary { .center(); }
 ```
 
-</TabItem>
-</Tabs>
+
+
 
 #### 3.7.4 How to Choose?
 
@@ -632,8 +626,8 @@ npm install -D sass
 
 **For the same project, how does the file structure differ across tech stacks?**
 
-<Tabs>
-<TabItem label="Vanilla HTML + CSS">
+
+
 
 ```
 my-website/
@@ -655,8 +649,8 @@ my-website/
 - Changing styles requires switching between HTML and CSS files
 - Styles easily conflict with each other
 
-</TabItem>
-<TabItem label="Vue + Vanilla CSS">
+
+
 
 ```
 src/
@@ -686,8 +680,8 @@ src/
 </style>
 ```
 
-</TabItem>
-<TabItem label="Vue + SCSS">
+
+
 
 ```
 src/
@@ -729,8 +723,8 @@ $spacing-md: 16px;
 </style>
 ```
 
-</TabItem>
-<TabItem label="Vue + Tailwind CSS">
+
+
 
 ```
 src/
@@ -763,8 +757,8 @@ tailwind.css                # Base styles entry point
 - Class names are the styles (`bg-blue-500` = blue background)
 - Configuration centralized in `tailwind.config.js`
 
-</TabItem>
-</Tabs>
+
+
 
 **Core Differences Summary**:
 
@@ -1096,8 +1090,6 @@ document.body.appendChild(fragment)
 This is precisely why modern frameworks like **Vue / React** were born: they play with a "virtual DOM" in memory, calculate the minimal set of changes, and only then touch the real DOM.
 
 👇 **Try it yourself**: Basic DOM manipulation methods:
-
-<DomManipulator />
 
 ### 4.5 ECMAScript: The Evolution of JavaScript Versions
 

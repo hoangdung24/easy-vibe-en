@@ -38,8 +38,6 @@ Imagine you need to communicate with a robot that only understands binary:
 
 **Click around below**: Explore the evolution of programming languages from the 1940s to today
 
-<LanguageMapDemo />
-
 :::tip
 The trend in programming language evolution: **increasingly close to human thinking, increasingly safe, increasingly efficient.** From hand-writing 0/1, to assembly mnemonics, to C's structured programming, to Java's object-oriented approach, to Rust's memory safety — each generation of languages solves the pain points of the previous one.
 :::

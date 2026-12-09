@@ -96,8 +96,6 @@ That is JTBD at its best: it brings you back from “which capabilities should I
 
 The comparison below presents three situations. As you switch between them, notice what the product feature and the user's job describe.
 
-<JtbdProgressLab />
-
 ## 4. Five Elements of a JTBD Statement
 
 If you are a beginner, do not overcomplicate this. Start with five parts.
@@ -459,6 +457,15 @@ That kind of challenge helps you see whether you are really looking at user need
 - JTBD remains a needs hypothesis and must be checked through interviews and behavioral evidence.
 
 ## 13. Exercise
+
+
+
+1. Pick one product idea and rewrite it into one JTBD sentence
+2. Add the five parts: situation, trigger, progress, workaround, success condition
+3. Talk to 3 potential users about the last time they faced this problem
+4. Give the interview notes to AI and ask it to summarize 3 possible JTBD hypotheses
+
+
 
 ## Further Reading
 

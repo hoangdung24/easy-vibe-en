@@ -29,8 +29,6 @@ After reading this chapter, you will gain:
 
 System design is not about drawing architecture diagrams right away. Whether in an interview or in practice, you should follow a structured process.
 
-<SystemDesignStepsDemo />
-
 :::tip
 Many people start drawing diagrams as soon as they get the prompt, only to design a system that is "correct but not what the interviewer wanted." Spending 5 minutes clarifying requirements can prevent 30 minutes of rework later.
 
@@ -45,8 +43,6 @@ Common clarification questions:
 ## 2. Capacity Estimation: The Art of Back-of-Envelope Calculations
 
 "Back-of-envelope estimation" is a core skill in system design. You don't need precise calculations — just knowing the order of magnitude is enough.
-
-<CapacityEstimationDemo />
 
 ### Quick Reference for Common Conversions
 

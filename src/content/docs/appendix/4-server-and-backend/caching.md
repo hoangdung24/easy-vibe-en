@@ -38,8 +38,6 @@ This is like a student who runs from the dorm to the library to look up referenc
 
 **This is the core problem caching solves: by storing copies of frequently used data, it reduces access to slow storage (the database), making the system faster and more stable.**
 
-<CachePerformanceComparisonDemo />
-
 ### 1.2 Case: Caching Is a Lifesaver
 
 You might be thinking: "My system is fine right now, why design for caching in advance?" Let me tell you a real story so you understand why caching is not "optional" but "mandatory."
@@ -161,8 +159,6 @@ A cache entry goes through a complete lifecycle from creation to destruction. Un
 
 👇 **Try it yourself**:
 The demo below illustrates the cache lifecycle. Click "Add Cache" and observe how cache entries go through the full process of write, hit, expiration, and eviction:
-
-<CacheLifecycleDemo />
 
 ---
 
@@ -798,8 +794,6 @@ async function getProduct(productId) {
 👇 **Try it yourself**:
 The demo below compares the scenarios and solutions for cache penetration, breakdown, and avalanche:
 
-<CacheProblemsDemo />
-
 ---
 
 ## 5. Cache Consistency Strategies: Keeping Cache and Database in Sync
@@ -944,8 +938,6 @@ async function updateProduct(productId, updateData) {
 👇 **Try it yourself**:
 The demo below compares the effects of the three consistency strategies. Click "Update Data" and observe how cache and database consistency changes:
 
-<CacheConsistencyDemo />
-
 ---
 
 ## 6. Hands-On: Building a Complete Caching System
@@ -1070,8 +1062,6 @@ async function updateProduct(productId, updateData) {
 
 👇 **Try it yourself**:
 The demo below shows the complete workflow of a multi-level caching system. Click "Query Product" and observe how requests flow through the cache tiers:
-
-<EcommerceCacheArchitectureDemo />
 
 ---
 

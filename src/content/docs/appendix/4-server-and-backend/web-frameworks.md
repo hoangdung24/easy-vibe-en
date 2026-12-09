@@ -40,8 +40,6 @@ Let's interpret it row by row:
 3. **Understand the trade-offs behind technology**: Every architectural evolution involves balancing **development efficiency**, **system performance**, and **operational complexity**.
 4. **Anticipate technology trends**: History rhymes. Understanding past evolutionary patterns helps you grasp future directions.
 
-<EvolutionIntroDemo />
-
 ---
 
 ## 2. The Physical Server Era (1990s)
@@ -87,8 +85,6 @@ It's like your home kitchen vs. a restaurant: your home kitchen cooks occasional
 - **Expensive**: Scaling meant buying bigger machines (vertical scaling only)
 - **Hard to scale**: One machine handles all requests; when the CPU is maxed out, everyone queues up
 
-<PhysicalServerDemo />
-
 ### 2.4 Pros and Cons of the Physical Server Era
 
 | Dimension            | Assessment                                                    |
@@ -126,8 +122,6 @@ With the rise of frameworks (Rails / Django / Spring), everyone started packing 
 
 In contrast, microservices are like a commercial street: each shop operates independently; one shop closing doesn't affect the others.
 :::
-<MonolithDemo />
-
 ### 3.2 Core Characteristics
 
 - **Single codebase**: All functional modules live in the same project
@@ -210,8 +204,6 @@ The pain points of monolithic architecture erupted in the 2010s:
 - With its own database
 - Communicating via APIs
 
-<ContainerDockerDemo />
-
 :::tip
 **Docker** is like a "shipping container":
 
@@ -228,8 +220,6 @@ The pain points of monolithic architecture erupted in the 2010s:
 :::
 ### 4.2 Technology Stack Timeline
 
-<TechStackTimelineDemo />
-
 ### 4.3 Microservices Architecture
 
 To solve the monolith's problems, we split the big kitchen into many small kitchens (services):
@@ -238,16 +228,12 @@ To solve the monolith's problems, we split the big kitchen into many small kitch
 - A service dedicated to orders
 - A service dedicated to payments
 
-<MicroservicesDemo />
-
 ### 4.4 Kubernetes Orchestration
 
 When the number of containers reaches hundreds or thousands, you need a "port dispatching system":
 
 - **Kubernetes (K8s)**: Responsible for scheduling containers onto appropriate machines (scheduling, scaling, rolling updates)
 - **Service Mesh**: Responsible for traffic rules between services (circuit breaking, rate limiting, retries, observability)
-
-<KubernetesDemo />
 
 :::tip
 **Orchestration** refers to a system that automatically manages large numbers of containers.
@@ -317,8 +303,6 @@ Microservices are great, but maintaining dozens of small kitchens is still exhau
 - Is the kitchen big enough? (server scaling)
 - What if the power goes out? (high availability)
 - How to manage so many containers? (operational costs)
-
-<ServerlessDemo />
 
 :::tip
 **Serverless** means "you don't need to manage servers," not that there are literally no servers.
@@ -418,8 +402,6 @@ Microservices are great, but maintaining dozens of small kitchens is still exhau
 ## 6. Architecture Comparison and Selection Guide
 
 ### 6.1 Full Architecture Evolution Comparison
-
-<ArchitectureComparisonDemo />
 
 | Dimension                  | Physical Servers         | Monolithic Architecture | Microservices + Containers     | Serverless            |
 | -------------------------- | ------------------------ | ----------------------- | ------------------------------ | --------------------- |

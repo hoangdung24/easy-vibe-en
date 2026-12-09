@@ -4,8 +4,6 @@ title: "Principles of Multimodal Models: Vision, Audio, and Video"
 
 > 💡 **Learning Guide**: This chapter requires no deep background in computer vision. Through interactive demonstrations, you'll understand how AI gains the ability to "see." We'll uncover the core principles behind models like GPT-4V and Qwen-VL.
 
-<VlmQuickStartDemo />
-
 ## 0. Introduction: Giving the Brain a Pair of Eyes
 
 In [Introduction to Large Language Models](./llm-principles.md), we learned that an LLM is essentially a "brain" locked in a black box, able to understand the world only through **text**.
@@ -40,8 +38,6 @@ Through this operation, what was a continuous 2D pixel array is physically carve
 
 > 🕹️ **Interactive Demo**: Click the button below to see how an original image is sliced into individual patches by a regular grid.
 
-<PatchifyDemo />
-
 ### 1.2 Flatten — Lining Them Up into a Sentence
 
 After the previous slicing step, we now have a $14 \times 14$ 2D grid on hand. However, both traditional Transformers and modern LLMs fundamentally accept only **one-dimensional sequence input** (a linear data structure arranged left to right).
@@ -53,8 +49,6 @@ To comply with the LLM's input specification, we must perform **Flattening and L
 After this step, an image is truly transformed into a "visual token sequence."
 
 > 🕹️ **Interactive Demo**: Watch the animation below to see how **a raw pixel patch** undergoes matrix transformation and is ultimately mapped into a high-dimensional **vector** packed with rich feature dimensions.
-
-<LinearProjectionDemo />
 
 ---
 
@@ -76,8 +70,6 @@ The academic essence of the Projector is achieving **Latent Space Alignment**. T
 - **Output (Target)**: Outputs "LLM language" that fully matches the LLM's expectations (text-equivalent embedding tokens transformed from image features, endowing the image with conversational meaning).
 
 Through this layer of translation filtering, the LLM will be pleasantly surprised to find: "Huh? This string of numbers coming in — isn't that just the kind of descriptive word combinations I usually read?" — and thus seamlessly processes image features alongside natural language.
-
-<ProjectorDemo />
 
 ### 2.2 Different Schools of Translation
 
@@ -105,8 +97,6 @@ To make this "translation process" of feature alignment faster and more accurate
 With the components and interface standards in place, let's look at how everything fits together. Mainstream multimodal Vision-Language Models (VLMs) almost all follow a unified **"three-stage" architectural pattern**.
 
 ### 3.1 The Anatomy of a VLM
-
-<ModelArchitectureComparisonDemo />
 
 A typical VLM entity operates through the coordinated effort of three major components:
 
@@ -142,8 +132,6 @@ In this stage, the main task is to help the random Projector establish an initia
 - **Optimization Objective**: Force the Projector to learn, through matrix transformations, to align the visual features of this cat (after translation) as closely as possible with the token vector for "cat" in natural language.
 - **Parameter Control (Freeze Strategy)**: To avoid damaging the original model's intelligence, researchers heavily **freeze** the billions of parameters in the "eyes" (ViT) and "brain" (LLM) during this stage, **only enabling training for the "optic nerve" (Projector) itself**, which has just a few million parameters.
 
-<FeatureAlignmentDemo />
-
 ### Stage Two: Conversation (Visual Instruction Tuning)
 
 If Stage One only turns the model into a label-reading machine, Stage Two's task is to activate its higher intelligence — enabling it to truly answer complex human instructions that combine text and images based on context.
@@ -152,8 +140,6 @@ If Stage One only turns the model into a label-reading machine, Stage Two's task
 - **What it's asked to answer (Target Output)**: User asks: "`<image>` Is the man riding the white bicycle in the lower-left corner wearing a helmet?" Assistant answers: "No, he has nothing on his head — that's very dangerous behavior in the city."
 - **Optimization Objective**: Enable the LLM not only to receive visual cues but also to integrate its accumulated commonsense knowledge, thoroughly merging textual logic with multimodal representations to perform reasoning.
 - **Parameter Control (Freeze Strategy)**: At this point, the optic nerve is basically tuned. During this fine-tuning stage, a portion of the vision encoder's bottom-layer weights typically remain frozen, while **both the LLM and Projector are fully unfrozen** (or configured with LoRA) for global, large-scale joint backpropagation tuning.
-
-<VLMInferenceDemo />
 
 ---
 

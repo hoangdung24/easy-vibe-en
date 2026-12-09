@@ -29,8 +29,6 @@ After completing this chapter, you will gain:
 
 Before containers, deploying an application required manually installing runtimes, configuring environment variables, and handling dependency conflicts on servers. Differences between environments (development, testing, production) were breeding grounds for bugs.
 
-<DockerArchitectureDemo />
-
 ### What Problems Do Containers Solve
 
 | Problem | Traditional Approach | Container Approach |
@@ -86,8 +84,6 @@ Docker caches each layer. If a layer hasn't changed, the cache is reused during 
 ## 3. Docker Lifecycle
 
 From writing a Dockerfile to running a container, Docker's workflow is a clear pipeline.
-
-<DockerLifecycleDemo />
 
 ### Dockerfile Common Instructions Reference
 

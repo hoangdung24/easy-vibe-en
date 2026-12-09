@@ -200,6 +200,9 @@ Please help me change vite.config.ts into a PWA configuration so the webpage can
 AI will generate a configuration similar to this:
 
 ```typescript
+import { defineConfig } from 'vite'
+import react from '@vitejs/plugin-react'
+import { VitePWA } from 'vite-plugin-pwa'
 
 export default defineConfig({
   plugins: [

@@ -42,14 +42,11 @@ You will build a Go traffic data analysis platform:
 The requirements document for this project is on GitHub: [View PRD](https://github.com/datawhalechina/easy-vibe/blob/main/docs/en/stage-2/assignments/traffic-data-visualization-go/PRD.md)
 :::
 <div style="margin: 32px 0;">
-  <ClientOnly>
-    <StepBar :active="0" :items="[
-      { title: 'Requirements', description: 'Read PRD, define data sources, metric definitions, and alert rules' },
-      { title: 'Scaffold', description: 'Use AI to generate Go API service and frontend dashboard scaffold' },
-      { title: 'Iterate', description: 'Add aggregation logic, alert rules, and dashboard APIs' },
-      { title: 'Launch', description: 'End-to-end testing, deploy, and prepare demo' }
-    ]" />
-  </ClientOnly>
+  1. **Requirements** — Read PRD, define data sources, metric definitions, and alert rules
+1. **Scaffold** — Use AI to generate Go API service and frontend dashboard scaffold
+1. **Iterate** — Add aggregation logic, alert rules, and dashboard APIs
+1. **Launch** — End-to-end testing, deploy, and prepare demo
+
 </div>
 
 ## Part 1: Requirements Analysis

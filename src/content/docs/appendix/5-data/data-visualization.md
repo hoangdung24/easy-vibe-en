@@ -44,8 +44,6 @@ The goal of visualization is to **convey information**, not to show off. A plain
 
 The first step in choosing a chart is not "what chart do I like," but "what information do I want to convey." Different data purposes correspond to different optimal chart types.
 
-<ChartTypeSelectorDemo />
-
 ### Chart Selection Quick Reference
 
 | Data Purpose | Recommended Chart | Not Recommended | Reason |
@@ -111,8 +109,6 @@ Simply put: **remove everything that doesn't convey information**.
 ## 3. Dashboard Layout: Different Scenarios, Different Patterns
 
 A dashboard is an organic combination of multiple charts. A good dashboard doesn't just pile charts together—it selects an appropriate layout pattern based on the use case.
-
-<DashboardLayoutDemo />
 
 ### Four Common Layout Patterns
 

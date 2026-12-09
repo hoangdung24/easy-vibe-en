@@ -78,8 +78,6 @@ This is the **permanent archive of historical records**, hidden inside the `.git
 
 👇 **Try it out**: Click the command buttons in order and observe how files flow between the three areas.
 
-<GitCommitFlow />
-
 ### Motivation for the "Two-Step" Process (add + commit)
 
 Many beginners ask: why can't you just save with one click? Why `add` first, then `commit`?
@@ -228,8 +226,6 @@ In Git, the `main` (or `master`) branch is your "main save," which should always
 
 👇 **Try it out**: Click the command buttons in order and observe how the branch graph below forks, extends, and eventually merges. Pay close attention to the HEAD label's position — it always points to "where you currently are."
 
-<GitBranchVisual />
-
 ### 4.3 Branch Operations in Detail
 
 **Create and switch to a new branch:**
@@ -322,8 +318,6 @@ Think of a remote repository as the **team's "shared save file"**:
 - This keeps everyone's code in sync
 
 👇 **Try it out**: Click the commands in order to experience the complete flow from linking a remote repository, pushing, to pulling teammates' updates.
-
-<GitSyncDemo />
 
 ### 5.2 Pushing a Project to GitHub for the First Time
 
@@ -462,8 +456,6 @@ git commit
 ---
 
 ## 7. Common Command Cheat Sheet
-
-<GitCommandCheatsheet />
 
 ---
 

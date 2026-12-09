@@ -42,8 +42,6 @@ Imagine a restaurant that can only seat 100 people, and suddenly 1,000 people ru
 
 The core question of rate limiting is: **within a unit of time, what is the maximum number of requests allowed through?** Different algorithms make different trade-offs in precision, burst traffic handling, and implementation complexity.
 
-<RateLimitAlgorithmDemo />
-
 | Algorithm | Principle | Burst Traffic | Precision | Implementation Complexity |
 |------|------|---------|--------|-----------|
 | Token bucket | Tokens added at a fixed rate; requests consume tokens | Allowed (when bucket has surplus) | High | Medium |
@@ -63,8 +61,6 @@ The core question of rate limiting is: **within a unit of time, what is the maxi
 Rate limiting solves the problem of "too many external requests," while **backpressure** solves the problem of "internal component speed mismatch."
 
 When a producer generates data faster than a consumer can process it, the intermediate buffer keeps growing, eventually leading to memory overflow or data loss. Backpressure mechanisms allow consumers to "notify upstream to slow down."
-
-<BackpressureDemo />
 
 :::tip
 1. **Drop**: When the buffer is full, discard new or old data; suitable for scenarios with high real-time requirements but tolerable data loss

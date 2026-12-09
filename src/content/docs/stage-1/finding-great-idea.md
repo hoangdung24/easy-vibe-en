@@ -5,7 +5,25 @@ description: 'Learn how to discover business opportunities from daily pain point
 
 ## Chapter Overview
 
-</ClientOnly>
+
+
+In the previous chapter, we collected a set of raw clues from everyday experience, public discussions, and product reviews. The next step is not to start coding at once. We first need to organize those clues into possible directions, then choose one that is worth validating.
+
+A direction is not worth pursuing simply because it sounds novel. We also need to examine how often the problem occurs, how much it affects people, how they solve it today, and whether they already spend time or money on it.
+
+Through Xiao Ming's story, this chapter places those judgments in concrete situations. We will gradually organize the candidate directions and keep several product concepts that have supporting evidence and deserve further study. In the next chapter, we will examine what users are really trying to accomplish.
+
+
+
+
+<div style="margin: 50px 0;">
+  1. **Step 1** — Establish Criteria
+1. **Step 2** — Discover Daily Pain Points
+1. **Step 3** — Segment by User Groups
+1. **Step 4** — Deep Dive into Scenarios
+1. **Step 5** — Validate Needs
+1. **Step 6** — Refine Product Concept
+
 </div>
 
 ## Step 1: Establish Criteria — What Makes Users Willing to Pay
@@ -627,6 +645,21 @@ Through Act 3, Xiao Ming understood three things.
 ---
 
 ## 📚 Chapter Assignment
+
+
+
+  <p>Start with one small frustration you encountered recently. There is no need to invent a grand topic.</p>
+
+  <ol>
+    <li>Write the frustration in one sentence.</li>
+    <li>List three kinds of people who might encounter it, then choose the group you know best.</li>
+    <li>Describe when that person encounters the problem and how they solve it today.</li>
+    <li>State the idea again: who is it for, and what will it help them do better?</li>
+  </ol>
+
+  <p>When you are done, show this description to a friend and see whether they understand it immediately.</p>
+
+
 
 ## Appendix: SOP Methodology
 

@@ -55,7 +55,15 @@ The code uses NanoBanana's API Key. We won't go into the application process her
 #  "requests>=2.31.0",
 # ]
 # ///
+
+import gradio as gr
+import requests
+import base64
 from PIL import Image
+import io
+import os
+import time
+import re
 from typing import Optional, Dict, Any, List
 
 # Configure API information
@@ -216,6 +224,7 @@ def synthesize(prompt: str, input_image: Optional[Image.Image]) -> Optional[Imag
         gr.Error("Request timed out, please try again later")
         return None
     except Exception as e:
+        import traceback
         traceback.print_exc()
         gr.Error(f"An unknown error occurred: {str(e)}")
         return None

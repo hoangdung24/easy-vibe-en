@@ -63,8 +63,6 @@ Imagine visiting a large company:
 - **Reverse proxy**: The receptionist, guiding visitors to the correct department
 - **API gateway**: A smart receptionist that also verifies visitor identity (authentication) and limits visitor numbers (rate limiting)
 
-<ReverseProxyDemo />
-
 ---
 
 ## 2. Overview of a Reverse Proxy
@@ -177,8 +175,6 @@ This is the core secret of Nginx's high performance:
 - **Nginx**: One super-waiter serving all diners simultaneously, going to whoever needs service rather than standing next to a single diner
   :::
 
-<NginxArchitectureDemo />
-
 ---
 
 ## 4. Overview of an API Gateway
@@ -206,8 +202,6 @@ This is the core secret of Nginx's high performance:
 - Cross-cutting concerns like authentication, rate limiting, and logging are handled centrally
 - The gateway can perform protocol translation; externally it uniformly exposes HTTP
 - Backend service upgrades only require gateway config changes — clients are unaffected
-
-<ApiGatewayDemo />
 
 ### 4.2 Core Features of an API Gateway
 
@@ -396,8 +390,6 @@ upstream backend_ip_hash {
 }
 ```
 :::
-<LoadBalancingDemo />
-
 ---
 
 ## 6. Gateway Security: Approach to guarding the System's Front Door
@@ -425,8 +417,6 @@ upstream backend_ip_hash {
 
 Like a company reception desk: reception authenticates your identity (ID card), but specific permissions are determined by each department.
 :::
-<AuthMiddlewareDemo />
-
 ### 6.2 HTTPS & SSL Termination
 
 **Why HTTPS?**
@@ -447,8 +437,6 @@ Like a company reception desk: reception authenticates your identity (ID card), 
 - **Reduced overhead**: Backend services don't need to handle TLS handshakes
 - **Unified updates**: Certificate renewal only needs to happen on the gateway
   :::
-
-<SslTerminationDemo />
 
 ---
 
@@ -525,8 +513,6 @@ server {
 - **Critical endpoints** (payment, orders): 5 requests/second, allow 10 burst
 - **Global protection**: Total across all requests no more than 100/second
   :::
-
-<RateLimitingDemo />
 
 ### 7.3 Circuit Breaking: Preventing Fault Propagation
 

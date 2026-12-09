@@ -26,8 +26,6 @@ Monitoring is the "eyes" of operations. A system without monitoring is like driv
 
 ### 1.1 The Three Layers of Monitoring
 
-<MonitoringDashboardDemo />
-
 **Infrastructure Monitoring**: Tracking server hardware resources
 
 - CPU usage
@@ -67,8 +65,6 @@ Monitoring is the "eyes" of operations. A system without monitoring is like driv
 Once monitoring detects an issue, operations staff need to be notified promptly — that's **alerting**.
 
 ### 2.1 Alerting Flow
-
-<AlertFlowDemo />
 
 ### 2.2 Alert Severity Levels
 
@@ -159,14 +155,13 @@ In a microservices architecture, a single request may pass through dozens of ser
 
 ### 4.1 Distributed Tracing Demo
 
-<TraceVisualizationDemo />
-
 ### 4.2 The OpenTelemetry Standard
 
 OpenTelemetry (OTel) is the **industry standard** for distributed tracing, providing a unified API and SDK.
 
 ```javascript
 // Example: Recording a Span with OpenTelemetry
+import { trace } from '@opentelemetry/api'
 
 const tracer = trace.getTracer('my-service')
 
@@ -201,8 +196,6 @@ async function processOrder(orderId) {
 Production incidents are inevitable. The key is **fast response and fast recovery**.
 
 ### 5.1 Incident Response Process
-
-<IncidentResponseDemo />
 
 ### 5.2 Common Troubleshooting Tools
 
@@ -338,8 +331,6 @@ Database (MySQL/PostgreSQL)
 ## 7. Capacity Planning
 
 ### 7.1 Capacity Assessment
-
-<CapacityPlanningDemo />
 
 ### 7.2 Stress Testing
 

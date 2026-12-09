@@ -111,8 +111,6 @@ Anthropic wrote in their official blog:
 
 ### 2.3 Overview of MCP
 
-<McpVisualDemo />
-
 **Three Core Capabilities**:
 
 | Capability | Description | Example |
@@ -122,8 +120,6 @@ Anthropic wrote in their official blog:
 | **Prompts** | Predefined prompt templates | Code review template, writing template |
 
 ### 2.4 Internal Implementation of MCP
-
-<McpDetailedDemo />
 
 ### 2.5 An Analogy: The USB-C Connector
 
@@ -191,8 +187,6 @@ Google wrote in their official blog:
 
 ### 3.3 Overview of A2A
 
-<A2AVisualDemo />
-
 **Three Core Concepts**:
 
 | Concept | Description | Analogy |
@@ -202,8 +196,6 @@ Google wrote in their official blog:
 | **Message** | Communication content between Agents | Chat history |
 
 ### 3.4 Internal Implementation of A2A
-
-<A2ADetailedDemo />
 
 ### 3.5 An Analogy: WeChat Work
 
@@ -247,8 +239,6 @@ Different Agents are like different colleagues — A2A enables them to collabora
 ### 4.2 Relationship Between the Two
 
 MCP and A2A are **not competitors, but complements**:
-
-<ProtocolComparisonDemo />
 
 ### 4.3 Approach to choosing
 

@@ -28,8 +28,6 @@ Different programming languages and operating systems have their own ecosystem t
 
 👇 **Try it out**: Select an ecosystem you're familiar with and explore its mainstream package management tools.
 
-<PackageManagerOverviewDemo />
-
 ### 1.1 Placement of Packagesing Come From — The Registry
 
 Every ecosystem has a central repository behind it that stores all downloadable packages:
@@ -73,8 +71,6 @@ Usage: npm (most universal) > pnpm (recommended for new projects) > yarn (some t
 After typing `npm install axios`, the command line goes quiet for a few seconds, and then it's done. What exactly happened during those seconds?
 
 👇 **Try it out**: Select a package, click "Run," and observe the full installation process.
-
-<PackageInstallDemo />
 
 ### 2.1 The Four Stages Explained
 
@@ -219,8 +215,6 @@ In `package.json`, you'll see entries like:
 What do `^` and `~` mean here?
 
 👇 **Try it out**: Hover over the parts of a version number to understand their meaning; click range operators to see which versions are accepted.
-
-<DependencyTreeDemo />
 
 ### 4.1 Motivation for Noting Pin the Version
 

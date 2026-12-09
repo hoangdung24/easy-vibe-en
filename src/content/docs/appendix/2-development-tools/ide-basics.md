@@ -17,8 +17,6 @@ Modern AIs (such as ChatGPT, Claude, DeepSeek, etc.) have powerful image recogni
 2.  **Ask**: Send the image to AI and ask: "What is this? What's it for?" or "What does xxx do in this code?"
 3.  **Follow up**: If AI's answer is too technical to understand, continue asking: "Please explain it in plain language, preferably with a real-life example."
 
-<AiHelpDemo />
-
 ---
 
 ## 0. Introduction: Motivation for needing an IDE
@@ -69,9 +67,8 @@ Seeing is believing. To let you truly feel the convenience of an IDE, we have pr
 3.  **Experience Integration**: You'll find that file management, code editing, and terminal running are all seamlessly connected within the same window.
 4.  **Install Plugins**: Select **"Extensions Installation"** mode from the dropdown menu to experience how to install Python plugins in a virtual store.
 
-<ClientOnly>
-  <VirtualVSCodeDemo />
-</ClientOnly>
+
+  
 
 ---
 
@@ -101,9 +98,8 @@ This design makes VS Code very lightweight—if you don't write Java, you don't 
 
 ### 3.3 Behind the Scenes: From Code to Execution
 
-<ClientOnly>
-  <IdeArchitectureDemo />
-</ClientOnly>
+
+  
 
 Let's look at how VS Code, plugins, and the underlying environment collaborate through a specific scenario.
 Suppose you write a line of Python code and click **Run** or **Debug**:

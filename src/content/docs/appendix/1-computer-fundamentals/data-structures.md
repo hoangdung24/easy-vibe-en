@@ -38,8 +38,6 @@ Imagine you need to organize a pile of books:
 
 Different organizational methods result in vastly different book-finding efficiency. **A data structure is the "organization method" for data** — it determines how data is stored, found, and modified.
 
-<DataStructureOverviewDemo />
-
 All data structures can be categorized into four major types:
 
 | Type | Data Relationship | Typical Examples | Real-life Analogy |
@@ -57,8 +55,6 @@ Because **there is no universal data structure**. Each one is a trade-off betwee
 ## 2. Linear Structures: The Most Basic Organization
 
 Linear structures are the most intuitive way to organize data — data items are arranged one after another, like train cars. But different "connection methods" and "operation endpoints" produce four variants, each with its own strengths.
-
-<LinearStructuresDemo />
 
 ### 2.1 Arrays vs Linked Lists: Two Fundamentally Different Storage Methods
 
@@ -94,8 +90,6 @@ Imagine a stack with only two operations — "place plate" and "remove plate." Y
 ## 3. Hash Tables: The Fastest Lookup
 
 Linear structures aren't fast enough for lookups — arrays require O(n) traversal, and even sorted binary search is O(log n). Is there a structure that can achieve **O(1) direct lookup**? Yes — the hash table.
-
-<HashTableDemo />
 
 ### 3.1 The Core Idea of Hash Tables
 
@@ -143,8 +137,6 @@ Hash tables are fast for lookups, but data is unordered. If you need **both fast
 
 The core characteristic of a tree: each node can have multiple "children" but only one "parent" (except the root node). This one-to-many hierarchical relationship is everywhere in the real world.
 
-<TreeStructureDemo />
-
 ### 4.1 Binary Search Trees: Ordered Trees
 
 A binary search tree has one simple but powerful rule: **left is smaller, right is larger**.
@@ -176,8 +168,6 @@ Binary search trees have a problem: if data is inserted in order (1, 2, 3, 4, 5)
 
 Trees can only represent "one-to-many" hierarchical relationships. But many real-world relationships are "many-to-many" — your friends also have friends, and there are multiple routes between cities. A structure where **any node can potentially connect to any other node** is a graph.
 
-<GraphStructureDemo />
-
 ### 5.1 Three Types of Graphs
 
 | Type | Characteristics | Analogy | Typical Applications |
@@ -205,8 +195,6 @@ Graph traversal is more complex than linear structures because there may be cycl
 ## 6. Performance Comparison: One Table to See All Data Structures
 
 After learning so many data structures, how do their performances actually compare? The interactive comparison below will help you build intuition:
-
-<DataStructureDemo />
 
 **Core Performance Comparison Table:**
 
@@ -237,8 +225,6 @@ After learning so many data structures, how do you choose when facing actual req
 2. **What's the relationship between data items?** One-to-one? One-to-many? Many-to-many?
 3. **How much data?** The optimal choice for dozens vs. millions of records may be completely different
 4. **Does order matter?** Do you need to traverse data in a specific order?
-
-<DataStructureSelectorDemo />
 
 **Quick Decision Flow:**
 

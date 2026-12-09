@@ -48,8 +48,6 @@ RAG's workflow can be divided into two phases: **offline indexing** and **online
 
 The offline phase is like a library's cataloging work — classifying, numbering, and shelving all books for easy future retrieval. The online phase is the process of a reader coming to the library to look up information — finding relevant books based on a question and then synthesizing the information to provide an answer.
 
-<RAGPipelineDemo />
-
 :::tip
 1. **Indexing Stage**: Load, clean, and chunk original documents, then convert them into vectors through an embedding model and store them in a vector database. This is a one-time preparation step.
 2. **Retrieval Stage**: When a user asks a question, convert the question into a vector as well and search for the most similar document chunks in the vector database.
@@ -69,8 +67,6 @@ Text chunking is the most easily overlooked yet most impactful step in RAG. Why 
 
 Imagine looking for a specific piece of knowledge in a book at the library. If the entire book is one "chunk," finding it is useless — you'd still have to flip through the whole book. But if it's chunked by chapter or even paragraph, you can precisely locate the content you need.
 
-<ChunkingStrategyDemo />
-
 :::tip
 - **Fixed-size chunking**: Split by character count or token count — simple but may break semantics
 - **Recursive chunking**: First split by paragraphs; if paragraphs are too long, split by sentences — preserves semantic integrity
@@ -87,8 +83,6 @@ After chunking is complete, the next key question is: **When a user asks a quest
 
 This is like searching for books in a huge library. You can search by book title keywords (keyword retrieval), describe what you want and let the librarian help (semantic retrieval), or best of all, combine both approaches (hybrid retrieval).
 
-<RetrievalDemo />
-
 | Retrieval Method | Principle | Advantages | Disadvantages |
 |---------|------|------|------|
 | Keyword Retrieval (BM25) | Based on term frequency and inverse document frequency | Exact matching, fast | Cannot understand semantics, fails with synonyms |
@@ -104,8 +98,6 @@ After retrieving candidate documents, a "reranking" step is usually needed. Init
 
 RAG technology has gone through three generations of evolution in just two years, with each generation solving the pain points of the previous one.
 
-<RAGArchitectureDemo />
-
 :::tip
 - **Naive RAG (2023)**: The most basic "index → retrieve → generate" workflow. Simple to implement but limited effectiveness. Issues include: unstable retrieval quality, inability to handle complex queries, and easy introduction of noisy context.
 - **Advanced RAG (2024)**: Built on top of Naive RAG with added query rewriting, hybrid retrieval, reranking, context compression, and other optimization steps, significantly improving retrieval precision and generation quality.
@@ -118,8 +110,6 @@ RAG technology has gone through three generations of evolution in just two years
 When you want a large model to master domain-specific knowledge, there are usually two paths: RAG and fine-tuning. They are not mutually exclusive but complementary.
 
 To use an analogy: **Fine-tuning is like sending a student to training classes**, internalizing knowledge into their brain; **RAG is like giving a student reference books** that they can consult during exams. Both approaches have their pros and cons; the key is your specific needs.
-
-<RAGvsFineTuningDemo />
 
 | Dimension | RAG | Fine-tuning |
 |------|-----|------|

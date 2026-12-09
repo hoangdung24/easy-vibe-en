@@ -25,8 +25,6 @@ In this model, the server cannot proactively notify waiting clients of state cha
 
 The most straightforward solution is **short polling**. The client uses a timer (such as `setInterval`) to automatically send an HTTP request to the server at fixed intervals, asking whether new data has arrived.
 
-<PollingDemo />
-
 **Technical Characteristics and Limitations:**
 - **Advantages**: Extremely simple implementation mechanism, relying entirely on standard HTTP protocol and AJAX/Fetch technology.
 - **Disadvantages**: Can generate massive network overhead and resource waste. Most of the time, the server's response may be "no new data." Regardless of whether there is data, each request must carry complete HTTP headers (Headers, Cookies, etc.). In high-concurrency scenarios, network resources can be occupied by large amounts of meaningless queries.
@@ -38,8 +36,6 @@ The most straightforward solution is **short polling**. The client uses a timer 
 To reduce the overhead of frequently establishing HTTP connections, **Server-Sent Events (SSE)** provides a lightweight unidirectional data stream push architecture.
 
 SSE is built on top of the HTTP protocol. After the client initiates an HTTP request with a special header (`Accept: text/event-stream`), the server keeps the underlying TCP connection open when returning the response. Subsequently, the server can continuously push text-formatted data to the client through this persistent channel.
-
-<SSEDemo />
 
 **Technical Characteristics and Limitations:**
 - **Advantages**: Persistent connection with low network overhead; browser natively supports automatic reconnection on disconnection; very suitable for **unidirectional** streaming data transmission from server to client (such as large language model text output token by token, real-time trading feeds).
@@ -55,8 +51,6 @@ WebSocket is an independent network communication protocol. It elegantly leverag
 1. **Handshake Phase**: The client sends a special HTTP request declaring the intention to upgrade to a new protocol (carrying the `Upgrade: websocket` header).
 2. **Connection Transformation**: If the server supports and agrees to the protocol, it responds with a `101 Switching Protocols` status code.
 3. **Complete Freedom**: At this point, HTTP's specification mission ends, and the underlying TCP connection is handed over to the WebSocket protocol. Thereafter, the client and server enjoy equal full-duplex communication rights, and both sides can send and receive minimal-format data frames at any time.
-
-<WebSocketDemo />
 
 **Technical Characteristics and Limitations:**
 - **Advantages**: Supports true bidirectional real-time communication; data frame headers are extremely small, with low communication latency and high throughput efficiency; supports native binary data (ArrayBuffer) transmission.

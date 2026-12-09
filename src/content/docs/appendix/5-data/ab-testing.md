@@ -37,8 +37,6 @@ What we need to do is create "parallel universes" at the same moment. Every user
 
 You can observe how the system splits traffic through the demo below:
 
-<ABTestingDemo tab="traffic" />
-
 ### 1.1 Motivation for Randoming Assignment So Important
 
 Only with 100% randomness can we maximally eliminate differences caused by all other characteristics. If we perform a perfectly random split on a sufficiently large sample, the proportion of young users, income levels, and geographic distribution between Group A and Group B should be remarkably consistent.
@@ -55,8 +53,6 @@ Imagine flipping a coin 10 times and getting 7 heads and 3 tails. Does this prov
 
 Similarly, if only 100 people are tested, even one extra click causes a 1% surge or drop. This is why we need to calculate the required sample size using formulas before starting the experiment.
 
-<ABTestingDemo tab="calculator" />
-
 ### 2.1 The Two Guardians of Statistics
 
 Once you've reached the required traffic volume, statistics places two gatekeepers on our journey to find the truth:
@@ -68,8 +64,6 @@ Once you've reached the required traffic volume, statistics places two gatekeepe
 
 After collecting sufficient data, we need to evaluate the results precisely through a professional funnel model. Comparing results isn't simple arithmetic — it involves confidence intervals and normal distribution calculations:
 
-<ABTestingDemo tab="results" />
-
 When you see a clear **"Significant"** result on the page, it means we can proudly announce to the entire company: set aside our subjective and naive debates, roll out Plan B to all users immediately! Everything is backed by solid mathematical principles.
 
 ---
@@ -77,8 +71,6 @@ When you see a clear **"Significant"** result on the page, it means we can proud
 ## 4. Hidden Traps: Pitfalls in Analysis
 
 Although A/B testing itself is a rational and scientific method, the people running it are deeply influenced by human weaknesses. People tend to see only what they want to see, which can easily distort the entire test and lead to terrible backlash:
-
-<ABTestingDemo tab="pitfalls" />
 
 ### 4.1 Beware of the "Novelty Effect"
 

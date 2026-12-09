@@ -42,14 +42,11 @@ The backend needs to support: agent management, session management, message stor
 The requirements document for this project is on GitHub: [View PRD](https://github.com/datawhalechina/easy-vibe/blob/main/docs/en/stage-2/assignments/custom-dify-agent-platform/PRD.md)
 :::
 <div style="margin: 32px 0;">
-  <ClientOnly>
-    <StepBar :active="0" :items="[
-      { title: 'Requirements', description: 'Read PRD, define pages, capability scope, auth, and data models' },
-      { title: 'Scaffold', description: 'Use AI to generate user console and admin dashboard skeletons' },
-      { title: 'Iterate', description: 'Add agents, conversations, logs, and knowledge base module by module' },
-      { title: 'Launch', description: 'End-to-end testing, deploy, and prepare demo' }
-    ]" />
-  </ClientOnly>
+  1. **Requirements** — Read PRD, define pages, capability scope, auth, and data models
+1. **Scaffold** — Use AI to generate user console and admin dashboard skeletons
+1. **Iterate** — Add agents, conversations, logs, and knowledge base module by module
+1. **Launch** — End-to-end testing, deploy, and prepare demo
+
 </div>
 
 ## Part 1: Requirements Analysis

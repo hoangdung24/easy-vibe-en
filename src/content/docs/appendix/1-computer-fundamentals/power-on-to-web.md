@@ -41,8 +41,6 @@ Once the power stabilizes, the **motherboard chipset** begins working. It's like
 
 After receiving the reset signal, the CPU clears all internal registers and cache, and starts executing instructions from a preset address. This address typically points to the **BIOS/UEFI** chip.
 
-<PowerOnDemo />
-
 ---
 
 > **First relay leg complete** At this point, the hardware-level work is done: the power supply converted AC into stable DC, the motherboard chipset was awakened and began coordinating components, and the CPU completed its reset, cleared registers, and is ready to execute its first instruction.
@@ -53,8 +51,6 @@ After receiving the reset signal, the CPU clears all internal registers and cach
 
 ## 2. BIOS/UEFI: Hardware Self-Test
 
-<BiosUefiInteractiveDemo />
-
 ---
 
 > **Second relay leg complete** BIOS/UEFI has successfully fulfilled its three missions: confirmed through POST that memory, graphics card, keyboard, and other hardware are all working normally; initialized each hardware component's operating mode; and found the boot sector on the hard drive according to the boot order.
@@ -64,8 +60,6 @@ After receiving the reset signal, the CPU clears all internal registers and cach
 > The handoff is very specific: BIOS/UEFI reads the bootloader code from the first sector of the hard drive (boot sector), loads it into memory, and tells the CPU to jump to this code and begin execution. From this moment, control officially passes from firmware to the OS bootloader. The bootloader will gradually load the OS kernel, start system services, and ultimately present the familiar desktop. The most complex leg of this chain has begun.
 
 ## 3. OS Boot: From Kernel to Desktop
-
-<OSBootInteractiveDemo />
 
 ---
 
@@ -113,8 +107,6 @@ A modern browser is a complex "operating system," primarily composed of:
 | **UI Backend** | Draws basic UI components |
 | **Data Storage** | Cookies, LocalStorage, etc. |
 
-<BrowserArchitectureDemo />
-
 ---
 
 > **Fourth relay leg complete** The browser has launched successfully. The OS created an independent process for it, allocated memory space, and the browser's internal modules have all initialized: the rendering engine is ready to parse HTML/CSS, the JavaScript engine is ready to execute scripts, and the networking module is ready to send and receive data.
@@ -145,8 +137,6 @@ URL structure:
 ### 5.2 The Complete Process of Accessing a URL
 
 When you access `https://www.example.com`, here's what happens:
-
-<URLRequestDemo />
 
 #### Step 1: URL Parsing
 
@@ -270,8 +260,6 @@ Common status codes:
 
 After receiving the response, the browser begins **rendering the page**:
 
-<RenderingDemo />
-
 1. **Parse HTML**: Build the DOM tree
 2. **Parse CSS**: Calculate styles and build the render tree
 3. **Execute JavaScript**: Run JS code in the page
@@ -300,8 +288,6 @@ Browser rendering process:
 ## 6. Complete Process Review
 
 Let's connect the entire process:
-
-<FullProcessDemo />
 
 ```
 Complete process from pressing power to visiting a website:

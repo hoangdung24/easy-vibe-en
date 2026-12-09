@@ -36,8 +36,6 @@ Open source is more than code sharing — it's a **global collaboration model**.
 
 Use the interactive component below to step through the complete process from Fork to Merge:
 
-<OpenSourceWorkflowDemo />
-
 ### 1.1 Process Overview
 
 ```
@@ -68,8 +66,6 @@ git commit -m "fix: correct typo in README install command"
 ## 2. Open Source Licenses
 
 Use the interactive component below to compare common open source licenses:
-
-<LicenseComparisonDemo />
 
 ### 2.1 Common Licenses
 

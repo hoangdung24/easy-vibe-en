@@ -40,8 +40,6 @@ For example, if a system is down for 43 minutes in a month (30 days = 43,200 min
 | 4 nines | 99.99% | 4.3 minutes | 52.6 minutes | E-commerce, SaaS |
 | 5 nines | 99.999% | 26 seconds | 5.26 minutes | Finance, payments |
 
-<AvailabilityCalculatorDemo />
-
 :::tip
 **SLA (Service Level Agreement)** is a formal commitment between a service provider and its customers. For example, AWS S3 promises 99.99% availability; if it fails to meet that, it issues proportional refunds. An SLA is not just a technical metric — it's a business contract. Violating an SLA means losing money.
 :::
@@ -77,8 +75,6 @@ Deploy services across multiple data centers (availability zones) within the sam
 ### Multi-Region Active-Active
 
 Deploy complete service replicas in different cities or even different countries, where each site can independently handle requests. This is the highest level of high availability architecture, but also the most complex — the core challenge is the latency and consistency issues of **cross-region data synchronization**.
-
-<FailoverStrategyDemo />
 
 | Architecture | Availability Level | Cost | Complexity | Use Cases |
 |------|-----------|------|--------|---------|

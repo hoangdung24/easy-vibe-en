@@ -138,8 +138,6 @@ The essence of layered architecture is **Separation of Concerns** and **dependen
 - All layers depend on Domain (business core, most stable)
 - **Reverse dependencies are forbidden** (e.g., Repository depending on Service)
 
-<LayeredArchitectureDemo />
-
 ### 2.2 Controller Layer
 
 **Responsibility**: The "receptionist" for requests
@@ -191,8 +189,6 @@ public class UserController {
 - Use `@Valid` for automatic parameter validation
 - Use DTOs to isolate frontend and backend data structures
 - Only do "translation" and "dispatching" — no business logic
-
-<ControllerLayerDemo />
 
 ### 2.3 Service Layer
 
@@ -252,8 +248,6 @@ public class UserService {
 - Throw business exceptions and let the Controller handle them uniformly
 - No dependency on HTTP concepts — reusable
 
-<ServiceLayerDemo />
-
 ### 2.4 Repository Layer
 
 **Responsibility**: The "warehouse keeper" of data
@@ -293,8 +287,6 @@ public interface UserRepository extends JpaRepository<User, Long> {
 - Repository is an interface — contains no business logic
 - Express query intent through method names
 - Use `@Query` for custom complex queries
-
-<RepositoryLayerDemo />
 
 ### 2.5 Domain Layer
 
@@ -350,8 +342,6 @@ public class User {
 - Business rules are encapsulated in Domain objects
 - The Domain layer is pure business logic, not dependent on any framework
 
-<DomainModelDemo />
-
 ---
 
 ## 3. DTO: The "Translator" Between Layers
@@ -392,8 +382,6 @@ Database Entity → Service Param/Result → Controller Request/Response → Fro
 **Key principle**:
 Each layer uses its own DTOs — never pass entities directly. DTOs contain only necessary fields, which avoids exposing internal implementation details and preserves the independence of each layer.
 
-<DtoFlowDemo />
-
 ---
 
 ## 4. Dependency Direction: The Iron Rule of Layered Architecture
@@ -432,8 +420,6 @@ public class OrderRepositoryImpl implements OrderRepository {
     // Implementation details
 }
 ```
-
-<DependencyDirectionDemo />
 
 ---
 
@@ -668,8 +654,6 @@ Proposed by Robert C. Martin, the system is divided into four concentric layers 
 - **Pros**: High testability, replaceable technology stack, clear business logic
 - **Cons**: Higher initial development cost, lots of inter-layer mapping code, risk of over-engineering in small projects
 - **Best for**: Complex business systems, projects requiring long-term maintenance
-
-<CleanArchitectureDemo />
 
 #### Hexagonal Architecture (Ports & Adapters)
 

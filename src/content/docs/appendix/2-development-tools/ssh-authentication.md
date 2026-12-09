@@ -20,8 +20,6 @@ title: "An Introduction to SSH and Key Authentication"
 
 👇 Try it out: Compare the difference between password login and key login
 
-<SSHAuthDemo />
-
 :::tip
 Password login = sending the password each time for the other side to verify (the password could be intercepted);
 Key login = proving "I have the key" without showing the key to anyone (the private key is never transmitted).

@@ -5,8 +5,6 @@ description: 'Deep dive into the Transformer architecture and attention mechanis
 
 In 2017, Google introduced the Transformer architecture in their paper "Attention Is All You Need," fundamentally changing the landscape of natural language processing. It abandoned traditional recurrent neural networks (RNNs) and relied solely on the attention mechanism to achieve stronger performance and higher training efficiency. Today, nearly all large language models — GPT, BERT, T5, LLaMA — are built upon the Transformer.
 
-<TransformerQuickStartDemo />
-
 ---
 
 ## 1. The Struggles of RNNs and the Breakthrough of Transformers
@@ -25,8 +23,6 @@ Before Transformers, the dominant approach for processing sequential data (such 
 
 Through the **Self-Attention mechanism**, Transformers allow the model to "see the entire sequence at a glance," directly computing relationships between any two positions without passing information step by step.
 
-<RnnVsTransformerDemo />
-
 :::tip
 - **Parallel computation**: Attention for all positions can be computed simultaneously, increasing training speed by tens of times
 - **Global perspective**: Directly captures long-range dependencies without sequence length limitations
@@ -38,8 +34,6 @@ Through the **Self-Attention mechanism**, Transformers allow the model to "see t
 
 The complete Transformer architecture consists of an **Encoder** and a **Decoder**, responsible for understanding input and generating output respectively.
 
-<TransformerArchitectureDemo />
-
 ### 2.1 Encoder
 
 Take the sentence "The balance in the bank account is insufficient" as an example. When the model processes the word "balance," it automatically computes relevance with other words:
@@ -49,8 +43,6 @@ Take the sentence "The balance in the bank account is insufficient" as an exampl
 - "balance" and function words like "the," "in" have low relevance (0.05-0.10)
 
 This relevance is not manually specified but automatically learned by the model from large amounts of data.
-
-<SelfAttentionDemo />
 
 ### 2.2 The Attention Computation Process
 
@@ -75,8 +67,6 @@ The Transformer attention mechanism draws inspiration from information retrieval
 **Value**: Represents "what is my content." The actual information to be passed, weighted and summed according to attention weights.
 
 The ingenuity of this design lies in the fact that **similarity computation (Q·K) and information transfer (V) are decoupled**. The model can learn that "which words to attend to" and "what information to extract after attending" are two independent problems.
-
-<QKVMechanismDemo />
 
 ### 3.2 Attention Computation Formula
 
@@ -110,8 +100,6 @@ Typical Transformers use 8 or 16 attention heads, with each head potentially foc
 - **Coreference heads**: Resolve pronoun references (e.g., "he" pointing to "John")
 - **Sentiment heads**: Identify positive/negative connotations and emotional tendencies
 - **Entity heads**: Recognize named entities like person names and place names
-
-<MultiHeadAttentionDemo />
 
 ### 4.2 Advantages of Multiple Heads
 
@@ -151,8 +139,6 @@ The decoder is also composed of multiple stacked layers, but each layer has thre
 2. **Cross-attention**: Connects the encoder and decoder, allowing the decoder to attend to the input sequence
 3. **Feed-forward neural network**: Same as in the encoder
 
-<TransformerArchitectureDemo />
-
 ### 5.3 Modern Variants: Encoder-Only vs Decoder-Only
 
 Although the original Transformer includes both encoder and decoder, modern large language models typically use only one of them:
@@ -175,8 +161,6 @@ The self-attention mechanism of Transformers is inherently **position-agnostic**
 ### 6.1 The Necessity of Positional Encoding
 
 To allow the model to perceive positional information, Transformers add **Positional Encoding** to the input embeddings. Positional encoding is a vector with the same dimension as word embeddings, directly added to them.
-
-<PositionalEncodingDemo />
 
 ### 6.2 Sinusoidal Positional Encoding
 

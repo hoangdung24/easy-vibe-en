@@ -22,8 +22,6 @@ Each node (Node) on the tree corresponds to an HTML tag. The nesting relationshi
 👇 **Try it out**:
 Hover your mouse over the HTML code on the left, and the corresponding node in the DOM tree on the right will be highlighted. It works the other way too. Each line of HTML tag corresponds to a node on the DOM tree.
 
-<WhatIsDomDemo />
-
 **Why understand the DOM?** Because the way JavaScript modifies pages is by manipulating this DOM tree — adding nodes, deleting nodes, modifying node content. And the core work that frontend frameworks do is help you automate these DOM operations. We'll mention the DOM repeatedly later — understanding it is the foundation for understanding framework principles.
 
 ---
@@ -35,8 +33,6 @@ First, let's explain the word "framework." In programming, a **Framework** is a 
 **Frontend frameworks** are frameworks specifically designed to help you **build web interfaces**. The most common ones today are Vue, React, Svelte, and Angular.
 
 So what problems do they actually solve? These three cards summarize the core logic:
-
-<FrameworkMotivationDemo />
 
 Let's expand on this step by step, starting from the most basic questions.
 
@@ -57,8 +53,6 @@ The question is: **Who is responsible for this "following change" process?**
 
 👇 **Try clicking**:
 Click the "Add Item" button and notice: the data (left) has already changed, but the UI (right) hasn't updated along with it — they're "disconnected." Click "Sync UI" to manually fix it.
-
-<DataUIGapDemo />
 
 ### 1.2 Motivation for Doning 't JavaScript Variable Changes Automatically Update the UI
 
@@ -132,16 +126,12 @@ This is why "only frameworks can automatically sync" — there's fundamentally n
 👇 **Try clicking**:
 First select "Native JavaScript," click "Execute," and notice — the variable changed but the UI didn't budge; you need to manually sync each position step by step. Then switch to "Using Framework" and click "Execute" again — once the variable changes, the framework automatically completes all steps, and the UI immediately catches up.
 
-<WhyNoAutoSyncDemo />
-
 ### 1.4 Comparison: Manual Sync vs. Auto Sync in Practice
 
 After understanding the principles, let's see how significant the difference is between manual sync and auto sync in a slightly more complex scenario.
 
 👇 **Try clicking**:
 The left side shows the "manual sync" approach without a framework — for each display area, you need to click the "Sync" button separately to update. The right side shows the "auto sync" approach with a framework — you just click "Add Item," and all display areas update automatically. Try intentionally not syncing a certain area on the left to see what happens.
-
-<ManualVsAutoSyncDemo />
 
 **This is the fundamental reason frontend frameworks exist: to add the ability for JavaScript variables to "automatically notify the UI to update when modified," eliminating errors caused by manual synchronization.**
 
@@ -195,8 +185,6 @@ This formula means:
 
 👇 **Try clicking**:
 Modify the data (State) on the left and observe how the UI on the right automatically changes. This is the intuitive manifestation of `UI = f(State)`.
-
-<DeclarativeFormulaDemo />
 
 ### 2.3 Motivation for Declarativing Better than Imperative
 
@@ -263,8 +251,6 @@ Your code looks like plain JavaScript assignment, but the compiled code contains
 👇 **Try clicking**:
 Select different framework tabs, click "Modify Data," and observe what steps each framework goes through "under the hood" to detect data changes and update the UI.
 
-<ReactivityMechanismDemo />
-
 ### 3.3 Comparison of Three Approaches
 
 | Comparison Dimension | Vue (Proxy) | React (Explicit Invocation) | Svelte (Compiler) |
@@ -306,8 +292,6 @@ Each component is independent. `ProductCard` doesn't need to know what code is i
 
 👇 **Try clicking**:
 Click the component name on the left to see its corresponding area on the page. Notice that the same `ProductCard` component is reused multiple times, each time displaying different data.
-
-<ComponentTreeDemo />
 
 ### 4.3 What Does a Component Look Like in Code
 
@@ -363,8 +347,6 @@ Each of these steps has computational cost. If your code frequently triggers DOM
 👇 **Try clicking**:
 Observe the time comparison between direct DOM operations and batch DOM operations. As the number of modifications increases, the "one-by-one operation" time rises sharply.
 
-<DomOperationCostDemo />
-
 ### 5.2 Method for Frameworksing Solve This Problem
 
 Since direct DOM operations are expensive, frameworks find ways to **reduce the number of DOM operations**. There are two specific strategies:
@@ -383,8 +365,6 @@ This way, no matter how data changes, the final operations on the real DOM are a
 
 👇 **Try clicking**:
 Click "Modify Data" and observe how the Virtual DOM compares the new and old trees to find changed nodes. Notice the "Real DOM" on the far right — only the truly changed parts flash.
-
-<VirtualDomDiffDemo />
 
 **Strategy Two: Compile-Time Precise Targeting (Svelte's Approach)**
 
@@ -413,8 +393,6 @@ Different frameworks distribute different amounts of work across these two phase
 
 👇 **Try clicking**:
 Click different framework tabs to see their position on the "Runtime ↔ Compile-time" spectrum, and their respective trade-offs in bundle size, runtime performance, and developer experience.
-
-<FrameworkSpectrumDemo />
 
 ### 6.3 Industry Trends
 

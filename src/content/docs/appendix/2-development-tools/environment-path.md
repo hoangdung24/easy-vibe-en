@@ -12,8 +12,6 @@ Every running program holds a set of "key=value" configurations called **environ
 
 Click on any variable in the list below to "view" its value in the terminal:
 
-<EnvVarOverviewDemo />
-
 ---
 
 ## 1. PATH: How Shell Finds the Command You Typed
@@ -26,8 +24,6 @@ $ echo $PATH
 ```
 
 Select a command and observe how Shell searches through directories step by step:
-
-<PathSearchDemo />
 
 **Three key rules**:
 - Directories listed earlier in PATH have higher priority
@@ -75,15 +71,11 @@ Environment variables are not broadcast to all programs — each process holds *
 
 The diagram below shows three levels. Export a new variable at the "User Level" and see whether it appears at the "Process Level":
 
-<EnvScopeDemo />
-
 ---
 
 ## 4. export: Determining Whether Child Processes Can Read a Variable
 
 When setting a variable, including or omitting `export` makes a completely different difference:
-
-<EnvExportDemo />
 
 To make a variable persist across sessions, write the `export` statement into a configuration file:
 
@@ -105,8 +97,6 @@ When calling APIs from OpenAI, Anthropic, DeepSeek, and others, your key is esse
 
 The most common mistake is hardcoding the key directly in source code:
 
-<ApiKeyDangerDemo />
-
 ---
 
 ## 6. Local Development: Managing Keys with .env Files
@@ -115,15 +105,11 @@ During local development, store keys in a `.env` file in the project root direct
 
 Configure on the left, read on the right — switch languages to see both approaches:
 
-<DotEnvDemo />
-
 ---
 
 ## 7. Production: Let the Runtime Platform Inject Keys
 
 `.env` is a convenience tool for the development phase. On servers and cloud platforms, the **runtime environment** should be responsible for injecting keys. The code itself should be completely unaware of where the keys are stored:
-
-<ServerSecretDemo />
 
 ---
 

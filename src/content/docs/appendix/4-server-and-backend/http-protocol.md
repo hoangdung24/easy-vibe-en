@@ -26,8 +26,6 @@ title: "Principles of HTTP Protocol: Frontend-Backend Communication"
 
 HTTP has undergone several major upgrades since its creation in 1991.
 
-<HttpProtocolDemo />
-
 ### 1.1 Version Comparison
 
 | Version | Year | Core Improvement | Key Feature |

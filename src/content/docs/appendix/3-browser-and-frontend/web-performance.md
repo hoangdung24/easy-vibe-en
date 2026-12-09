@@ -167,8 +167,6 @@ Final image
 👇 **Try it out**:
 The demo below shows how the browser renders a page. Click "Next" to observe each stage of rendering:
 
-<PerformanceOverviewDemo />
-
 **Common rendering optimization techniques:**
 
 - **Reduce reflows and repaints**: Avoid frequent DOM modifications, use `transform` and `opacity` instead of `top` and `width`
@@ -198,8 +196,6 @@ The problem is: **there's only one of them**. If they're executing complex JavaS
 :::
 👇 **Try it out**:
 The demo below compares synchronous computation and Web Workers. Click "Start Calculation" and observe whether the page lags:
-
-<PerformanceMetricsDemo />
 
 **Common interaction optimization techniques:**
 
@@ -369,6 +365,8 @@ Split large files into small ones and load on demand. For example, when users vi
 
 ```js
 // Before: all code in one file, loaded at once
+import About from './views/About.vue'
+import Contact from './views/Contact.vue'
 // ... 10 more pages
 
 // After: lazy loading, load when visited
@@ -544,8 +542,6 @@ Having covered so much theory, let's look at the most common performance issues 
 👇 **Try it out**:
 The demo below compares lazy loading vs. no lazy loading. Observe the network requests:
 
-<ImageOptimizationDemo />
-
 ### 4.2 Slow First Screen Loading
 
 **Symptoms**: User opens webpage, blank screen for a long time.
@@ -614,8 +610,6 @@ const routes = [
 
 👇 **Try it out**:
 The demo below compares regular lists vs. virtual lists:
-
-<VirtualScrollingDemo />
 
 2. **Throttle scroll events** (Throttle):
 

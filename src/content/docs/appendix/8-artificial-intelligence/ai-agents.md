@@ -4,8 +4,6 @@ title: "Principles of AI Agents and Tool Calling"
 
 > 💡 **Learning Guide**: This chapter requires no programming background. Through interactive demos, you'll gain a deep understanding of how AI Agents work. We'll start from the basics of "tool calling" and work our way up to how Agents plan, remember, and collaborate.
 
-<AgentQuickStartDemo />
-
 ## 0. Introduction: From "Talking" to "Doing"
 
 You've probably used chatbots like ChatGPT or Claude. They're powerful, but have one obvious limitation:
@@ -72,8 +70,6 @@ External system executes tool → Returns result: "Sunny, 25°C"
 LLM generates final answer: "The weather in Beijing today is sunny, temperature is 25 degrees..."
 ```
 
-<AgentToolUseDemo />
-
 **Key point**: The essence of Tool Calling is that the **LLM generates structured text** telling the external system what to do.
 
 ---
@@ -104,8 +100,6 @@ If you let the LLM generate a report "in one shot," the results are often:
 ### 2.2 Solution: Planning
 
 An Agent acts like a **project manager**, first breaking down the big task into small steps:
-
-<AgentPlanningDemo />
 
 **Core planning process**:
 
@@ -144,8 +138,6 @@ Without memory, an Agent cannot provide **personalized** services.
 
 Agents typically use three types of memory working together:
 
-<AgentMemoryDemo />
-
 **Division of labor among three types of memory**:
 
 | Memory Type | Purpose | Stored Content | Persistence |
@@ -160,8 +152,6 @@ Agents typically use three types of memory working together:
 
 Now let's integrate the three core capabilities and look at the complete workflow of an Agent:
 
-<AgentWorkflowDemo />
-
 The **perceive-decide-act-observe** loop continues until the task is complete.
 
 ---
@@ -169,8 +159,6 @@ The **perceive-decide-act-observe** loop continues until the task is complete.
 ## 5. Agent Capability Levels
 
 Not all Agents are equally powerful. Based on their capabilities, Agents can be divided into multiple levels:
-
-<AgentLevelDemo />
 
 **Description of each level**:
 
@@ -188,8 +176,6 @@ Not all Agents are equally powerful. Based on their capabilities, Agents can be 
 ## 6. Core Architecture of an Agent
 
 A typical Agent consists of the following modules:
-
-<AgentArchitectureDemo />
 
 **Detailed explanation of each module**:
 
@@ -230,8 +216,6 @@ Limits risks: permission allowlists, budget caps, confirmation for sensitive ope
 ## 7. Framework Comparison
 
 There are many mainstream Agent development frameworks today, including LangChain, LlamaIndex, CrewAI, AutoGen, and Anthropic's official Claude Agent SDK. Each has its own characteristics and is suited for different scenarios.
-
-<FrameworkComparisonDemo />
 
 ### 7.1 Core Difference: Official Native vs Third-Party Wrappers
 
@@ -353,6 +337,7 @@ Let's build a simple Agent using Python:
 ### 8.1 Basic Version: Single-Tool Agent
 
 ```python
+import json
 
 class SimpleAgent:
     """Simplest Agent: Understand intent → Select tool → Execute """
@@ -401,6 +386,7 @@ print(agent.run("How's the weather in Beijing?"))
 ### 8.2 Advanced Version: Multi-Tool + Planning
 
 ```python
+import re
 
 class PlanningAgent:
     """Agent with planning capability: Decompose task → Execute step by step """
@@ -495,8 +481,6 @@ print(f"\n✅ Result: {result}")
 
 ## 10. Challenges and Limitations
 
-<AgentChallengesDemo />
-
 ### 10.1 Technical Challenges
 
 **1. Planning Instability**
@@ -533,8 +517,6 @@ Agents may be tricked into executing dangerous operations.
 ---
 
 ## 11. Future Trends
-
-<AgentFutureDemo />
 
 ### 11.1 Technology Evolution Directions
 

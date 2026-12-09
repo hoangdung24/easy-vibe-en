@@ -39,8 +39,6 @@ Input x3 ──→ ×w3 ──┘
 
 Mathematical expression: **y = f(w₁x₁ + w₂x₂ + w₃x₃ + b)**
 
-<NeuronDemo />
-
 ### Activation Functions: Why Nonlinearity Matters
 
 Without activation functions, no matter how many layers of neurons you stack, the result is always equivalent to a single linear transformation (matrix multiplication). Activation functions introduce **nonlinearity**, enabling the network to learn complex patterns.
@@ -141,8 +139,6 @@ Think of a neural network as an assembly line. When a product (prediction) has a
 
 Different types of data require different network architectures. Choosing the right architecture gets you twice the results with half the effort.
 
-<NetworkLayersDemo />
-
 ### 3.1 CNN (Convolutional Neural Network)
 
 CNN is the king of image processing. The core idea: slide small convolution kernels across the image to extract local features.
@@ -201,8 +197,6 @@ Input sequence → Embedding + Positional Encoding → [Multi-Head Attention →
 | Scalability | The larger the model and the more data, the better the performance (Scaling Law) |
 
 **Intuition for self-attention**: When reading the sentence "The cat sat on the mat because **it** was tired," "it" needs to attend to "cat" to understand the meaning. Self-attention lets the model learn this kind of association — computing a "relevance score" for every pair of tokens in the sequence.
-
-<NetworkArchitectureDemo />
 
 ## 4. The Art of Training
 

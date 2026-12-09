@@ -5,7 +5,22 @@ description: 'Start with prompt design, official documentation, and service-cons
 
 ## Chapter overview
 
-</ClientOnly>
+
+
+The prototype from the previous chapter can already test its page structure and interaction flow, but its generated results still come from mock data. In this chapter, we will connect one of its core actions to a real AI service.
+
+Adding AI is not simply a matter of copying some API code. We must deal with three things at the same time: **how to describe the task, how to read the official documentation, and how to place the call safely inside the product flow.**
+
+We will first establish a general method, then look at text, image understanding, image generation, speech, and video. Model names and console interfaces keep changing, so the examples here explain the structure. When you build your own version, copy the current model ID and parameters from the service's official documentation.
+
+
+
+<div style="margin: 50px 0;">
+  1. **Define the task** — Prepare a business prompt
+1. **Read the docs** — Find the endpoint and parameters
+1. **Connect the service** — Complete a safe API call
+1. **Add more modalities** — Images, speech, and video
+
 </div>
 
 ## 1. Decide which feature to connect
@@ -23,8 +38,6 @@ If your page has a different feature, it will need a different capability. For e
 - Making a product photo move requires image-to-video generation.
 
 Before choosing a service, look at the page once more: what will the user submit, and what do they expect to see at the end? Once those two points are clear, it is usually easy to tell whether you need a text, image, speech, or video model.
-
-<AiCapabilityGuide />
 
 ### 1.1 One feature may need several steps
 
@@ -228,6 +241,8 @@ Return JSON so I can display the result on the page.
 The [SiliconFlow model catalog](https://cloud.siliconflow.cn/models) can be filtered to show currently available vision models. This section uses `Qwen/Qwen3-VL-8B-Instruct` to illustrate the input structure; confirm the current model ID before running it.
 
 ```python
+import base64
+import os
 from openai import OpenAI
 
 client = OpenAI(
@@ -418,6 +433,20 @@ When generating video from a real person's photo or voice, a trademark, or copyr
 Keep four pieces of information while debugging: the time, request type, HTTP status, and Request ID or Trace ID. Never write the API key, a complete user recording, or sensitive business data into logs.
 
 ## 12. 📚 Chapter assignment
+
+
+
+  <p>Choose one button on the page that genuinely needs AI. The first version only needs one capability; you do not have to add text, image, speech, and video all at once.</p>
+
+  <ol>
+    <li>Find the current model ID and smallest example in the official documentation.</li>
+    <li>Give the example to the AI IDE and connect it to the button on the page.</li>
+    <li>Store the API key in a server environment variable and add waiting and failure messages.</li>
+    <li>Make a real call, then confirm in Usage or the logs that it reached the service.</li>
+  </ol>
+
+  <p>When it works, save one screenshot and explain in one sentence what AI helps the user do on this page. Confirm permission before using someone else's image, voice, or real-person material.</p>
+
 
 ## Next step
 

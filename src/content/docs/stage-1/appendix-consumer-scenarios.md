@@ -5,6 +5,12 @@ description: 'This document summarizes creative application directions of LLM la
 
 ## Chapter Overview
 
+
+
+This document summarizes <strong>creative application directions of LLM large models in C-End consumer scenarios</strong>. Unlike B-End products that focus on efficiency and pain points, C-End products put stronger emphasis on <strong>building feelings, psychological cues, and atmosphere</strong>, so users can gain emotional resonance and delightful experiences during use.
+
+
+
 ## Quick Atmosphere Selection
 
 <el-card shadow="hover" style="margin-top: 16px; margin-bottom: 24px; border-left: 5px solid #ec4899;">

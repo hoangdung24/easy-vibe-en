@@ -31,6 +31,7 @@ requests.get(url)   # This is still an API
 
 ```python
 # HTTP approach: handle all details yourself
+import requests
 response = requests.post(
     "https://api.deepseek.com/v1/chat/completions",
     headers={"Authorization": "Bearer sk-xxx"},
@@ -64,27 +65,19 @@ result = response.choices[0].message.content
 
 ### 1.2 Three Types of API Comparison
 
-<ApiTypesComparison />
-
 ### 1.3 Function API vs HTTP API: What's the Difference
 
 Many beginners wonder: what's the real difference between function APIs and HTTP APIs? How to tell them apart when reading documentation?
 
-<ApiFunctionVsHttp />
-
 ### 1.4 How to Read Different Types of API Documentation
 
 Different types of API documentation have different focus areas:
-
-<DocumentTypesComparison />
 
 ---
 
 ## 2. A Complete API Call
 
 👇 **Try it out**: Click the button below to observe a complete API request-response flow:
-
-<ApiRequestDemo />
 
 ### 2.1 Four Stages of an API Call
 
@@ -120,8 +113,6 @@ When calling a Web API, you need to tell the server what you want to do. That's 
 | You want to change the flavor | "No peanuts in the Kung Pao Chicken" | **PATCH** - Partial modification |
 | You don't want it anymore | "Never mind, cancel that dish" | **DELETE** - Delete data |
 
-<HttpMethodsDemo />
-
 :::caution
 **Idempotency**: Do multiple executions produce the same result?
 
@@ -148,8 +139,6 @@ When the server responds, it first returns a status code telling you whether the
 
 ### 4.1 Status Code Categories
 
-<StatusCodeCategories />
-
 ### 4.2 Common Status Codes Explained
 
 | Status Code | Meaning | Typical Scenario | Client Handling |
@@ -164,8 +153,6 @@ When the server responds, it first returns a status code telling you whether the
 | **500 Internal Server Error** | Server error | Server-side problem | Tell user to retry later |
 
 👇 **Try it out**: Click the button below to learn about common status codes:
-
-<StatusCodeDemo />
 
 ---
 
@@ -202,8 +189,6 @@ API documentation is like a combination of a manual and a menu. You don't need t
 
 Open any API documentation (like OpenAI or DeepSeek), and you only need to find these things:
 
-<ApiDocumentDemo />
-
 | Item | Description | Example |
 | :--- | :--- | :--- |
 | **Base URL** | Root address of the API | `https://api.deepseek.com` |
@@ -225,8 +210,6 @@ Open any API documentation (like OpenAI or DeepSeek), and you only need to find 
 ## 7. Hands-on Practice: Simulate API Calls
 
 Practice makes perfect. Here's a simulated API where you can fill in any parameters and change any address to see what happens.
-
-<ApiPlayground />
 
 Try triggering these scenarios:
 - ✅ **Successful request**: Enter the correct Endpoint and API Key

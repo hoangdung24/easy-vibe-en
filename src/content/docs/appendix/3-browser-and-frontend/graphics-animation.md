@@ -45,8 +45,6 @@ When you're ready to start drawing, you first need to understand that the ruler 
 
 👇 Drag the small dot below to intuitively feel the coordinate origin and direction in computer graphics:
 
-<CoordinateSystemDemo />
-
 ### 2.2 Seasoning Your Magic Paintbrush
 
 With the coordinate system in place, we can summon the paintbrush (called `Context`, or abbreviated `ctx` in code). Just like painting with a real palette, the Canvas API design perfectly follows three steps of physical painting:
@@ -58,8 +56,6 @@ With the coordinate system in place, we can summon the paintbrush (called `Conte
 Since Canvas is a pure bitmap canvas with "no regrets once drawn," once you paint, it immediately dries into pixels and cannot be undone as independent objects.
 
 👇 Try selecting different shapes and colors in the demo below to see how the underlying code executes the "three-step" process described above:
-
-<CanvasBasicsDemo />
 
 ---
 
@@ -78,8 +74,6 @@ Due to the human eye's "persistence of vision," during 60 per-second cycles of [
 
 👇 Adjust the playback speed in the demo below and observe how the displacement of each frame connects into fluid motion:
 
-<AnimationLoopDemo />
-
 ---
 
 ## 4. Blind Man's Bluff: Approach to handling Click Interactions in Canvas
@@ -96,8 +90,6 @@ No matter how many elements are on your canvas, mouse hover or click events are 
 
 👇 Try using the mouse (click, drag, hover) or keyboard (arrow keys to move) below to experience this low-level interaction logic of "manually calculating distances":
 
-<EventHandlingDemo />
-
 ---
 
 ## 5. Liberating Computing Power: Particle Systems and Visual Magic
@@ -112,8 +104,6 @@ Its core approach is incredibly simple yet effective:
 Your browser can instantly become a dream factory producing fireworks, snowstorms, and explosions.
 
 👇 Click different effects, adjust gravity and particle count, and observe how they present complex swarm visuals through the simplest physics and math formulas:
-
-<ParticleSystemDemo />
 
 ---
 
@@ -133,8 +123,6 @@ Here are the "body-guard techniques" that real engine experts use to rescue fram
    Switching from red to blue in the palette is expensive at the low level. If the canvas has 1,000 red circles and 1,000 blue circles scattered alternately, the fastest approach is: prepare the red paint first, iterate and paint all red circles, then switch to blue paint and paint all blue circles. This is the famous Batch Rendering concept.
 
 👇 Pull the object count above 3,000 and watch the webpage plummet into the abyss of lag, then sequentially turn on the "optimization techniques" switches in the bottom right to witness real frame rate rescue firsthand:
-
-<PerformanceDemo />
 
 ---
 

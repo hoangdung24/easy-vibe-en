@@ -64,8 +64,6 @@ They exist not to make pages look more professional, but so that when a team dis
 
 The names alone only tell you so much. These two controls look almost identical. Open each one and choose an option to see how they behave differently.
 
-<UiSpecLookalikeControlsDemo />
-
 Apple's guidelines give each control its own page. Compare [Pop-up buttons](https://developer.apple.com/design/human-interface-guidelines/pop-up-buttons) and [Pull-down buttons](https://developer.apple.com/design/human-interface-guidelines/pull-down-buttons).
 
 ## What you will learn
@@ -92,8 +90,6 @@ Let's start with an example. Here are two versions of the same project list page
 - Try the switches above the right-hand preview. See what the page looks like when you turn off each improvement
 - Drag the “Squint test” slider. Once the pages blur, everything on the left still competes for your attention. On the right, only the title and primary button stand out
 
-<UiSpecHierarchyCompareDemo />
-
 Many buttons aren't usable not because the border radius is wrong, but because:
 
 - There are too many primary buttons, and users don't know which one to click
@@ -118,8 +114,6 @@ So what design guidelines really provide is not a "skin" but a set of **judgment
 The five rows above give you a broad overview. How much is there when you open a real set of design guidelines?
 
 Let's count the topics in Apple's table of contents. Click a few topics below, then use the switches above them to find the ones related to pages and buttons.
-
-<UiSpecSpecMapDemo />
 
 In this chapter, we'll focus on understanding the parts that matter most for pages and buttons. For the full table of contents, open [Apple HIG](https://developer.apple.com/design/human-interface-guidelines/).
 
@@ -160,13 +154,9 @@ When you start thinking at this level of granularity, the pages you design will 
 
 What does it mean to define something precisely enough? Try it with an ordinary button. When you say “add a button,” you might picture something blue, with rounded corners and a height of 40. A mature guideline follows up with 10 more questions. The specification below lists them one by one. Click through the items on the left to see how much detail each answer needs.
 
-<UiSpecButtonSpecDemo />
-
 As you click through, you'll see that color, corner radius, and font size are a small part of the specification. You've given enough detail when another designer or engineer can build the exact same thing without asking you for clarification.
 
 States and behavior are the easiest details to miss because a static screenshot can't show them. Try the demo below. Hover over the button, press and hold it, use Tab to focus it, then click “Publish project” to see the whole sequence.
-
-<UiSpecButtonStatesDemo />
 
 To see what the official buttons look like, open Apple's [Buttons](https://developer.apple.com/design/human-interface-guidelines/buttons) and Material's [Buttons](https://m3.material.io/components/buttons/overview) guidelines.
 
@@ -206,8 +196,6 @@ If you reference Apple for page design, focus on:
 
 What do those tips look like on a real page? Hover over a layer on the left, or click to keep it highlighted. The preview on the right shows where it sits and what draws your attention to it. Turn on “Show guides” to see how the spacing is distributed.
 
-<UiSpecPageAnatomyDemo />
-
 Look for three details in the preview on the right.
 
 - **Font size, weight, and contrast establish the hierarchy.** The largest text appears only once, and bold is used selectively across headings
@@ -219,8 +207,6 @@ For Apple's official guidance, see [Layout](https://developer.apple.com/design/h
 #### Interactive figure — When fewer borders make a page clearer
 
 “Use whitespace, font sizes, and grouping to create order” might sound like an instruction to delete every border. Is that all it takes? Click through the three steps in order and see when the groups start to become clear.
-
-<UiSpecGroupingDemo />
 
 At step three, you'll see what spacing does. Put related content close together and it reads as a group even without a border. **Group the content first, then decide whether it needs a border.** Add a tinted background or an outline only when a group needs a more visible boundary.
 
@@ -247,8 +233,6 @@ If you reference Material for page design, focus on:
 Clear responsibilities sound simple. How do you assign them? Material divides a page into three jobs. Navigation tells you where to go, content tells you what to look at, and actions tell you what you can do. Each action also needs to make clear what it affects.
 
 The figure below breaks down a page this way. Hover over an item on the left and see where the solid and dashed lines go.
-
-<UiSpecPageSkeletonDemo />
 
 Look for three things as you explore.
 
@@ -284,8 +268,6 @@ If you reference Fluent for button design, focus on:
 
 What does controlling visual priority look like in practice? Try it in the demo below.
 
-<UiSpecFluentButtonsDemo />
-
 ### 2.5 Reference Atlassian: Learn to systematically manage pages and buttons
 
 The Atlassian Design System is especially suited for situations where "one team builds many pages." It emphasizes:
@@ -305,8 +287,6 @@ If you reference Atlassian for pages and buttons, the most valuable aspects are:
 
 Shared rules can sound abstract. Drag the sliders on the right, then turn on “Each page does its own thing” to see what changes when the pages use their own rules.
 
-<UiSpecTokensDemo />
-
 ## 3. When designing pages, which parts of the guidelines should you reference
 
 When you look at a design system, don't start by asking "does this page look good?" Instead, start by asking the following questions.
@@ -324,8 +304,6 @@ If the three layers aren't differentiated, the page becomes "everything is impor
 
 Drag the slider below to separate the three layers yourself.
 
-<UiSpecThreeLayersDemo />
-
 ### 3.2 Does the page layout serve the task rather than just stacking modules
 
 When referencing guidelines, pay special attention to:
@@ -337,8 +315,6 @@ When referencing guidelines, pay special attention to:
 
 
 That last point is worth a closer look. Giving secondary information less emphasis often comes down to putting it where it belongs.
-
-<UiSpecTaskFlowLayoutDemo />
 
 ### 3.3 Do the page actions have clear priorities
 
@@ -384,8 +360,6 @@ Common button roles can be classified as:
 
 Here's what these buttons look like on a page.
 
-<UiSpecRoleSamplesDemo />
-
 ### 4.2 Don't put too many Primary Buttons on one page
 
 This is the most common trap for beginners.
@@ -401,8 +375,6 @@ You can borrow the common approach used across many design systems:
 #### Your turn to decide
 
 Now try applying the rule. The page below has 5 buttons that look identical. Which one should be the primary button?
-
-<UiSpecButtonDecisionDemo />
 
 After trying it, you'll see that the decision comes down to three questions. What does the user most want to accomplish? Which actions just support that goal? Which action can't be undone? Ask yourself these three questions the next time you prioritize buttons.
 

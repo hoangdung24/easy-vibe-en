@@ -15,7 +15,22 @@ It is a little like building blocks while looking at a picture. You do not have 
 
 ## What this lesson is for
 
-</ClientOnly>
+
+
+We will begin with a screenshot from a real product and create a small project that runs in the browser. You may choose a product homepage, a data dashboard, or a simple game.
+
+This lesson practices one thing: <strong>find a screenshot you like, give it to AI, and say in your own words what you want to make.</strong>
+
+You do not need to know how to code or prepare a complete requirements document. Let AI create the first version, look at the result, and then describe what should change.
+
+
+
+<div style="margin: 50px 0;">
+  1. **Choose an image** — Find one page you like
+1. **Give it to AI** — Drag it into the chat
+1. **Say one sentence** — Ask AI to build it
+1. **Keep improving** — Fix one difference at a time
+
 </div>
 
 ## 1. Choose the kind of work you want
@@ -267,6 +282,19 @@ If one item fails, tell Trae exactly what you observed and ask it to fix only th
 Login, payment, group chat, and online multiplayer are not part of today's lesson. One finished small page is more valuable than ten unfinished beginnings.
 :::
 ## 📚 Assignment
+
+
+
+  <p>Choose a webpage or game image you like, give it to AI, and reproduce only one screen.</p>
+
+  <ol>
+    <li>Keep the reference screenshot.</li>
+    <li>Generate the page and improve one part you dislike.</li>
+    <li>Save a screenshot of the revised work.</li>
+  </ol>
+
+  <p>When presenting, place the reference and your work side by side and explain the change you made.</p>
+
 
 ## What to remember
 

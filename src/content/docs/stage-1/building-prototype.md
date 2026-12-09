@@ -5,7 +5,32 @@ description: 'Experience the complete loop from business analysis to multi-page 
 
 ## Chapter Introduction
 
-</ClientOnly>
+
+
+In the previous chapter, we learned how to <strong>find a great idea</strong> - starting from user needs and finding directions people are willing to pay for. But finding direction is only step one. <strong>What really tests a product manager is: how to turn vague requirements into a usable product.</strong>
+
+In this chapter, we solve one <strong>real-world problem</strong>: your boss throws one sentence at you, "Use AI to improve the efficiency of publishing products to e-commerce platforms." How do you turn that into a <strong>usable product prototype</strong>?
+
+Unlike building Snake or a calculator, <strong>real business work cannot rely on imagined features</strong>:
+
+1. <strong>Clarify pain points</strong>: talk to operations and dig out the <strong>real pain points</strong> hidden behind the vague phrase "improve efficiency"
+2. <strong>Prioritize</strong>: among many problems, solve the <strong>most painful one</strong> first, instead of trying to do everything at once
+3. <strong>Validate quickly</strong>: use an AI IDE to build a <strong>single-page prototype</strong> first; once it works, expand to multiple pages
+4. <strong>Deliver something usable</strong>: finally deliver an <strong>e-commerce asset workbench that can be demonstrated and operated</strong>
+
+We will learn the shift from <strong>building toys to building applications</strong>, and learn how to <strong>empathize and think from real customer needs</strong>.
+
+
+
+:::note
+This chapter contains some business terms. If you do not understand one, ask AI for an explanation.
+:::
+<div style="margin: 50px 0;">
+  1. **Requirement Analysis** — From vague to concrete
+1. **Single-Page Validation** — Implement the core gameplay
+1. **Multi-Page Expansion** — Complete application structure
+1. **Polish and Refine** — Improve user experience
+
 </div>
 
 ## 1. Define Requirements Before Writing Code
@@ -190,14 +215,11 @@ A beginner trap is "more features = better." In reality, users need you to solve
 This is what must be clear before coding. Code is just a tool; **understanding users and locking the right problem** is step one.
 
 <div style="margin: 50px 0;">
-  <ClientOnly>
-    <StepBar :active="1" :items="[
-      { title: 'Requirement Analysis', description: 'From vague to concrete' },
-      { title: 'Single-Page Validation', description: 'Implement the core gameplay' },
-      { title: 'Multi-Page Expansion', description: 'Complete application structure' },
-      { title: 'Polish and Refine', description: 'Improve user experience' }
-    ]" />
-  </ClientOnly>
+  1. **Requirement Analysis** — From vague to concrete
+1. **Single-Page Validation** — Implement the core gameplay
+1. **Multi-Page Expansion** — Complete application structure
+1. **Polish and Refine** — Improve user experience
+
 </div>
 
 ## 2. Build a Prototype in 10 Minutes: Let AI IDE Implement the Core Gameplay
@@ -393,14 +415,11 @@ Common handling patterns:
 ## 3. Expand from Single-Page to Multi-Page Application
 
 <div style="margin: 50px 0;">
-  <ClientOnly>
-    <StepBar :active="2" :items="[
-      { title: 'Requirement Analysis', description: 'From vague to concrete' },
-      { title: 'Single-Page Validation', description: 'Implement the core gameplay' },
-      { title: 'Multi-Page Expansion', description: 'Complete application structure' },
-      { title: 'Polish and Refine', description: 'Improve user experience' }
-    ]" />
-  </ClientOnly>
+  1. **Requirement Analysis** — From vague to concrete
+1. **Single-Page Validation** — Implement the core gameplay
+1. **Multi-Page Expansion** — Complete application structure
+1. **Polish and Refine** — Improve user experience
+
 </div>
 
 Once the core gameplay logic is roughly generated, we can continue building remaining pages. For example, many settings buttons may still do nothing.
@@ -419,14 +438,11 @@ At this stage, manually click through the key flows you care about and confirm i
 ## 4. Make the Prototype Feel Real
 
 <div style="margin: 50px 0;">
-  <ClientOnly>
-    <StepBar :active="3" :items="[
-      { title: 'Requirement Analysis', description: 'From vague to concrete' },
-      { title: 'Single-Page Validation', description: 'Implement the core gameplay' },
-      { title: 'Multi-Page Expansion', description: 'Complete application structure' },
-      { title: 'Polish and Refine', description: 'Improve user experience' }
-    ]" />
-  </ClientOnly>
+  1. **Requirement Analysis** — From vague to concrete
+1. **Single-Page Validation** — Implement the core gameplay
+1. **Multi-Page Expansion** — Complete application structure
+1. **Polish and Refine** — Improve user experience
+
 </div>
 
 After multi-page structure is in place, the final step is moving from "runs" to "feels smooth and professional." That means walking the entire user flow end to end and asking AI to fix any broken parts until you can refresh and run full flows from zero as a new user.
@@ -521,6 +537,35 @@ Besides manual user-flow testing, you can also ask AI to do requirement coverage
 AI will usually return a checklist. Use it to decide whether to continue iterating. After several rounds, you can get a much stronger prototype.
 
 ## 5. 📚 Assignment: Recreate Your Own Douyin E-commerce Workbench
+
+
+
+<p>
+    Follow this chapter's approach and complete one full loop:
+  </p>
+
+  <ul>
+    <li>
+      <strong>Full-loop practice</strong>
+      <ul>
+        <li>Business requirement prompt generation → single-page prototype generation → multi-page prototype generation</li>
+      </ul>
+    </li>
+    <li>
+      <strong>Share your result</strong>
+      <ul>
+        <li>Take screenshots of your application and share them with everyone</li>
+      </ul>
+    </li>
+    <li>
+      <strong>Thinking question</strong>
+      <ul>
+        <li>Reserve space for next chapter ("Integrating LLM and text-to-image capabilities"). Think in advance: how can your workbench embed AI copywriting, image generation, and script generation?</li>
+      </ul>
+    </li>
+  </ul>
+
+
 
 ## Next Step
 

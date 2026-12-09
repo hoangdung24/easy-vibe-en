@@ -42,14 +42,11 @@ You will build a movie website with recommendation capabilities:
 The requirements document for this project is on GitHub: [View PRD](https://github.com/datawhalechina/easy-vibe/blob/main/docs/en/stage-2/assignments/movie-recommendation-springboot/PRD.md)
 :::
 <div style="margin: 32px 0;">
-  <ClientOnly>
-    <StepBar :active="0" :items="[
-      { title: 'Requirements', description: 'Read PRD, define recommendation strategy, behavior data, and admin scope' },
-      { title: 'Scaffold', description: 'Use AI to generate list, detail, recommendation, and admin pages' },
-      { title: 'Iterate', description: 'Add recommendation logic, behavior tracking, and admin management' },
-      { title: 'Launch', description: 'End-to-end testing, deploy, and prepare demo' }
-    ]" />
-  </ClientOnly>
+  1. **Requirements** — Read PRD, define recommendation strategy, behavior data, and admin scope
+1. **Scaffold** — Use AI to generate list, detail, recommendation, and admin pages
+1. **Iterate** — Add recommendation logic, behavior tracking, and admin management
+1. **Launch** — End-to-end testing, deploy, and prepare demo
+
 </div>
 
 ## Part 1: Requirements Analysis

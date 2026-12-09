@@ -13,8 +13,6 @@ Before we begin, it's recommended to brush up on two foundational topics:
 
 ## 0. Introduction: What Exactly Overview of That `localhost:5173` You See Every Day
 
-<DevServerFlowDemo />
-
 Every developer's daily routine includes this line of output:
 
 ```
@@ -45,8 +43,6 @@ A building can simultaneously have a restaurant (room 80), a cafe (room 443), an
 👇 **Try it out**:
 Click the "room numbers" below to simulate connecting to different ports. Notice what happens when a port is "open" (a program is listening) versus "closed."
 
-<PortAnalogyDemo />
-
 ### 1.2 Port Number Ranges
 
 A port number is an integer between **0–65535** (65,536 total). These ports are divided into three ranges:
@@ -63,8 +59,6 @@ A port number is an integer between **0–65535** (65,536 total). These ports ar
 
 👇 **Try it out**:
 Enter a port number or service name to search. Click any row to expand and see usage examples.
-
-<CommonPortsDemo />
 
 ---
 
@@ -86,8 +80,6 @@ When you type `http://localhost:3000` in your browser, here's what happens:
 
 👇 **Try it out**:
 Click "Send Request" to observe the complete journey of a data packet. Then click the "alias cards" below to learn about the different ways to write localhost and their differences.
-
-<LocalhostLoopbackDemo />
 
 ### 2.2 `localhost` vs `127.0.0.1` vs `0.0.0.0`
 
@@ -134,8 +126,6 @@ Common conflict scenarios:
 
 👇 **Try it out**:
 Try starting services multiple times in the simulator below. When a port conflict occurs, compare how "direct start" and "smart start" handle it differently.
-
-<PortConflictDemo />
 
 ### 3.2 Troubleshooting and Resolution
 
@@ -214,8 +204,6 @@ How the proxy works: The Vite dev server "forwards" requests on your behalf. The
 
 👇 **Try it out**:
 Select an issue you've encountered, and follow the steps to troubleshoot. Click "Execute" on each step to see the output.
-
-<PortTroubleshootDemo />
 
 ---
 

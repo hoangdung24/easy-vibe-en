@@ -5,10 +5,23 @@ description: 'Use your AI-enabled prototype from beginning to end, ask someone e
 
 ## What this chapter is for
 
-</ClientOnly>
-</div>
 
-<ProductFinishMap />
+
+In the previous chapters, we started from an idea, built an interactive prototype, and made the AI feature on the page work.
+
+You already know what to enter and where to click. A person opening the page for the first time may not even find the first step. If nothing appears immediately after a click, they may think the page is broken.
+
+We will not add new features in this chapter. We will use the product from beginning to end, fix the places where people are likely to get stuck, and then ask someone else to try it. The result will be a project you can confidently share.
+
+
+
+<div style="margin: 50px 0;">
+  1. **Use it yourself** — Go from the beginning to the result
+1. **Fix the blockers** — Waiting, results, and failures
+1. **Ask someone to try** — Observe before helping
+1. **Prepare and share** — Help others understand the project
+
+</div>
 
 ## 1. Use your product from beginning to end
 
@@ -234,4 +247,39 @@ Do not start an unfamiliar topic merely to appear original. A small problem from
 Open the shared link one last time and complete the whole journey. Confirm that other people can open it, AI returns a result, and no API key appears on the page or in a screenshot. If you used someone else’s image, audio, or document, confirm that you have permission.
 
 ## 6. 📚 Assignment
+
+
+
+  <p>Do not add another feature. Prepare the current work and put it in the hands of one real person.</p>
+
+  <ol>
+    <li>
+      <strong>Use it completely once</strong>
+      <ul>
+        <li>Begin by opening the page and continue until the result is obtained, edited, or saved.</li>
+      </ul>
+    </li>
+    <li>
+      <strong>Ask one person to try it</strong>
+      <ul>
+        <li>Do not teach them the interface first. Observe where they stop and fix one problem.</li>
+      </ul>
+    </li>
+    <li>
+      <strong>Share the work</strong>
+      <ul>
+        <li>Prepare an access link or start instructions, a 30–60 second video, and a short introduction.</li>
+      </ul>
+    </li>
+  </ol>
+
+  <p>Stage 1 is truly complete when another person can open the project and complete one use independently.</p>
+
+
+## Next step
+
+You have now followed a complete path: begin with a real problem, narrow the first version, build an interactive prototype, connect AI, and then let a user try the product and improve it.
+
+In Stage 2, we will add databases, user accounts, payments, deployment, and more complete frontend and backend engineering. Those capabilities let a product serve more users and real data, but the starting point remains what you learned here: finish one valuable user task first.
+
 

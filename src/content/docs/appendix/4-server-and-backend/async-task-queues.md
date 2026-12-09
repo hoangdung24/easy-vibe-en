@@ -47,8 +47,6 @@ When a user submits an order, the backend needs to do many things: deduct invent
 
 In synchronous mode, these operations execute sequentially — the user must wait for all operations to complete before seeing the result. In async mode, only the core operations (deducting inventory, creating the order) need to complete immediately; the rest are placed in a queue for background processing.
 
-<AsyncTaskFlowDemo />
-
 | Comparison | Synchronous Processing | Asynchronous Processing |
 |---------|---------|---------|
 | User wait time | Sum of all operation durations | Only core operation duration |
@@ -70,8 +68,6 @@ At the core of async task queues is the classic **Producer-Consumer Pattern**. T
 - **Queue**: The buffer storing pending tasks, typically implemented with Redis, RabbitMQ, etc.
 - **Consumer/Worker**: The worker process that takes tasks from the queue and executes them
 
-<TaskWorkerDemo />
-
 :::tip
 1. **Decoupling**: Producers don't need to know who processes tasks; consumers don't need to know where tasks come from
 2. **Peak shaving and valley filling**: During traffic spikes, tasks pile up in the queue first; consumers process them at their own pace
@@ -92,8 +88,6 @@ In distributed environments, network jitter, service restarts, and resource shor
 
 The two most critical issues: **Task loss** (a consumer crashes midway through processing) and **Duplicate execution** (a task is delivered twice).
 
-<TaskRetryDemo />
-
 :::tip
 1. **ACK mechanism**: Consumers only send an acknowledgment (ACK) after completing a task; unacknowledged tasks are redelivered
 2. **Retry strategy**: Failed tasks are retried according to a policy; exponential backoff with jitter is the best practice
@@ -112,8 +106,6 @@ The two most critical issues: **Task loss** (a consumer crashes midway through p
 ## 4. Framework Selection: Choose the Right Tool
 
 Different language ecosystems have different async task frameworks, each with different emphases on feature richness, performance, and ease of use. When choosing a framework, first consider your tech stack, then decide based on project scale and requirements.
-
-<AsyncComparisonDemo />
 
 :::tip
 - **Python projects**: Celery for medium-to-large projects, RQ for small projects

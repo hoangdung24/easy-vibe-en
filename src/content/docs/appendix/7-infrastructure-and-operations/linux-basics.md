@@ -29,8 +29,6 @@ After completing this chapter, you will gain:
 
 One of Linux's most fundamental philosophies is that **everything is a file**. Regular files are files, directories are files, hard drives are files, even network connections and process information are files. This unified abstraction lets you use the same set of tools (read, write, permission control) to operate on virtually all system resources.
 
-<LinuxFileSystemDemo />
-
 ### Directory Structure Cheat Sheet
 
 Think of the Linux file system as an upside-down tree:
@@ -70,8 +68,6 @@ No special API needed — reading and writing files is enough. This is the elega
 ## 2. Common Commands
 
 Linux commands follow a consistent format: `command [options] [arguments]`. For example, in `ls -la /home`, `ls` is the command, `-la` is the option, and `/home` is the argument.
-
-<LinuxCommandDemo />
 
 ### Top 10 Most Used Commands
 
@@ -139,8 +135,6 @@ $ ls -l app.js
 | Read | `r` | 4 | View file contents | List directory contents (ls) |
 | Write | `w` | 2 | Modify file contents | Create/delete files in directory |
 | Execute | `x` | 1 | Run programs/scripts | Enter directory (cd) |
-
-<LinuxPermissionsDemo />
 
 ### Numeric Permission Quick Calculation
 

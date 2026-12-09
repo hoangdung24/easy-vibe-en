@@ -34,13 +34,9 @@ After completing this chapter, you will gain:
 
 Imagine software development in the past:
 
-<VibeCodingFlowDemo />
-
 **Core shift**: From "how to write code" to "how to describe requirements."
 
 ### 0.2 Core Skills in the Vibe Coding Era
-
-<DeveloperSkillShiftDemo />
 
 :::tip
 AI can help you write code, but the following abilities are irreplaceable by AI:
@@ -54,8 +50,6 @@ AI can help you write code, but the following abilities are irreplaceable by AI:
 ## 1. Computer Domain Overview
 
 Before diving into each direction, let's first build a holistic understanding.
-
-<ComputerFieldMapDemo />
 
 ### 1.1 Role Division by Domain: A Restaurant Analogy
 
@@ -101,8 +95,6 @@ When you open a webpage:
 
 ### 2.2 The Frontend Trio
 
-<FrontendTriadDemo />
-
 **Using "house renovation" as an analogy:**
 
 | Technology | Renovation Role | Responsibility |
@@ -114,8 +106,6 @@ When you open a webpage:
 ### 2.3 Purpose of Frontend Frameworks
 
 You can write webpages with plain HTML/CSS/JS, so why learn frameworks like React and Vue?
-
-<FrontendFrameworkDemo />
 
 **Core reason**: When pages become complex (like Taobao or WeChat web version), directly manipulating page elements one by one becomes very messy. Frameworks help you "manage complexity."
 
@@ -146,8 +136,6 @@ When you place an online order:
 - Notifying the warehouse to ship → Backend
 
 ### 3.2 Core Backend Responsibilities
-
-<BackendCoreDemo />
 
 **Using "restaurant kitchen" as an analogy:**
 
@@ -196,8 +184,6 @@ Computers only understand 0s and 1s, while humans prefer natural language. Progr
 
 ### 4.2 Language Classification
 
-<ProgrammingLanguageMapDemo />
-
 **By execution method:**
 
 | Type | Principle | Representative Languages | Characteristics |
@@ -217,8 +203,6 @@ Computers only understand 0s and 1s, while humans prefer natural language. Progr
 
 ### 4.3 Language Selection Guidance
 
-<LanguageSelectionDemo />
-
 :::tip
 There is no "best language," only the "most suitable language for the scenario." Beginner recommendations:
 1. **Learn one language deeply first**: Build programming thinking
@@ -232,8 +216,6 @@ There is no "best language," only the "most suitable language for the scenario."
 ### 5.1 Full-Stack Overview
 
 **A full-stack engineer = someone who can independently complete both frontend and backend development.**
-
-<FullstackSkillDemo />
 
 ### 5.2 Advantages of Full-Stack
 
@@ -277,8 +259,6 @@ Stage 4: Continuous refinement
 ## 6. AI Algorithm Engineer: Making Machines Learn to Think
 
 ### 6.1 AI Engineer vs Traditional Developer
-
-<AIvsTraditionalDemo />
 
 | Dimension | Traditional Development | AI Algorithm Engineer |
 |-----|---------|--------------|
@@ -345,8 +325,6 @@ How AI-assisted development impacts AI engineers:
 
 ### 7.1 3-5 Year Growth Roadmap
 
-<CareerPathDemo />
-
 ### 7.2 Skill Requirements at Each Stage
 
 | Stage | Duration | Core Skills | Typical Output |
@@ -357,8 +335,6 @@ How AI-assisted development impacts AI engineers:
 | **Staff** | 3-5 years | Technical depth + business understanding + team collaboration | Can lead large projects |
 
 ### 7.3 Learning Strategy in the Vibe Coding Era
-
-<LearningStrategyDemo />
 
 :::tip
 1. **Fundamentals matter more than tools**: Language features, data structures, and algorithmic thinking are the foundation

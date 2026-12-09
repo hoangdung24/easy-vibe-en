@@ -147,6 +147,7 @@ You will see a VS Code-like interface: file explorer on the left, code editor in
 pragma solidity ^0.8.20;
 
 // Import OpenZeppelin official secure ERC721 template
+import "@openzeppelin/contracts/token/ERC721/ERC721.sol";
 
 // Simplest NFT contract: name, symbol, mint function only
 contract MySimpleNFT is ERC721 {
@@ -291,6 +292,9 @@ To include images in NFTs, we need to slightly upgrade the contract by adding `t
 ```solidity
 // SPDX-License-Identifier: MIT
 pragma solidity ^0.8.20;
+
+import "@openzeppelin/contracts/token/ERC721/ERC721.sol";
+import "@openzeppelin/contracts/token/ERC721/extensions/ERC721URIStorage.sol";
 
 contract MyNFTWithImage is ERC721, ERC721URIStorage {
     uint256 private _tokenId;

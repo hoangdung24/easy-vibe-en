@@ -46,8 +46,6 @@ The core idea of Embedding can be summarized in one sentence: **use a set of num
 
 Imagine a two-dimensional coordinate system. Place "cat" at coordinates (0.2, 0.7), "dog" at (0.3, 0.6), and "car" at (0.9, 0.1). You'll notice "cat" and "dog" have similar coordinates, while "car" is far away from both. This is the intuition behind Embedding — **semantic similarity becomes spatial distance**.
 
-<EmbeddingConceptDemo />
-
 :::tip
 1. **Semantic clustering**: Words with similar meanings automatically group together (animals in one cluster, food in another, technology in another)
 2. **Analogical relationships**: Vector arithmetic can express semantic relationships — the classic example: king − man + woman ≈ queen
@@ -65,8 +63,6 @@ Imagine a two-dimensional coordinate system. Place "cat" at coordinates (0.2, 0.
 ## 2. Similarity Calculation: Method for "Close" Are Two Vectors
 
 With vector representations in hand, the next question is naturally: **how do we measure how similar two vectors are?** It's like measuring how close two cities are on a map — you can measure the straight-line distance, or you can check whether they point in the same direction.
-
-<VectorSimilarityDemo />
 
 :::tip
 - **Cosine Similarity**: Measures whether two vectors point in the same **direction**. Range: [-1, 1]. 1 means identical direction, 0 means orthogonal (unrelated), -1 means completely opposite. The go-to choice for text semantic comparison because it's unaffected by vector magnitude.
@@ -87,8 +83,6 @@ Suppose you have 1 million documents, each converted into a 1536-dimensional vec
 
 This is the problem that **vector indexing** solves: **trade space for time by building index structures through preprocessing, reducing retrieval speed from O(n) to approximately O(log n)**.
 
-<VectorIndexDemo />
-
 :::tip
 - **Brute-force (Flat)**: Compare one by one. 100% accurate but slow. Suitable for small datasets (< 100k).
 - **IVF (Inverted File Index)**: Partition the vector space into regions (clusters) first, then search only the nearest few regions during querying. Like organizing a library by subject — you only go to the relevant sections when looking for a book.
@@ -108,8 +102,6 @@ This is the problem that **vector indexing** solves: **trade space for time by b
 ## 4. Vector Databases: Storage Engines Purpose-Built for Vectors
 
 With vectors and indexing algorithms in hand, you need a place to store and manage them. Traditional databases (MySQL, PostgreSQL) excel at structured data but struggle with high-dimensional vector similarity search. **Vector databases** are designed specifically for this scenario.
-
-<VectorDatabaseDemo />
 
 :::tip
 1. **Efficient storage**: Storage formats optimized for high-dimensional floating-point vectors
@@ -134,8 +126,6 @@ With vectors and indexing algorithms in hand, you need a place to store and mana
 Now that we understand each component, let's wire them together and see how a complete vector retrieval system works.
 
 The entire flow splits into two tracks: **offline ingestion** (turning documents into vectors and storing them) and **online querying** (turning questions into vectors and searching).
-
-<EmbeddingPipelineDemo />
 
 :::tip
 1. **Document loading**: Read raw text from various sources (PDFs, web pages, databases)

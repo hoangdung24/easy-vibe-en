@@ -85,8 +85,6 @@ JSON format redundancy causes the data packet to be too large, seriously impacti
 
 **Try it out**: Click the button below to observe the serialization process across different languages:
 
-<SerializationDemo />
-
 ### 2.1 JSON: The Most Universal
 
 **Advantages**:
@@ -280,6 +278,7 @@ JSON.stringify(obj, (key, value) => {
 })
 
 // Option 2: Use the flatted library
+import { parse, stringify } from 'flatted'
 stringify(obj)  // Automatically handles circular references
 ```
 
@@ -294,6 +293,7 @@ stringify(obj)  // Automatically handles circular references
 **Solutions**:
 ```python
 # Python: Ensure UTF-8
+import json
 json.dumps(data, ensure_ascii=False)  # Don't escape Chinese characters
 ```
 

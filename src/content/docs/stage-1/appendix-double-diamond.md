@@ -204,8 +204,6 @@ The point of Deliver is not perfection. It is to **get the solution into a real 
 
 We have now examined the four stages separately. The interactive diagram below places them in one process. Select a stage and compare its work, outputs, and the tasks deliberately postponed until later.
 
-<DoubleDiamondNavigator />
-
 ## 6. Common Double Diamond Mistakes
 
 ### 6.1 Jumping into Deliver before doing Discover
@@ -517,6 +515,15 @@ That is especially helpful for beginners because it is very easy to start protot
 - Deliver aims to produce test results that support learning, not necessarily a complete product.
 
 ## 12. Exercise
+
+
+
+1. Pick one product idea you have been thinking about and write a draft for its Discover, Define, Develop, and Deliver stages
+2. In Define, force yourself to compress the problem into one concrete sentence
+3. In Develop, list at least 3 different solution directions instead of clinging to the first one
+4. In Deliver, write down one smallest validation version you could ship within a week
+
+
 
 ## Further Reading
 

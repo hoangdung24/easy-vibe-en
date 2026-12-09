@@ -38,8 +38,6 @@ Modern frontend development has completely changed this model. We use frontend r
 
 **This is the core problem frontend routing solves: switching views and synchronizing the URL — all without refreshing the page.**
 
-<RouteMatchingDemo />
-
 ### 1.2 A Real-World Pitfall: Why You Need to Understand Routing Modes
 
 You might be thinking: "I just use Vue Router or React Router, configure a few routes, and it works. Why do I need to understand the underlying principles?" Let me tell you a real story that will make it clear why this knowledge matters.
@@ -175,8 +173,6 @@ An analogy: Hash mode is like "sticking a post-it note on a room door" (doesn't 
 | **SEO Friendliness** | Poor (search engines may ignore hash) | Good (clean URL structure) |
 | **User Experience** | URL has `#`, looks like an "anchor jump" | Clean URL, resembles traditional websites |
 | **Deployment Difficulty** | Low, no special configuration needed | High, requires correct server configuration |
-
-<HashVsHistoryDemo />
 
 :::tip
 Let's go through each row:
@@ -417,6 +413,7 @@ project/
 **Vue Router configuration example**:
 ```javascript
 // src/router/index.js
+import { createRouter, createWebHistory } from 'vue-router'
 
 const router = createRouter({
   history: createWebHistory(),  // History mode
@@ -526,8 +523,6 @@ The core of this stage is "isomorphic rendering" — the first screen is rendere
 ## 4. Under the Hood: Working Principles of Routing Actually
 
 Now that we've seen real-world cases, let's dive deeper into how frontend routing works under the hood and understand what really sets Hash and History modes apart.
-
-<RouterArchitectureDemo />
 
 ### 4.1 How Hash Mode Works
 
@@ -708,6 +703,9 @@ That's enough theory. Here are the common routing patterns and best practices us
 :::note
 ```javascript
 // src/router/index.js
+import { createRouter, createWebHistory } from 'vue-router'
+import Home from '@/views/Home.vue'
+import NotFound from '@/views/NotFound.vue'
 
 const router = createRouter({
   history: createWebHistory(import.meta.env.BASE_URL),
@@ -748,6 +746,9 @@ Route lazy loading means loading a component only when its route is visited, rat
 
 ```javascript
 // ❌ Loading all components at once (slow initial load)
+import Home from '@/views/Home.vue'
+import About from '@/views/About.vue'
+import User from '@/views/User.vue'
 
 const routes = [
   { path: '/', component: Home },
@@ -762,8 +763,6 @@ const routes = [
   { path: '/user', component: () => import('@/views/User.vue') }
 ]
 ```
-
-<CodeSplittingDemo />
 
 :::tip
 When you use `import('@/views/Home.vue')`, Webpack/Vite bundles that component into a separate file. The file is only downloaded when the user visits that route.

@@ -31,8 +31,6 @@ Imagine you need to find a word in a dictionary:
 
 Both methods can find the word, but their efficiency is worlds apart. **An algorithm is simply a method for solving a problem.**
 
-<AlgorithmDemo />
-
 **Core metrics of algorithms:**
 
 | Metric | Meaning | Why It Matters |
@@ -70,8 +68,6 @@ Both methods can find the word, but their efficiency is worlds apart. **An algor
 :::
 **Try it out below**:
 This demo shows how binary search works. You can choose linear search or binary search to compare:
-
-<SearchAlgorithmDemo />
 
 ### 1.2 Time Complexity Analysis of Binary Search
 
@@ -147,8 +143,6 @@ This is the power of logarithmic growth — when data increases 1000 times, the 
 **Try it out below**:
 This demo visualizes sorting algorithms. Generate an array and observe the comparison between bubble sort and quick sort:
 
-<SortingAlgorithmDemo />
-
 ---
 
 ## 3. Recursion: Calling Yourself
@@ -201,8 +195,6 @@ function factorial(n) {
 **Try it out below**:
 This demo shows the recursive call process. Observe how a function calls itself:
 
-<RecursiveThinkingDemo />
-
 ---
 
 ## 4. Greedy Algorithms: Choose the Best at Each Step
@@ -239,8 +231,6 @@ The greedy algorithm fails here!
 **Try it out below**:
 This demo shows the practical effects of greedy algorithms. Try different coin combinations and observe the greedy strategy's performance:
 
-<GreedyThinkingDemo />
-
 ---
 
 ## 5. Algorithm Design Paradigms
@@ -263,8 +253,6 @@ This demo shows the practical effects of greedy algorithms. Try different coin c
 :::
 **Try it out below**:
 This demo shows the characteristics and application scenarios of different algorithm design paradigms:
-
-<AlgorithmParadigmDemo />
 
 ---
 

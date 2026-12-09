@@ -44,8 +44,6 @@ Traditional application architecture follows a "request-response" model: the use
 
 AI-native applications introduce an entirely new role — the **large language model**. It acts as an "intelligent middleware layer," receiving natural language input and producing natural language output. This brings about fundamental architectural changes.
 
-<AINativeArchDemo />
-
 | Dimension | Traditional App | AI-Native App |
 |-----------|----------------|---------------|
 | Input method | Forms, buttons, dropdowns | Natural language, images, voice |
@@ -66,8 +64,6 @@ AI-native applications introduce an entirely new role — the **large language m
 
 Designing AI-native applications cannot simply replicate traditional software design thinking. AI's probabilistic nature, latency, and unpredictability demand an entirely new set of design principles.
 
-<AIDesignPrincipleDemo />
-
 :::tip
 1. **Embrace uncertainty**: AI output is not 100% reliable — product design must account for cases where "AI might be wrong." Provide editing, retry, and feedback mechanisms so users always retain control.
 2. **Progressive trust**: Don't let AI make high-stakes decisions right away. Build user trust starting from low-risk scenarios, then gradually expand AI's autonomy.
@@ -80,8 +76,6 @@ Designing AI-native applications cannot simply replicate traditional software de
 ## 3. Prompt Engineering: The "Programming Language" of AI Applications
 
 In traditional apps, you use code to tell the computer what to do. In AI-native apps, you use prompts to tell the model what to do. **Prompts are the programming language of the AI era** — write them well, and the AI performs brilliantly; write them poorly, and the AI spouts nonsense.
-
-<PromptDesignDemo />
 
 :::tip
 1. **System Prompt**: Defines the AI's role, capability boundaries, and behavioral norms. This is "constitution-level" instruction — invisible to the user but always in effect.
@@ -103,8 +97,6 @@ In traditional apps, you use code to tell the computer what to do. In AI-native 
 
 AI-native applications have given rise to a whole new set of interaction patterns. Traditional app interaction follows a "click-wait-view" model, while AI app interaction is more like "converse-observe-adjust."
 
-<AIUXPatternDemo />
-
 :::tip
 1. **Streaming output**: AI-generated content appears word by word rather than all at once. This dramatically reduces perceived wait time and allows users to gauge whether the direction is correct during generation.
 2. **Multi-turn conversation**: Continuous dialogue enabled by context memory, allowing users to progressively refine their requests. The key challenges are context window management and conversation history compression.
@@ -116,8 +108,6 @@ AI-native applications have given rise to a whole new set of interaction pattern
 ## 5. Request Flow: The Complete Lifecycle of an AI Call
 
 When a user sends a message in an AI application, what happens behind the scenes? Understanding this end-to-end flow is the foundation for building reliable AI applications.
-
-<AIAppFlowDemo />
 
 :::tip
 1. **Input preprocessing**: Validate user input, content safety review, sensitive data masking

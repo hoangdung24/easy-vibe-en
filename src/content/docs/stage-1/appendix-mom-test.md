@@ -185,8 +185,6 @@ The most important thing in the table is not the wording itself, but the directi
 
 The exercise below presents six common interview statements. Decide which ones provide usable evidence and which ones are only opinions.
 
-<InterviewEvidenceLab />
-
 ## 6. A Basic Interview Sequence
 
 If you want to talk to someone now, you can use this order directly.
@@ -557,6 +555,15 @@ That is especially helpful for beginners because it trains the instinct to ask:
 - AI can help prepare a guide and organize notes, but it cannot replace real interviews.
 
 ## 13. Exercise
+
+
+
+1. Write 5 weak interview questions you might normally ask
+2. Rewrite them in The Mom Test style
+3. Interview 3 potential users about the last time the problem happened
+4. Sort your notes into facts, workarounds, costs, and repeated pain points
+
+
 
 ## Further Reading
 

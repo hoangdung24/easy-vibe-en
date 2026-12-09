@@ -58,8 +58,6 @@ Just as restaurants have different business models, cloud services come in three
 Below, **click to explore**:
 Click the service cards below to learn about the six core categories of cloud services.
 
-<CloudServicesOverview />
-
 ---
 
 ## 2. Overview of the Major Cloud Service Providers
@@ -115,8 +113,6 @@ Creating a cloud server is like assembling a computer, but by selecting configur
 Below, **click to explore**:
 Select configurations to learn about pricing and applicable scenarios for different specifications.
 
-<ComputeInstanceDemo />
-
 ### 3.3 Connecting to Your Cloud Server and Deploying an Application
 
 Connecting to a Linux server is recommended via SSH. To log in with a password: `ssh root@your-server-public-ip`, then enter the password. Key-based login is more secure: `ssh -i your-private-key.pem root@your-server-public-ip`.
@@ -133,8 +129,6 @@ Once connected to the server, you can deploy your application. First, update the
 
 Below, **click to explore**:
 Learn about different types of cloud storage services and their applicable scenarios.
-
-<StorageTypeDemo />
 
 ---
 
@@ -154,8 +148,6 @@ Cloud services have various billing methods. Understanding them can save you a l
 
 Below, **click to explore**:
 Use the pricing calculator to compare cost differences between billing models.
-
-<PricingCalculator />
 
 ### 4.2 The Complete Process of Purchasing API Calls
 
@@ -183,8 +175,6 @@ We recommend the object storage plus CDN approach because: lowest cost (potentia
 
 Below, **click to explore**:
 Follow the step-by-step guide to learn the complete website deployment process.
-
-<DeployWorkflowDemo />
 
 ### 5.2 Implementation Steps
 

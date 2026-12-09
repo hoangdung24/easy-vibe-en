@@ -157,6 +157,7 @@ ai-project-bot/
 Open `src/extension.ts` and you will see two core functions:
 
 ```typescript
+import * as vscode from 'vscode'
 
 // Called when extension is activated (first command execution, opening specific files, etc.)
 export function activate(context: vscode.ExtensionContext) {
@@ -284,6 +285,7 @@ Core code:
 
 ```typescript
 // src/templates/templateProvider.ts
+import * as vscode from 'vscode'
 
 interface Template {
   name: string
@@ -348,6 +350,7 @@ Register TreeView and project creation command in `extension.ts`:
 
 ```typescript
 // src/extension.ts
+import { TemplateProvider } from './templates/templateProvider'
 
 export function activate(context: vscode.ExtensionContext) {
   // Register template view
@@ -455,6 +458,7 @@ Core code:
 
 ```typescript
 // src/chat/chatParticipant.ts
+import * as vscode from 'vscode'
 
 export function registerChatParticipant(context: vscode.ExtensionContext) {
   const participant = vscode.chat.createChatParticipant(
@@ -525,6 +529,7 @@ export function registerChatParticipant(context: vscode.ExtensionContext) {
 Call registration in `extension.ts`:
 
 ```typescript
+import { registerChatParticipant } from './chat/chatParticipant'
 
 export function activate(context: vscode.ExtensionContext) {
   // ... previous template registration code ...
@@ -585,6 +590,7 @@ Add in `package.json`:
 
 ```typescript
 // src/commands/selectionCommands.ts
+import * as vscode from 'vscode'
 
 export function registerSelectionCommands(context: vscode.ExtensionContext) {
   // Explain selected code
@@ -670,6 +676,7 @@ Implement multi-file analysis command:
 
 ```typescript
 // src/commands/multiFileAnalysis.ts
+import * as vscode from 'vscode'
 
 export function registerMultiFileCommands(context: vscode.ExtensionContext) {
   const analyzeCmd = vscode.commands.registerCommand(
@@ -785,6 +792,7 @@ Add a quick status bar entry so users always know extension is running:
 
 ```typescript
 // src/statusBar.ts
+import * as vscode from 'vscode'
 
 export function createStatusBarItem(context: vscode.ExtensionContext) {
   const statusBar = vscode.window.createStatusBarItem(

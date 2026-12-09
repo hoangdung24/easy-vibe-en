@@ -38,8 +38,6 @@ But modern backend development has completely changed. We now face choices like 
 </div>
 </div>
 
-<BackendLanguagesDemo />
-
 ### 1.2 Case: Choosing the Right Language Matters
 
 You might say: "Python can write anything, why stress about it?" Let me tell you a real story that will make you understand why language selection is so important.
@@ -99,6 +97,7 @@ Imagine you're renovating a house. Different renovation tools are like different
 ```go
 // Source code main.go
 package main
+import "fmt"
 func main() {
     fmt.Println("Hello")
 }
@@ -430,6 +429,8 @@ Go (also called Golang) was designed by Google's Robert Griesemer, Rob Pike, and
 ```go
 // Go Gin: User Registration API
 package main
+
+import (
     "github.com/gin-gonic/gin"
     "net/http"
 )
@@ -1185,13 +1186,9 @@ pub fn calculate_prime_factors(n: u64) -> Vec<u64> {
 :::tip
 Each language is presented in three columns: Application Direction → Subcategory Examples → Typical Programs. **Typical programs** don't mean "these are the only things you can write" — they mean "these are what it writes best." The ecosystem and toolchain determine actual efficiency.
 :::
-<LanguageScopeDemo />
-
 ---
 
 ## 7. Summary: No Silver Bullet, Only Trade-offs
-
-<LanguageEcosystemDemo />
 
 ### 7.1 Core Takeaways Review
 

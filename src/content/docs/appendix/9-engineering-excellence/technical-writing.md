@@ -36,8 +36,6 @@ Code tells the computer "how"; documentation tells people "why." A project witho
 
 Use the interactive component below to learn the standard structure for different types of documents:
 
-<DocStructureDemo />
-
 ### 1.1 Common Document Types
 
 | Document Type | Target Audience | Core Content |
@@ -101,8 +99,6 @@ const user = await createUser({
 ## 3. Practical Comparisons
 
 Use the interactive component below to compare good and bad technical writing:
-
-<TechWritingPracticeDemo />
 
 ### 3.1 Commit Message Standards
 

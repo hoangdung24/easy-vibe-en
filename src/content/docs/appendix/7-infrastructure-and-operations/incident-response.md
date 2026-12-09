@@ -43,8 +43,6 @@ Incident response is not about improvising — it relies on a systematic approac
 
 A button displaying the wrong color and the entire payment system being down are clearly not at the same level of severity. **Incident classification** exists so that teams can respond to issues at the appropriate level — neither overreacting and wasting resources, nor underestimating problems and allowing damage to escalate.
 
-<SeverityLevelDemo />
-
 | Level | Name | Impact Scope | Response Requirement | Example |
 |-------|------|-------------|---------------------|---------|
 | P0 | Critical | Core business completely unavailable | Immediate response, all hands on deck | Payment system down, data breach |
@@ -65,8 +63,6 @@ A button displaying the wrong color and the entire payment system being down are
 
 An incident response is like a relay race — each stage has clear objectives and handoff points. A clear timeline keeps the team organized even in chaos.
 
-<IncidentTimelineDemo />
-
 :::tip
 1. **Detection**: Discover anomalies through monitoring alerts, user reports, or internal inspections. Goal: Detect as early as possible, minimize MTTD (Mean Time to Detect).
 2. **Response**: Confirm the incident, assess severity, assemble the response team, and establish communication channels. Goal: Quickly organize an effective response force.
@@ -86,8 +82,6 @@ An incident response is like a relay race — each stage has clear objectives an
 
 In a major incident, the biggest fear isn't technical challenges but **chaos** — a dozen people investigating simultaneously, nobody knowing what others are doing, critical information fragmented across various chat groups. The Incident Command System exists to solve this problem.
 
-<IncidentCommandDemo />
-
 :::tip
 1. **Incident Commander (IC)**: The overall person in charge of the incident response. Responsible for decision-making, coordinating resources, and setting the pace. The IC doesn't need to be the most technically skilled person, but must be the calmest and have the best big-picture view.
 2. **Communications Lead**: Responsible for external communication — updating status pages, notifying customers, briefing management. This allows the IC and technical staff to focus on solving the problem without being interrupted by communication tasks.
@@ -98,8 +92,6 @@ In a major incident, the biggest fear isn't technical challenges but **chaos** �
 ## 4. Alert Escalation: Ensuring Critical Issues Are Not Missed
 
 The alert system is the "eyes" of incident response. But too few alerts lead to missed issues, while too many cause "alert fatigue" — when you receive hundreds of alerts daily, the truly important one can easily get buried. **Alert escalation strategies** are the key to solving this problem.
-
-<AlertEscalationDemo />
 
 :::tip
 1. **Tier 1 Response (L1)**: When an alert triggers, first notify the on-duty engineer. If not acknowledged within 15 minutes, automatically escalate.
@@ -117,8 +109,6 @@ The alert system is the "eyes" of incident response. But too few alerts lead to 
 ## 5. Postmortem: Learning from Failures
 
 After an incident is resolved, the most important step is the **postmortem**. A postmortem is not about assigning blame — it's about finding systemic improvement opportunities. Companies like Google and Meta practice a "blameless postmortem" culture — focusing on "why the system allowed this error to happen," not "who made this error."
-
-<PostmortemDemo />
 
 :::tip
 Starting from the surface symptom, repeatedly ask "why" until you find the root cause:

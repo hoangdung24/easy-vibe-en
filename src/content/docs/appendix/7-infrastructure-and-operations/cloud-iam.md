@@ -13,8 +13,6 @@ Before you begin, it's recommended to brush up on two fundamentals:
 
 ## 0. Introduction: Motivation for Peopling "Step on Landmines" as Soon as They Get on the Cloud
 
-<IamRamComparisonDemo />
-
 Many people encounter similar situations when they first start using cloud services:
 
 - Hard-coding AccessKeys directly in code and committing them to GitHub for convenience;
@@ -25,8 +23,6 @@ Many people encounter similar situations when they first start using cloud servi
 Intuitively, we might think: **"These employees lack security awareness."**
 
 But most of the time, the problem isn't the people — it's the **failure to establish a proper permission management system.**
-
-<IntroProblemReasonSolution />
 
 Faced with these challenges, relying on "being more careful" is no longer enough. We need a systematic approach to permission management — and that's exactly what **IAM (Identity and Access Management)** sets out to solve.
 
@@ -53,8 +49,6 @@ Imagine your company moves into a new office building:
 
 ### 1.2 AWS IAM vs Alibaba Cloud RAM
 
-<IamRamComparisonDemo />
-
 Different cloud providers have their own IAM implementations:
 
 | Cloud Provider       | Service Name                         | Core Concepts                       |
@@ -77,8 +71,6 @@ Although the names differ, **the core concepts are the same**:
 ## 2. Users, Groups, Roles: Selection of One Should You Use
 
 ### 2.1 Differences Between the Three "Identities"
-
-<IdentityProviderDemo />
 
 Let's use an office scenario as an analogy:
 
@@ -144,8 +136,6 @@ Permission Flow:
 
 ### 3.1 The Essence of a Role: Trust + Permissions
 
-<RolePolicyDemo />
-
 An IAM Role has two core components:
 
 1. **Trust Policy**: Who can assume this role?
@@ -162,8 +152,6 @@ Using a theater performance analogy:
 | **Temporary Credentials**| Performance pass                         | Xiao Li gets a "temporary performance pass" that expires after the show                                        |
 
 ### 3.2 Policy: The "Grammar" of Permissions
-
-<PermissionHierarchyDemo />
 
 An IAM Policy is a JSON document that defines "who can do what to which resources."
 
@@ -256,8 +244,6 @@ The evaluation flow is as follows:
 
 ### 4.1 Overview of AK/SK
 
-<AccessKeyManagementDemo />
-
 Access Keys are long-term credentials provided by cloud services for programmatic API calls. They consist of two parts:
 
 | Component              | Name            | Purpose                               | Analogy            |
@@ -273,6 +259,7 @@ Xiao Li is a new backend engineer at a startup. In his first week, his task is t
 
 ```python
 # Xiao Li's code (serious security issue!)
+import boto3
 
 # Hard-coded AK/SK directly in the code for convenience
 s3 = boto3.client(
@@ -318,6 +305,7 @@ aws configure
 # This info is saved in ~/.aws/credentials with permissions set to 600
 
 # No credential configuration needed in code
+import boto3
 s3 = boto3.client('s3')  # Automatically reads from ~/.aws/credentials
 ```
 
@@ -330,6 +318,7 @@ s3 = boto3.client('s3')  # Automatically reads from ~/.aws/credentials
 # 3. When launching EC2, select this Instance Profile
 
 # No credentials needed in code at all
+import boto3
 s3 = boto3.client('s3')  # Automatically obtains temporary credentials from EC2 metadata service
 
 # Temporary credentials auto-rotate — no need to worry about expiration
@@ -384,8 +373,6 @@ jobs:
 
 ### 5.1 Overview of MFA
 
-<MfaSecurityDemo />
-
 MFA (Multi-Factor Authentication), also called 2FA (Two-Factor Authentication), is a security mechanism that requires users to provide **two or more** different types of authentication factors when logging in:
 
 | Factor Type                          | What It Is                             | Examples              |
@@ -432,8 +419,6 @@ MFA (Multi-Factor Authentication), also called 2FA (Two-Factor Authentication), 
 ## 6. Cross-Account Access: Approach to "Visit" Safely
 
 ### 6.1 Motivation for needing Cross-Account Access
-
-<CrossAccountAccessDemo />
 
 As businesses grow, many companies adopt a **multi-account architecture** to isolate different environments:
 
@@ -571,8 +556,6 @@ aws ecr describe-repositories --registry-id SHARED_SERVICES_ACCOUNT_ID
 ## 7. Hands-On: Building a Secure Permission System
 
 ### 7.1 Building a Permission Architecture from Scratch
-
-<BestPracticesDemo />
 
 Suppose you're the tech lead at a 10-person startup and need to design an AWS permission architecture from scratch. Here are the recommended implementation steps:
 

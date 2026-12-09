@@ -75,15 +75,11 @@ Every endpoint returns a different format, requiring the frontend to handle each
 
 👇 **Try it out**: Click the button below to observe a complete API request-response flow:
 
-<ApiRequestDemo />
-
 ---
 
 ## 2. API Design Philosophy: RPC / REST / GraphQL / gRPC
 
 Before diving into specific RESTful design, let's understand four major API design styles:
-
-<ApiStyleCompare />
 
 ### 2.1 REST vs RESTful: What's the Difference
 
@@ -185,8 +181,6 @@ HTTP status codes are the standard way for servers to tell clients "what happene
 
 👇 **Try it out**: Click the button below to learn about common status codes:
 
-<StatusCodeDemo />
-
 ---
 
 ## 5. Error Handling: Graceful "Rejection"
@@ -228,8 +222,6 @@ Danger: Exposes code structure and database queries that attackers can exploit.
 ### 5.2 Correct Error Handling Demo
 
 👇 **Try it out**: Compare "good" and "bad" error response designs:
-
-<ErrorHandlingDemo />
 
 ---
 
@@ -276,8 +268,6 @@ Using the user endpoint as an example, showing v1 to v2 evolution:
 ## 7. Response Structure Design
 
 Response structure is the "data contract" for frontend-backend collaboration. A unified format dramatically reduces communication costs.
-
-<ResponseStructureDemo />
 
 ### 7.1 Industry Best Practices
 
@@ -474,11 +464,7 @@ Combining the above specifications, response structure design should follow thes
 
 `data` is the core of the response, and its design directly impacts frontend development efficiency.
 
-<DataFieldDesignDemo />
-
 ### 7.4 Advanced Error Response Design
-
-<ErrorResponseDesignDemo />
 
 :::tip
 - [Google API Design Guide - Errors](https://cloud.google.com/apis/design/errors)

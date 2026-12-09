@@ -65,8 +65,6 @@ If JavaScript is the "programming language," then the runtime is the "operating 
 
 👇 **Try it out**: Compare the environment differences between the browser and Node.js
 
-<RuntimeEnvironmentDemo />
-
 :::note
 The runtime determines which APIs you can use. DOM APIs available in the browser won't work in Node.js; file APIs available in Node.js won't work in the browser. That's why some code needs "environment detection."
 :::
@@ -229,6 +227,7 @@ const fs = require('fs')
 module.exports = { myFunction }
 
 // ES Modules (modern approach)
+import fs from 'fs'
 export { myFunction }
 ```
 
@@ -290,8 +289,6 @@ This is the concept most easily confused in interviews and actual development!
 **Execution order: Synchronous code → Microtasks → Macrotasks**
 
 👇 **Try it out**: Observe the execution order of macrotasks and microtasks
-
-<TaskQueueDemo />
 
 ### 4.3 Classic Interview Question
 
@@ -377,8 +374,6 @@ Step 4: c() completes, pop in order
 
 👇 **Try it out**: Observe the call stack changes
 
-<CallStackDemo />
-
 ### 5.2 Memory Management: Placement of the Garbage Go
 
 JavaScript has an "automatic garbage collection" mechanism — you don't need to manually free memory; the engine does it for you.
@@ -401,8 +396,6 @@ console.log(obj2.name)
 ```
 
 👇 **Try it out**: Observe the garbage collection process
-
-<GarbageCollectionDemo />
 
 ### 5.3 Memory Leaks: The Consequences of Forgetting to Clean Up
 
@@ -446,8 +439,6 @@ const handler = createHandler()  // bigData persists in memory
 ```
 
 👇 **Try it out**: Observe how memory leaks occur
-
-<MemoryLeakDemo />
 
 :::note
 - **Regular checks**: Open browser DevTools → Memory → Take Heap Snapshot to view memory usage

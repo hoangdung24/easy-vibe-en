@@ -4,8 +4,6 @@ title: "Principles of Speech Synthesis and Recognition"
 
 > 💡 **Learning Guide**: This chapter takes you deep into the underlying principles of AI audio. We'll explore not just the "dry" acoustic jargon (like STFT, flow matching, timbre embeddings), but also use intuitive analogies and interactive demos to help you thoroughly understand how AI "comprehends human speech" and "speaks aloud." Even if you're a complete beginner, you'll grasp these concepts with ease!
 
-<AudioQuickStartDemo />
-
 ## 0. Introduction: The "Digital Translation" of Physical Sound Waves
 
 Human speech and the various sounds in our world are, at their core, **continuous physical sound waves** produced by air vibrations. But a computer's brain only knows `0` and `1` — it can't hear sound. Therefore, the first step in enabling AI to process sound is bridging the gap between the "physical world" and the "digital world."
@@ -34,8 +32,6 @@ To help AI, like humans, "focus its limited attention on what matters most," res
 After a logarithmic transformation, we obtain the cornerstone of modern audio AI — the **Mel-Spectrogram**.
 
 👇 **Try it yourself**: Observe below how a one-dimensional machine waveform is transformed into a two-dimensional color map aligned with human perception.
-<MelSpectrogramDemo />
-
 ---
 
 ## 2. Teaching Large Models a "Foreign Language": Two Mainstream Generation Paradigms
@@ -46,8 +42,6 @@ Once features are extracted, how do we teach AI to generate sound? Academia and 
 Riding the wave of ChatGPT's popularity, scientists wondered: if we could turn sound into a sequence of "characters (Tokens)," could large language models (LLMs) directly sing and speak?
 - **Compression & Quantization**: Leveraging powerful **Neural Codecs (e.g., EnCodec)** and VQ-VAE architectures, an audio clip several megabytes in size is extremely compressed, ultimately turned into a series of discrete codes in a dictionary (e.g., the sequence: `[82, 105, 33...]`).
 - **Generative Next-Token Prediction**: The AI model simply predicts what the next sound token should be, just like a text autocomplete game. This greatly unifies the underlying architecture of multimodal learning!
-
-<AudioTokenizationDemo />
 
 ### 2.2 Paradigm 2: Treating Sound as a Painting (Spectrogram Generation)
 This is the foundational approach behind much of today's mature speech software, offering excellent controllability.
@@ -63,8 +57,6 @@ Giving machines "ears" and a "voice" is essentially performing two diametrically
 - **Automatic Speech Recognition (ASR)**: Translating sound into text. This is a **many-to-one convergent multiple-choice problem**. Models (like Whisper) must sift through vast amounts of audio — filled with noisy environments, accent variations, and homophone interference — to pinpoint the single correct semantic text.
 - **Text-to-Speech (TTS)**: Translating text into sound. This is a **one-to-many divergent creative task**. The same dry utterance of "Hello" can carry ten thousand different speeds, emotions, pauses, and vocal qualities. The model must be capable of inferring these missing parameters.
 
-<ASRvsTTSDemo />
-
 ---
 
 ## 4. From "Squeezing Toothpaste" to "Express Lane": TTS Core Architecture Evolution
@@ -74,8 +66,6 @@ After understanding the basic pipeline, let's look at how TTS engines pursue ext
 - **Sequential Brute Force (Autoregressive, AR)**: Older-generation models had to follow a strict time sequence — generating the previous millisecond before using it as a reference to predict the next. While reliable, this approach is **prone to stuttering and painfully slow**.
 - **Divine Anticipation (Non-Autoregressive, NAR)**: Subsequent models introduced a **Duration Predictor**. No longer generating in a queue, it "fortunetells" the duration each phoneme deserves in one shot, then **outputs the entire sentence's audio in parallel across multiple paths simultaneously**.
 - **ODE Express Lane (Flow Matching)**: This is the **ultimate cutting-edge approach** (e.g., F5-TTS). It employs continuous normalizing flows and Ordinary Differential Equations (ODEs), abandoning traditional rigid construction. The model learns an optimal direct motion trajectory (probability flow) from "pure white noise" to "perfect spectrogram." Not only does computational efficiency rise exponentially, but the smoothness and naturalness of the voice also reach their peak.
-
-<TTSPipelineDemo />
 
 ---
 
@@ -87,8 +77,6 @@ This relies on a core technology: the **Speaker Encoder** and metric learning.
 - This is not merely a listener but a **"genetic extractor."** Its task is to strip away background noise and the specific words spoken (Text) from the audio, forcibly and uniquely capturing only your constant physiological traits: How wide are your vocal cords? How large is your resonant cavity? What are your articulation habits?
 - These features are ultimately compressed into a several-hundred-dimensional **Speaker Embedding vector (e.g., x-vector)**. This string of numbers, like a barcode, fully represents your vocal identity. When the subsequent TTS model performs conditional generation "carrying this vector," any language it produces will carry the distinctive character of your voice.
 
-<VoiceCloningDemo />
-
 ---
 
 ## 6. Auto-Scaling in a Soul: Emotional Rhythm and Fine-Grained Style Control
@@ -97,8 +85,6 @@ A phrase like "Really?" can express surprise or angry disbelief. Commercial-grad
 
 Academia has proposed **Global Style Tokens (GST)** and feature bottleneck mechanisms. Large models can cluster and extract corresponding abstract soft vectors — "sadness," "excitement," "laziness" — from massive corpora of human performance recordings.
 In engineering practice, we also introduce intuitive adapter tuning parameters like fundamental frequency (F0, controlling pitch rises and falls) and energy (controlling volume and plosives), giving creators the ability to finely sculpt "vocal emotion" much like molding a game character's facial features.
-
-<EmotionControlDemo />
 
 ---
 

@@ -43,8 +43,6 @@ This process has two phases:
 
 Traditional databases use **forward indexes**: from document ID to document content. Search engines use **inverted indexes**: from keywords to the list of documents containing them.
 
-<InvertedIndexDemo />
-
 | Index Type | Direction | Lookup Method | Use Case |
 |---------|------|---------|---------|
 | Forward index | Document → Content | Know the ID, look up content | Database primary key queries |

@@ -5,7 +5,27 @@ description: 'Learn how to transition from building AI tools to thinking, judgin
 
 ## Chapter Overview
 
-</ClientOnly>
+
+
+In previous chapters, you've learned how to build various small tools in z.ai and local AI IDEs, and tried using Trae to handle engineering issues like environment configuration and dependency installation. You now have the ability to move ideas from browser to local projects.
+
+Next, we need to shift our focus from <strong>"can it be built"</strong> to <strong>"what exactly should be built that's worth building"</strong>.
+
+This lesson will systematically discuss:
+- What counts as an "idea" and what makes a "good idea"
+- How to judge whether a product direction is worth investing in
+- How to use a repeatable process to turn vague inspiration into clear application solutions
+
+<strong>Core Goal:</strong> Upgrade from being able to build tools to being able to create AI applications that people actually use and create real value.
+
+
+
+<div style="margin: 50px 0;">
+  1. **Idea Sources** — Find reliable product ideas
+1. **Solution Breakdown** — Turn ideas into actionable apps
+1. **Polish & Judge** — From usable to great
+1. **AI Amplification** — Use AI to create value
+
 </div>
 
 ## What You Will Learn
@@ -190,6 +210,29 @@ When you already have one to three such ideas and can **describe each in one sen
 What if the idea is rough? That is fine. Rough at the beginning is normal. **Done is always more important than perfect.** You need to start before you can have an ending.
 
 ## 📚 Assignments
+
+
+
+Please complete the following based on the above content:
+
+1. Combine your own interests and use AI to generate several app ideas.
+2. Ask AI to evaluate whether each idea is a real need or fake need, and provide need insights plus suggestions.
+3. Choose one or two of the four sources (or ask AI to generate more ideas) and extract ideas.
+4. From all ideas above, pick your favorite three and summarize each in one information-dense sentence.
+
+# 2. Once You Have an Idea, How Do You Break It into an App You Can Actually Build?
+
+In the previous chapter, we solved the starting question: what kind of idea is worth taking seriously.
+
+The real challenge starts now. Many people fail here: in their minds the blueprint seems complete, but once they start, it feels too complex to begin. Too many features, too many pages, scary-looking tech stack. So they procrastinate and finally comfort themselves with:
+
+> “It’s okay, maybe I’ll build it someday...”
+
+![](/zh-cn/stage-1/appendix-a-product-thinking/images/image5.webp)
+
+Don’t delay. Start now. This chapter teaches a practical decomposition method from idea to buildable version. You will see that going from zero to one does not depend on genius, but on a repeatable action sequence: **diverge, converge, decompose, refine, benchmark, ask.** Following this order, even without a team or abundant time, you can turn an idea into a runnable app demo.
+
+
 
 ## 2.1 From Idea to Solution: Use the Double Diamond from Divergence to Convergence
 
@@ -494,6 +537,21 @@ With these tools and steps, you can already break an idea into an initially usab
 Next we discuss exactly that: what makes a good application, and after the first usable version, how to move it further.
 
 ## 📚 Assignments
+
+
+
+Please complete the following assignments based on the above content:
+
+1. Use any large language model. For your previous idea, ask AI to generate divergent outcomes with the Double Diamond model, then select one feasible solution.
+2. Based on your earlier idea, use decomposition/refinement to get executable specification. Example: “Provide a web tool where users upload a text-only PDF up to 20 pages and get editable text within 10 seconds, with clear paragraph structure, preserved heading hierarchy, one-click copy, and `.txt` download.”
+3. Based on the refined idea, draw your application on a whiteboard, focusing on two parts: UI design and feature layout (what features exist and where each feature is placed).
+# 3. After Building, How to Judge and Polish into a Good Application
+
+When you finally build the first version and put it into the real world for people to use, you'll enter a completely different stage. All previous discussions were still at the idea and design level, and now, the product will be tested by real usage scenarios for the first time. You'll see where users click wrong, where they hesitate, where they get stuck, and also see where they proceed surprisingly smoothly, even unexpectedly lingering a few extra seconds in some corner. These details are far more honest than all your imaginations about the product in your mind.
+
+This chapter wants to solve a core problem: when an application has already been built, and even has a batch of early users using it, how to judge how far it is from a good application, and how to use this information from real usage to polish it step by step.
+
+
 
 ## 3.1 What is a Good Application: 4 Core Characteristics
 

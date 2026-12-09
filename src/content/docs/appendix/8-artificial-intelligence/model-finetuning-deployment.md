@@ -44,8 +44,6 @@ To use an analogy: pre-training is like going to college — learning general kn
 
 Fine-tuning is not just "throwing data at a model and calling it done." It's a rigorous engineering process where every step affects the final result.
 
-<FinetuningPipelineDemo />
-
 :::tip
 1. **Data Preparation**: Collect, clean, and annotate training data — this is the most time-consuming and critical step
 2. **Model Selection**: Choose an appropriate base model, such as Llama 3, Qwen, or Mistral
@@ -66,8 +64,6 @@ Fine-tuning is not just "throwing data at a model and calling it done." It's a r
 ## 2. Training Data: The Ceiling of Fine-tuning Performance
 
 There's an old saying in fine-tuning: **"Garbage in, garbage out."** The quality of training data directly determines the upper limit of fine-tuning effectiveness. 100 high-quality data points often outperform 10,000 low-quality ones.
-
-<TrainingDataDemo />
 
 :::tip
 1. **Instruction Format**: The most commonly used format, containing three fields: instruction, input, and expected output. Suitable for training models to follow instructions.
@@ -90,8 +86,6 @@ Full fine-tuning requires updating all model parameters — for a 70B parameter 
 
 LoRA (Low-Rank Adaptation) provides an elegant solution: **freeze the original model parameters and only train a small set of newly added low-rank matrices.** These matrices typically have only 0.1%~1% of the original model's parameters but can achieve results close to full fine-tuning.
 
-<LoRADemo />
-
 :::tip
 The original model's weight matrix W is a huge matrix (e.g., 4096×4096). LoRA doesn't directly modify W but adds a "bypass" alongside it: W' = W + BA, where B and A are two small matrices (e.g., 4096×8 and 8×4096). During training, only B and A are updated while the original W remains unchanged.
 - **Rank (r)**: Higher r values mean stronger expressiveness but more parameters. Usually r=8~64 is sufficient
@@ -109,8 +103,6 @@ The original model's weight matrix W is a huge matrix (e.g., 4096×4096). LoRA d
 ## 4. Model Quantization: Slimming Down Large Models
 
 A 70B parameter model stored in FP32 (32-bit floating point) requires 280GB of VRAM — impossible to run without several top-tier GPUs. Quantization technology compresses model size by reducing numerical precision, enabling large models to run on consumer hardware.
-
-<ModelQuantizationDemo />
 
 :::tip
 Quantization is fundamentally a **precision-for-space** trade-off. FP32 → FP16 is nearly lossless, INT8 has minor loss, and INT4 has noticeable but usually acceptable quality degradation. The key is finding the optimal balance point for your scenario.
@@ -130,8 +122,6 @@ Quantization is fundamentally a **precision-for-space** trade-off. FP32 → FP16
 ## 5. Model Deployment: From Lab to Production
 
 The model is trained, quantized and compressed — the final step is deploying it as a callable service. Model deployment isn't just about "running the model"; it also involves engineering issues like concurrency handling, load balancing, and cost control.
-
-<ModelServingDemo />
 
 :::tip
 1. **API Service Providers**: Use APIs from OpenAI, Anthropic, and other providers directly. Zero operations, pay per token, suitable for rapid validation and small-to-medium scale usage.

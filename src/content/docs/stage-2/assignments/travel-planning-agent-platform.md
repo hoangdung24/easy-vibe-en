@@ -42,14 +42,11 @@ You will build an intelligent travel planning Agent platform:
 The requirements document for this project is on GitHub: [View PRD](https://github.com/datawhalechina/easy-vibe/blob/main/docs/en/stage-2/assignments/travel-planning-agent-platform/PRD.md)
 :::
 <div style="margin: 32px 0;">
-  <ClientOnly>
-    <StepBar :active="0" :items="[
-      { title: 'Requirements', description: 'Read PRD, define pages, Agent orchestration, and input/output structure' },
-      { title: 'Scaffold', description: 'Use AI to generate homepage, planning, history, and admin page skeletons' },
-      { title: 'Iterate', description: 'Add structured output, task status, and history management module by module' },
-      { title: 'Launch', description: 'End-to-end testing, deploy, and prepare demo' }
-    ]" />
-  </ClientOnly>
+  1. **Requirements** — Read PRD, define pages, Agent orchestration, and input/output structure
+1. **Scaffold** — Use AI to generate homepage, planning, history, and admin page skeletons
+1. **Iterate** — Add structured output, task status, and history management module by module
+1. **Launch** — End-to-end testing, deploy, and prepare demo
+
 </div>
 
 ## Part 1: Requirements Analysis

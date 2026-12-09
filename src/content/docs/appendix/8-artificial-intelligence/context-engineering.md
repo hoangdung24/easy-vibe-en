@@ -13,8 +13,6 @@ Before diving in, here are two "foundation bricks" to review:
 
 ## 0. Introduction: Motivation for Forgeting Mid-Conversation — and Why Does It Keep Getting More Expensive
 
-<AgentContextFlow />
-
 Many people encounter similar situations when using large language models:
 
 - Mid-conversation, the model suddenly "forgets" key conditions mentioned earlier;
@@ -23,8 +21,6 @@ Many people encounter similar situations when using large language models:
 
 Intuitively, we tend to think: **"This model has a bad memory."**
 But most of the time, the problem isn't that the model "can't remember" — it's that we **haven't designed the context it can see properly.**
-
-<IntroProblemReasonSolution />
 
 Faced with these challenges, relying solely on "writing better prompts" falls short. We need a more systematic engineering approach to ensure the model always receives the most critical information — within a limited window and budget. This is exactly what **context engineering** aims to solve.
 
@@ -126,8 +122,6 @@ Using Claude as an example:
 
 **Manus's practice**: By having the AI "memorize the textbook," they reduced costs from **$0.15 to $0.02** — **saving 87%**!
 
-<ContextWindowVisualizer />
-
 ### 3.4 Pitfall Guide: Don't Let Timestamps Destroy Your "Cache"
 
 Many developers habitually put the "current time" as the first line of the System Prompt, thinking it's rigorous.
@@ -156,8 +150,6 @@ User: (Pass in the current time via a tool call or user message)
 👇 **Try it yourself**:
 Toggle the switch below to enable **"memorization acceleration,"** then click "Send New Request" multiple times.
 Observe: when the first block becomes "memorized," what happens to the **Time to First Token (TTFT)**?
-
-<KVCacheDemo />
 
 ---
 
@@ -198,9 +190,6 @@ Memory:   High  →  Low   → High
 1. First, try **"Sliding Window"**: send several messages in the chat box below and see how old conversations are mercilessly "pushed out."
 2. Then check **"Lost in the Middle"**: observe — when key information is buried in the middle of a long passage, is the retrieval success rate at its lowest?
 
-<SlidingWindowDemo />
-<LostInMiddleDemo />
-
 **Solution**: Place critical information at the **beginning** (system prompt) or the **end** (user query).
 
 ---
@@ -234,8 +223,6 @@ Think of the context window as a whiteboard:
 In the demo below, try "pinning" an important conversation message.
 Observe: as you keep chatting, does the pinned information stay in place while unpinned messages get pushed out?
 
-<SelectiveContextDemo />
-
 ---
 
 ## 6. Step 4: RAG — When "Memory" Needs a "Library"
@@ -265,8 +252,6 @@ Manus's experience distilled:
 👇 **Try it yourself**:
 Enter a question in the search box (e.g., "how to reset password") and see how the system pulls only the most relevant snippets from a mountain of documents.
 
-<RAGSimulationDemo />
-
 ---
 
 ## 7. Step 5: Compression — Approach to writing More Densely on the "Whiteboard"
@@ -290,8 +275,6 @@ Then you have no choice but to **write smaller** — this is **context compressi
 👇 **Try it yourself**:
 Choose different compression strategies and see how walls of text become shorter and more refined.
 
-<ContextCompressionDemo />
-
 ---
 
 ## 8. System Integration: Building the AI's "Memory Palace"
@@ -310,8 +293,6 @@ Don't think of context as a messy pile of text; think of it as a layered buildin
 
 👇 **Try it yourself**:
 Click "Start Building" and see how we construct this palace floor by floor.
-
-<MemoryPalaceDemo />
 
 ### 8.2 Motivation for This Design So Powerful
 
@@ -346,8 +327,6 @@ After the Manus team deployed this architecture, the results were immediate:
 To help you intuitively understand how this mechanism works, we've prepared a **full-chain simulation**.
 
 Choose a scenario and click "Next" to see how the **Memory Palace** dynamically retrieves, assembles, and cleans up context in the few seconds between a user query and the AI's response.
-
-<MemoryPalaceActionDemo />
 
 ### 📝 Ready-to-Use Practical Designs
 

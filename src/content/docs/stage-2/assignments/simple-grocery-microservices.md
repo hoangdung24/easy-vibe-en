@@ -50,14 +50,11 @@ The backend is split into these services:
 The requirements document for this project is on GitHub: [View PRD](https://github.com/datawhalechina/easy-vibe/blob/main/docs/en/stage-2/assignments/simple-grocery-microservices/PRD.md)
 :::
 <div style="margin: 32px 0;">
-  <ClientOnly>
-    <StepBar :active="0" :items="[
-      { title: 'Requirements', description: 'Read PRD, define service decomposition, pages, and transaction flow' },
-      { title: 'Scaffold', description: 'Generate frontend, gateway, and service skeletons' },
-      { title: 'Iterate', description: 'Add APIs module by module, fix inventory and order consistency' },
-      { title: 'Launch', description: 'End-to-end testing, deploy, and prepare demo' }
-    ]" />
-  </ClientOnly>
+  1. **Requirements** — Read PRD, define service decomposition, pages, and transaction flow
+1. **Scaffold** — Generate frontend, gateway, and service skeletons
+1. **Iterate** — Add APIs module by module, fix inventory and order consistency
+1. **Launch** — End-to-end testing, deploy, and prepare demo
+
 </div>
 
 ## Part 1: Requirements Analysis

@@ -45,8 +45,6 @@ The concept of "Code Smell" was proposed by Kent Beck. It refers to characterist
 
 Use the interactive component below to identify some of the most common code smells:
 
-<CodeSmellDemo />
-
 ### 1.2 Common Code Smells Checklist
 
 | Code Smell | Symptom | Harm |
@@ -72,8 +70,6 @@ The definition of Refactoring is precise: **improving the internal structure of 
 The key phrase is "without changing external behavior." Refactoring is not rewriting, not adding features, not fixing bugs. It is the "organizing and tidying up" of code internals.
 
 Use the component below to compare the before and after of common refactoring techniques:
-
-<RefactoringDemo />
 
 ### 2.2 Common Refactoring Techniques
 

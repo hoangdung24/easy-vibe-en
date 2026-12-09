@@ -43,8 +43,6 @@ In this exercise, you will learn to:
 
 _Please select your operating system below, then follow the guided steps to begin:_
 
-<TerminalHandsOn />
-
 ### 0.2 Motivation for Giving Up the Mouse (Motivation for Giving Up the Mouse)
 
 You might ask: _"Graphical interfaces (GUIs) are so easy to use — just click with the mouse. Why bother typing complex commands into a black-and-white window?"_
@@ -72,11 +70,7 @@ This isn't about "acting like a hacker." It's because in certain situations, **l
 
 _Different operating systems have different-looking terminals, and **different command syntax**. Click the buttons below to switch views — notice how macOS, Windows, and Linux use different commands (e.g., `dir` vs `ls`) to do the same thing:_
 
-<TerminalOSDemo />
-
 Before graphical user interfaces (GUIs) became widespread, the terminal was the primary way humans interacted with computers. Even today, it remains the most precise and efficient tool for developers to control a computer.
-
-<TerminalDefinition />
 
 At its core, a terminal is a **character stream input/output environment**:
 
@@ -135,8 +129,6 @@ You type in the terminal ➡️ signal goes to the Shell ➡️ Shell sends it b
 
 _The demo below illustrates this process. Watch the "wall" between the Shell and kernel, and how characters travel back and forth:_
 
-<ArchitectureDemo />
-
 ## 3. Visual Model: The Grid System
 
 Unlike modern graphical interfaces that use "pixels," the terminal's display foundation is the **character grid (Character Grid)**.
@@ -153,15 +145,11 @@ When you resize the terminal window, you're essentially changing the grid's **ro
 
 _Try interacting with the area below and observe how the grid carries characters:_
 
-<TerminalGrid />
-
 ### 3.2 Style Inspection
 
 The terminal cannot display images — all "interfaces" are achieved through combinations of character colors and styles.
 
 _Click on the cells below to see the style attributes behind each one:_
-
-<CellInspector />
 
 ## 4. Communication Protocol: Escape Sequences
 
@@ -180,11 +168,7 @@ This is like an agreement with a friend: if I speak normally, you write it down;
 
 _Click the "play" button below to watch the terminal process the character stream one by one and identify hidden commands:_
 
-<EscapeParserDemo />
-
 _The component below shows more types of escape sequences and their rendering effects:_
-
-<EscapeSequences />
 
 ## 5. Input Mechanism: Byte Stream
 
@@ -199,8 +183,6 @@ The input process is often misunderstood. When you press a key, the terminal doe
 **Key point**: All key presses (including function keys and mouse clicks) are **byte data** at the transmission level.
 
 _Try pressing keys below and observe how your input is converted to underlying data:_
-
-<InputVisualizer />
 
 ## 6. Running Modes: Typewriter vs. Game Console (Cooked vs. Raw Mode)
 
@@ -220,8 +202,6 @@ The terminal has two very different "personalities." Understanding this helps yo
 
 _Click the buttons below to switch modes and experience the different "feel" of "writing a letter" vs "playing a game":_
 
-<CookedRawDemo />
-
 ## 7. Process Control: Signals
 
 Pressing `Ctrl+C` in the terminal usually stops a program. This isn't achieved by sending characters — it triggers a **signal (Signal)**.
@@ -232,8 +212,6 @@ Signals are an operating system-level notification mechanism used to tell a prog
 - **Ctrl+Z** → sends `SIGTSTP` (Suspend): notifies the program "please pause and suspend to background."
 
 This mechanism bypasses the standard data input channel, ensuring users retain control even when a program is frozen.
-
-<SignalsDemo />
 
 ## 8. Advanced Application: Full-screen Interfaces & Buffers
 
@@ -253,8 +231,6 @@ This is because the terminal has two "canvases" that switch back and forth:
   - _Used for: Vim, Nano, games, and other full-screen software._
 
 _Click the button below to experience how the "scratchpad" and "blackboard" switch instantly:_
-
-<BufferSwitchDemo />
 
 ---
 

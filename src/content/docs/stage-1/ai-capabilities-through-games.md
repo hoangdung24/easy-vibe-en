@@ -14,7 +14,22 @@ Don't worry about making mistakes or modifying the content. We always believe yo
 
 ## Chapter Outline
 
-</ClientOnly>
+
+
+If you <strong>don't know how to program at all</strong>, or only know the basics, this chapter is for you. We will start from the very beginning: using <strong>conversations</strong> to have AI write code for you, without needing to memorize syntax or set up environments. It will run right in your browser.
+
+You will personally create <strong>your first running program</strong>—a Snake game that can "eat words, write poems, and draw". Through this practical exercise, you will experience what AI programming is really like: AI is not replacing your thinking, but rather, you speak your ideas, and AI helps you implement them.
+
+All creation starts from 0 to 1. We are glad to pass each bit of confidence and professionalism to you. For you, <strong>execution is all you need</strong>.
+
+
+
+<div style="margin: 50px 0;">
+  1. **Dilemmas & Opportunities** — New possibilities for coding
+1. **Capability Exploration** — 60-second speed development
+1. **Native Practice** — Build an AI-native Snake
+1. **Extended Creation** — Create other games
+
 </div>
 
 ## 1. Dilemmas and Opportunities for Ordinary People
@@ -68,14 +83,11 @@ For ordinary people, this trend is even more significant: if professional progra
 The goal of this course is to help you practice a new skill: building apps through natural language conversations. We will teach you how to communicate with AI using computer language and how to let AI turn the ideas in your head into real, usable products.
 
 <div style="margin: 50px 0;">
-  <ClientOnly>
-    <StepBar :active="1" :items="[
-      { title: 'Dilemmas & Opportunities', description: 'New possibilities' },
-      { title: 'Capability Exploration', description: '60-second speed' },
-      { title: 'Native Practice', description: 'Build AI-native Snake' },
-      { title: 'Extended Creation', description: 'Create other games' }
-    ]" />
-  </ClientOnly>
+  1. **Dilemmas & Opportunities** — New possibilities
+1. **Capability Exploration** — 60-second speed
+1. **Native Practice** — Build AI-native Snake
+1. **Extended Creation** — Create other games
+
 </div>
 
 ## 2. To What Extent Can AI Help You?
@@ -182,14 +194,11 @@ Just because AI wrote it doesn't mean it's ready for a commercial launch! Always
 - **High-security systems**: Not suitable to deploy immediately. Needs stringent checks.
 :::
 <div style="margin: 50px 0;">
-  <ClientOnly>
-    <StepBar :active="2" :items="[
-      { title: 'Dilemmas', description: 'New possibilities' },
-      { title: 'Basic Ability', description: '60-second speed' },
-      { title: 'Native Practice', description: 'Build AI-native Snake' },
-      { title: 'Extended', description: 'Create other games' }
-    ]" />
-  </ClientOnly>
+  1. **Dilemmas** — New possibilities
+1. **Basic Ability** — 60-second speed
+1. **Native Practice** — Build AI-native Snake
+1. **Extended** — Create other games
+
 </div>
 
 ## 3. Hands-on: Your First AI Native Application
@@ -271,14 +280,11 @@ We can use this prompt to regenerate the project in full-stack development mode:
 ![](/zh-cn/stage-1/ai-capabilities-through-games/images/image58.webp)
 
 <div style="margin: 50px 0;">
-  <ClientOnly>
-    <StepBar :active="3" :items="[
-      { title: 'Dilemmas', description: 'New possibilities' },
-      { title: 'Basic Ability', description: '60-second speed' },
-      { title: 'Native Practice', description: 'Build AI-native Snake' },
-      { title: 'Extended', description: 'Create other games' }
-    ]" />
-  </ClientOnly>
+  1. **Dilemmas** — New possibilities
+1. **Basic Ability** — 60-second speed
+1. **Native Practice** — Build AI-native Snake
+1. **Extended** — Create other games
+
 </div>
 
 ### 3.3 Try Making Other Mini-Games
@@ -395,7 +401,46 @@ After seeing these cases, you'll realize: **Snake is just the tip of the iceberg
 
 ## 📚 Assignment
 
-<span style="font-size: 12px; color: #909399">Understand where frontend fits in the overall application, and know which parts are "visible."</span>
+
+
+<p>
+    In this section, you've followed the steps to experience the complete process from "conversational Snake generation" to "understanding AI-native game design thinking." The following assignments will help you turn this understanding into real skills.
+  </p>
+
+  <ol>
+    <li>
+      <strong>Fully Reproduce the AI-Native Snake Game</strong>
+      <ul>
+        <li>At minimum, implement: the snake can move, eating "food" changes its length and score, and hitting walls or itself ends the game.</li>
+        <li>During reproduction, practice sending the error description + error message + key code snippets all at once to the AI, asking it to fix things in "beginner mode."</li>
+      </ul>
+    </li>
+    <li>
+      <strong>(Optional) Create 1 Original AI-Native Mini-Game or Demo</strong>
+      <ul>
+        <li>It can be any lightweight gameplay involving text, images, music, rhythm, etc., such as "eat words to write poems," "rhythm clicking," "generative runner," etc.</li>
+        <li>The focus isn't on flashy graphics, but on being able to clearly articulate: what specifically did AI help with here, and what "hard-to-do-manually or tedious" part did it solve.</li>
+      </ul>
+    </li>
+  </ol>
+
+  <p>
+    That's the complete tutorial! You may need about <strong>4 hours</strong> to finish all the content and build your own Snake game. Don't rush—explore, experiment, and enjoy the process. If you encounter concepts you don't quite understand along the way, we recommend checking the relevant sections in the appendix below.
+  </p>
+
+
+
+## Appendix
+
+<el-card id="appendix-nav" shadow="hover" style="margin-top: 24px; margin-bottom: 24px; border-left: 5px solid #67C23A;">
+  <div style="font-weight: bold; margin-bottom: 8px;">Appendix Navigation</div>
+  <div style="color: #606266; font-size: 14px; line-height: 1.6; margin-bottom: 12px;">
+    Here we've compiled some foundational concepts related to this chapter: if you encounter questions like "what is frontend?" or "what exactly does Vibe Coding mean?" during your learning, you can always come back here to look them up.
+  </div>
+  <el-row :gutter="16">
+    <el-col :span="12">
+      <a href="#appendix-1" style="text-decoration: none; color: inherit;"><b>Appendix 1: Do We Need Frontend Knowledge?</b></a><br/>
+      <span style="font-size: 12px; color: #909399">Understand where frontend fits in the overall application, and know which parts are "visible."</span>
     </el-col>
     <el-col :span="12">
       <a href="#appendix-2" style="text-decoration: none; color: inherit;"><b>Appendix 2: What Exactly is Vibe Coding</b></a><br/>

@@ -47,8 +47,6 @@ You don't tell K8s "start 3 containers" (imperative). Instead, you tell it "I wa
 
 A K8s cluster consists of a Control Plane and Worker Nodes.
 
-<K8sArchitectureDemo />
-
 ### Complete Path of a Request
 
 ```
@@ -62,8 +60,6 @@ User Request → Ingress Controller → Service → kube-proxy → Pod (Containe
 ## 3. Core Resource Objects
 
 K8s describes the cluster's desired state through various "resource objects."
-
-<K8sWorkloadsDemo />
 
 ### Resource Object Categories
 

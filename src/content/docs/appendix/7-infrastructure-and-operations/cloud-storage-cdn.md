@@ -29,8 +29,6 @@ A traditional file system is like your wardrobe at home: clothes are organized b
 
 Object storage, on the other hand, is like modern warehousing logistics: every package has a unique "tracking number" (object key). You just provide the tracking number, and the warehouse robot can precisely retrieve it from a sea of packages.
 
-<ObjectStorageDemo />
-
 **Key Differences at a Glance**:
 
 | Dimension          | Traditional File System      | Object Storage                 |
@@ -98,8 +96,6 @@ Imagine you run an online store with servers in Shenzhen. Now a user in Beijing 
 
 This is the core value of CDN: **bringing content closer to the user**.
 
-<CdnAccelerationDemo />
-
 ### 2.2 CDN Core Architecture
 
 #### Edge Nodes: The "Courier Stations" Closest to Users
@@ -115,8 +111,6 @@ Edge nodes are the tier closest to users in the CDN network, typically deployed 
 - Tier-1 cities: Beijing, Shanghai, Guangzhou, Shenzhen
 - Tier-2 cities: Hangzhou, Nanjing, Chengdu, Wuhan, Xi'an
 - Overseas: Hong Kong, Singapore, Tokyo, Silicon Valley, Frankfurt
-
-<EdgeNodeDistributionDemo />
 
 #### Origin Server: The "Main Warehouse" of Content
 
@@ -148,8 +142,6 @@ Benefits of this layered architecture:
 ### 2.3 Complete CDN Acceleration Flow
 
 Let's trace a real user request:
-
-<CachePolicyDemo />
 
 **Step 1: DNS Resolution** (Intelligent Scheduling)
 
@@ -202,8 +194,6 @@ This way, the next time a user requests the same file, it can be served directly
 ## 3. From Upload to Access: Complete Chain Analysis
 
 ### 3.1 Three Ways to Upload Files
-
-<UploadProcessDemo />
 
 #### Method 1: Client → Server → Object Storage (Traditional Model)
 
@@ -299,8 +289,6 @@ All chunks uploaded, initiate "merge" request
 
 ### 3.2 CDN Origin Fetch Strategies Explained
 
-<CachePolicyDemo />
-
 #### What Is "Origin Fetch"?
 
 CDN edge nodes cache content from the origin, but when:
@@ -378,8 +366,6 @@ Here's an easily confused concept:
 - Enable "Follow 301/302" to avoid unnecessary origin fetch redirects
 
 ### 3.3 Cache Strategy Configuration
-
-<CachePolicyDemo />
 
 #### Cache Key: Determining What Counts as the "Same File"
 
@@ -480,8 +466,6 @@ When users access it at 10 AM tomorrow, the content is already waiting at edge n
 
 ## 4. Traffic Scheduling: Getting Users to the "Nearest" Node
 
-<TrafficSchedulingDemo />
-
 ### 4.1 Intelligent DNS Scheduling
 
 Traditional DNS resolution:
@@ -539,8 +523,6 @@ Advantages:
 ---
 
 ## 5. HTTPS Optimization: Balancing Security and Performance
-
-<HttpsOptimizationDemo />
 
 ### 5.1 Motivation for HTTPSing on CDN Important
 
@@ -676,8 +658,6 @@ Current status: As of 2024, mainstream CDNs support HTTP/3; recommended to enabl
 ---
 
 ## 6. Access Analytics: Understanding Your CDN Reports
-
-<AccessAnalyticsDemo />
 
 ### 6.1 Core Metrics Explained
 

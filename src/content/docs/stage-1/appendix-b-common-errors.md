@@ -5,7 +5,31 @@ description: 'Learn how to efficiently ask AI to solve various error problems du
 
 ## Chapter Overview
 
-</ClientOnly>
+
+
+In the AI era, the way we troubleshoot errors has changed.
+
+You don't need to memorize all error types, you don't need to become a debugging expert, and you don't even need to understand what the error means.
+
+<strong>You only need to learn one thing: how to ask AI.</strong>
+
+This chapter will teach you a troubleshooting process <strong>from simple to advanced</strong>:
+
+1. <strong>Step 1: Ask directly</strong>: Describe the phenomenon + screenshot, ask in one sentence
+2. <strong>Step 2: Add information</strong>: If it can't be solved, open F12 to add key information
+
+After mastering this process, <strong>you'll be able to solve 90% of errors yourself</strong>.
+
+
+
+:::note
+All methods in this chapter are based on actual experience with AI IDEs like Cursor/Trae/Claude, and can be directly applied to daily development.
+:::
+<div style="margin: 50px 0;">
+  1. **Ask Directly** — Describe phenomenon + screenshot
+1. **Add Information** — Open F12 to locate problem
+1. **Iterate** — Until problem is solved
+
 </div>
 
 ## 1. Core Mindset: Screenshot and Ask AI

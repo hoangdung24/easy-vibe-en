@@ -18,6 +18,7 @@ Look at the code first, and the difference is obvious:
 
 ```python
 # Basic anthropic SDK: you must write your own loop to handle tool calls
+import anthropic
 
 client = anthropic.Anthropic()
 response = client.messages.create(
@@ -140,6 +141,7 @@ This is exactly how human developers work: read code first, then modify code, th
 **Mode 1: `query()` function - stateless, suitable for one-off tasks**
 
 ```python
+import asyncio
 from claude_agent_sdk import query, ClaudeAgentOptions
 
 async def main():
@@ -158,6 +160,7 @@ asyncio.run(main())
 Use this when you need to preserve context and interact across multiple turns. For example, first ask Claude to read one module, then ask it to find all call sites of that module - in the second turn it still remembers what it read in the first turn.
 
 ```python
+import asyncio
 from claude_agent_sdk import query, ClaudeAgentOptions
 
 async def main():
@@ -473,6 +476,8 @@ Core idea: **each agent does one thing, permissions are minimized, and results a
 ### Step 1: Define the Pipeline Framework
 
 ```python
+import asyncio
+import json
 from datetime import datetime
 from claude_agent_sdk import query, ClaudeAgentOptions, HookMatcher
 
@@ -610,6 +615,7 @@ async def run_test_and_report(fix_result: str) -> str:
 ### Step 6: Chain the Whole Pipeline
 
 ```python
+import subprocess
 
 async def run_pipeline():
     """Full PR quality-guard pipeline"""

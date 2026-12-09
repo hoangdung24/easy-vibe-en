@@ -34,8 +34,6 @@ If you **don't hire** a factory manager (operating system):
 2. **Memory Stampede Accidents**: WeChat and a game are both using the warehouse (memory). Without a security guard designating areas, the game might accidentally place its equipment data in WeChat's box, causing WeChat to crash instantly.
 3. **Hard Drive Maze**: The hard drive hardware is just giant discs etched with 0s and 1s. To find yesterday's photo, you'd have to precisely remember it's stored at "platter 1, track 56, sector 8." Nobody can memorize such anti-human coordinates.
 
-<OSArchitectureDemo />
-
 To solve these three nightmares, the operating system deploys its three magic weapons: **process management**, **memory management**, and **file systems**.
 
 ---
@@ -45,8 +43,6 @@ To solve these three nightmares, the operating system deploys its three magic we
 When you use your computer, you often have WeChat running, music playing, and typing all at the same time. But if your computer actually has only one CPU core, how does it do all three things simultaneously?
 
 The answer: **It doesn't do them simultaneously. Instead, the operating system performs frantic "time management."**
-
-<ProcessDemo />
 
 ### 1.1 Process Overview
 Every running program is called a **process**. You can think of it as a "project team" with its own code (task list), its own memory data (project budget), queuing up for CPU attention.
@@ -59,8 +55,6 @@ To prevent any rogue software from monopolizing the CPU, the operating system sl
 ## 2. Memory Management: Virtual Address Space
 
 Having solved the problem of taking turns using the CPU, the next issue is memory space. Without management, if all software writes data directly to physical RAM, **mutual overwriting** stampedes are inevitable.
-
-<MemoryDemo />
 
 ### 2.1 Virtual Memory
 The operating system tells each process a big lie: "Hey, you have exclusive use of all available memory on this entire computer. Use it freely!"
@@ -78,8 +72,6 @@ In reality? The operating system secretly stuffs data into various **fragmented 
 
 If you buy a brand-new hard drive, it's essentially a barren expanse of storage units. If you want to save a photo, the hard drive will only ask: "Tell me which byte you want to store it at?"
 
-<FilesystemDemo />
-
 ### 3.1 File System Functions
 1. **Partition the hard drive**: Cut the hard drive into countless fixed-size **blocks** (typically 4KB)
 2. **Maintain a ledger**: Record which blocks are full and which are empty
@@ -92,8 +84,6 @@ This is why renaming a file is instant (only the name in the ledger changes), wh
 ## 4. Three-Way Coordination: The Complete Process of Launching a Program
 
 We've now learned about the operating system's three major modules separately. Let's see how they work together when you **double-click to open a program**:
-
-<ProgramLaunchDemo />
 
 Whether you click a desktop icon or execute `print("Hello World")` in code, it all depends on this complex behind-the-scenes machinery. The reason we can surf the digital world so effortlessly is entirely because the underlying operating system bears the burden for us.
 

@@ -13,8 +13,6 @@ Imagine you've cooked a feast at home, and it's delicious. But the problem is, o
 
 What do you do? You need to **bring the food to a restaurant**. That's what "going live" does — it moves the code you wrote from your personal computer to a "public computer" that's always on 24/7. This way, anyone with internet access can visit your website.
 
-<DeploymentOverviewDemo />
-
 Going live involves many steps. Just like opening a restaurant isn't just about serving food — you also need to rent a space, renovate, get permits, hire staff, and so on. The same applies to web development. From code to a website that users can access, there are many steps in between. You need to complete building, deploying, configuring the network, ensuring security, and more.
 
 Below, I'll break down the entire process. Every step will be explained in detail. Even complete beginners with no prior experience will be able to understand.
@@ -58,8 +56,6 @@ You might have written 10 pages, each with its own code. But a user might only v
 This is a very important step that many people overlook. After building, file names become something like `app.abc123.js` and `vendor.def456.css`. That alphanumeric string at the end is called a "hash."
 
 The hash works like this: when the code changes in any way, the hash value changes. The browser then knows "this file has changed, I need to re-download it." For unchanged files, the browser continues using the cache without re-downloading. This ensures users always see the latest code while fully utilizing the cache to improve speed.
-
-<DeploymentBuildDemo />
 
 ### 2.3 Approach to running a Build
 
@@ -105,8 +101,6 @@ First, your home computer can't stay on 24 hours a day. You need to go out, slee
 Second, your home network isn't good enough either. Home broadband upload speeds are usually slow. And home broadband IPs are dynamic — today it's one IP, tomorrow it might be a different one. It's impossible to use as a website server. Servers use high-speed data center networks with fixed IPs and blazing-fast speeds.
 
 Third, your home computer doesn't have a "public IP." What's a public IP? It's a globally unique address. Only with this address can others find your computer on the internet. Your home computer's IP usually only works within your home network. People outside can't find you at all. A server is different — it has a fixed public IP. People all over the world can find it through this IP.
-
-<DeploymentServerDemo />
 
 ### 3.2 Approach to choosing a Server
 
@@ -177,8 +171,6 @@ Specifically, deployment includes the following steps:
 4. **Start the service**: Get the application running and start listening for user requests.
 
 These four steps sound complicated, but they're not that hard in practice. Below, I'll walk you through each step in detail.
-
-<DeploymentServerDemo />
 
 ### 4.2 Approach to Uploading Code to the Server
 
@@ -318,8 +310,6 @@ Think about it. Memorizing a string of numbers like `123.45.67.89` — isn't tha
 
 A domain name is your website's name. It's memorable, professional, and can reflect your brand image. Imagine telling someone "visit my website, the IP is 123.45.67.89" versus "visit imcool.com" — which one sounds more legit?
 
-<DeploymentDnsDemo />
-
 ### 5.2 Overview of DNS
 
 Okay. Now you've bought a domain name, say `my-awesome-website.com`. But here's the problem: computers only understand IP addresses, not human language like "my-awesome-website.com."
@@ -379,8 +369,6 @@ You may have noticed that some website addresses start with `http://` and others
 **HTTP (HyperText Transfer Protocol)** is the protocol used to transmit web pages. Think of it as a truck that transports data. But this truck is **transparent** — everything inside is visible to everyone. Passwords and personal information entered on an HTTP website can potentially be intercepted by anyone in the middle during transmission.
 
 **HTTPS (HTTP Secure)** adds a **sealed container** to this truck, along with a key. Only the sender and receiver have the key. Even if someone in the middle intercepts it, they can't understand what's inside. This is encrypted transmission.
-
-<DeploymentHttpsDemo />
 
 ### 6.2 Motivation for HTTPSing
 
@@ -450,8 +438,6 @@ With CI/CD, the process becomes:
 2. Have some tea and wait
 3. (The robot automatically completes the 9 steps above)
 4. The website is automatically updated
-
-<DeploymentCicdDemo />
 
 That's the charm of CI/CD: **just push the code, and everything else is done automatically.**
 
@@ -566,8 +552,6 @@ With monitoring, you can:
 - **Detect problems early**: CPU usage at 90%? Add servers in advance.
 - **Quickly locate problems**: Website slow? Check monitoring to find the bottleneck.
 - **Know what's happening**: How many visitors per day, when is traffic highest.
-
-<DeploymentMonitorDemo />
 
 ### 8.2 What Metrics to Monitor
 

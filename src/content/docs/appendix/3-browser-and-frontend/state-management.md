@@ -104,8 +104,6 @@ Let's interpret this table row by row:
 
 **State**: This is the internal "memory" of a component. Just like the kitchen needs to remember the current orders, a component needs to remember its own state (e.g., what items are in the cart, whether a button is disabled). When state changes, the component automatically updates the UI.
 :::
-<ComponentHierarchyDemo />
-
 ### 2.2 Props and Events: The "Official Channel" for Parent-Child Components
 
 In frontend frameworks (Vue, React), **Props and Events are the standard way for parent-child component communication**.
@@ -147,8 +145,6 @@ In frontend frameworks (Vue, React), **Props and Events are the standard way for
 
 This keeps the data flow clear and one-way, avoiding the chaos of "anyone can modify the data."
 :::
-<PropsFlowDemo />
-
 ### 2.3 One-Way Data Flow: Motivation for Caning 't You Directly Modify Props
 
 Many beginners make the mistake of directly modifying props values in child components.
@@ -184,8 +180,6 @@ The table below shows the four stages of component communication evolution, and 
 | **Stage 2: Props/Events** | Standard parent-child component communication | Props Drilling (passing through layers) | Conventions established, but deep nesting is troublesome |
 | **Stage 3: State Management Libraries** | Vuex/Redux/Pinia | Learning curve, boilerplate code | Centralized data management, easier debugging |
 | **Stage 4: Modern Solutions** | Composables/Atomic state | Need to understand new concepts | More flexible, more concise |
-
-<EventBusDemo />
 
 :::tip
 Let's interpret this table row by row:
@@ -311,6 +305,8 @@ The pain point of Props Drilling gave birth to state management libraries (Vuex,
 
 ```javascript
 // stores/cart.js - Global cart state
+import { defineStore } from 'pinia'
+import { ref, computed } from 'vue'
 
 export const useCartStore = defineStore('cart', () => {
   // All cart data centralized here
@@ -365,6 +361,7 @@ While state management libraries are powerful, they can be overkill — "using a
 
 ```javascript
 // composables/useCart.js - Reusable cart logic
+import { ref, computed } from 'vue'
 
 export function useCart() {
   const items = ref([])
@@ -434,8 +431,6 @@ Let's interpret this table row by row:
 
 **Zustand**: A lightweight state management library in the React ecosystem. Minimal API, almost no boilerplate code. Suitable for small to medium React projects.
 :::
-<StateManagementComparisonDemo />
-
 ### 4.2 Pinia in Practice: The Recommended Choice for Vue 3
 
 Pinia is the state management library officially recommended by the Vue team, designed specifically for Vue 3. It is simpler and easier to use than Vuex.
@@ -449,6 +444,8 @@ Pinia means "pineapple" in Spanish. A pineapple is a fruit composed of many smal
 :::note
 ```javascript
 // stores/user.js - User state management
+import { defineStore } from 'pinia'
+import { ref, computed } from 'vue'
 
 export const useUserStore = defineStore('user', () => {
   // 1. State: store data
@@ -505,8 +502,6 @@ export const useUserStore = defineStore('user', () => {
 | **TypeScript Friendly** | Native type inference, no extra configuration needed | Vuex requires complex type definitions |
 | **Auto-Modularization** | Each store file automatically becomes a module | Vuex requires manual namespaced configuration |
 | **Smaller Bundle** | ~1KB after bundling | Vuex ~3KB |
-
-<VuexPiniaDemo />
 
 ### 4.3 Redux in Practice: The Classic Choice for React
 
@@ -566,12 +561,14 @@ const todoReducer = (state = initialState, action) => {
 }
 
 // 4. Create Store
+import { createStore } from 'redux'
 const store = createStore(todoReducer)
 ```
 :::
 **Using in React:**
 
 ```jsx
+import { useSelector, useDispatch } from 'react-redux'
 
 function TodoList() {
   // Read state
@@ -604,12 +601,6 @@ function TodoList() {
 | Time-travel debugging | Simple state also requires writing lots of code |
 | Rich middleware ecosystem | Not suitable for small projects |
 | Predictable state updates | Requires understanding functional programming concepts |
-
-<ReduxFlowDemo />
-
-<MobxReactivityDemo />
-
-<ZustandJotaiDemo />
 
 ---
 
@@ -694,6 +685,8 @@ Let's synthesize everything we've learned so far to design a state management so
 
 ```javascript
 // stores/cart.js
+import { defineStore } from 'pinia'
+import { ref, computed } from 'vue'
 
 export const useCartStore = defineStore('cart', () => {
   // ============ State ============

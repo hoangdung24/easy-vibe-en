@@ -43,14 +43,11 @@ The backend uses Express and needs to support: login auth, role permissions, exa
 The requirements document for this project is on GitHub: [View PRD](https://github.com/datawhalechina/easy-vibe/blob/main/docs/en/stage-2/assignments/exam-management-express/PRD.md)
 :::
 <div style="margin: 32px 0;">
-  <ClientOnly>
-    <StepBar :active="0" :items="[
-      { title: 'Requirements', description: 'Read PRD, define roles, pages, exam flow, and data models' },
-      { title: 'Scaffold', description: 'Use AI to generate student and admin page skeletons' },
-      { title: 'Backend', description: 'Connect login, exams, submission, and grading with Express' },
-      { title: 'Launch', description: 'End-to-end testing, deploy, and prepare demo' }
-    ]" />
-  </ClientOnly>
+  1. **Requirements** — Read PRD, define roles, pages, exam flow, and data models
+1. **Scaffold** — Use AI to generate student and admin page skeletons
+1. **Backend** — Connect login, exams, submission, and grading with Express
+1. **Launch** — End-to-end testing, deploy, and prepare demo
+
 </div>
 
 ## Part 1: Requirements Analysis

@@ -40,8 +40,6 @@ The test pyramid proposed by Mike Cohn is a classic model for testing strategy. 
 
 Use the interactive component below — click on each layer of the pyramid to learn about its characteristics:
 
-<TestPyramidDemo />
-
 ### 1.2 Motivation for a Pyramid Shape
 
 The pyramid shape reflects a core tradeoff: **the balance between speed and realism**.
@@ -107,8 +105,6 @@ test('should correctly calculate price with tax', () => {
 The core of TDD (Test-Driven Development) is a simple cycle: **write a test first, then write the implementation, then refactor**.
 
 Use the interactive component below to experience the complete TDD cycle:
-
-<TDDCycleDemo />
 
 ### 3.2 The Three Rules of TDD
 

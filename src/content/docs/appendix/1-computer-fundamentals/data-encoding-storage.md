@@ -50,8 +50,6 @@ But in reality, the vast majority of so-called "file corruption" has only one tr
 
 Try switching between different "decoding codebooks" in the simulator below to read the same underlying byte sequence.
 
-<GarbledTextDemo />
-
 **Core Insight: Mismatched Codebooks**
 
 Bytes (sequences of 0s and 1s) have no inherent meaning on their own. It's the **encoding rules** devised by humans that give them meaning.
@@ -96,8 +94,6 @@ And **UTF-8**, which you've probably heard of, is currently the most popular "st
 
 Type any mix of Chinese, English, or Emoji in the input box below (e.g., `你好 Hello`), and see how the computer "looks up the table" to allocate storage space.
 
-<CharacterEncodingExplorer />
-
 **Surprising discoveries**:
 
 - An English letter takes only **1 byte** in UTF-8.
@@ -116,15 +112,11 @@ The method is the same: **slicing and mapping.**
   Zoom into a photo infinitely, and it's actually composed of millions of tiny glowing squares (pixels). We just need to assign a number to each color (e.g., `#FF0000` for red), then store the numbers for millions of squares. The photo becomes numbers.
 
   **Try it out below**: Hover over the small squares on the left canvas to see how image colors map to hexadecimal codes.
-  <ImageEncodingDemo />
-
-* **Audio encoding**:
+  * **Audio encoding**:
   Sound is essentially vibrations of air. If we measure the height of this wave 44,100 times per second (sampling) and record the height values, the continuous sound wave becomes a discrete array of numbers.
 
   **Try it out below**: Drag the slider to see how a continuous analog sound wave gets "sliced" into digital audio.
-  <AudioEncodingDemo />
-
----
+  ---
 
 ## 2. Data Storage: Persistence Before Transmission
 
@@ -139,8 +131,6 @@ To get the fastest possible computer operation with the least money, computer sc
 **Try it out below**:
 
 Click on different levels of the pyramid to see how modern computers carefully manage costs.
-
-<StoragePyramidDemo />
 
 **Core Insight: The Operating System's Porter Philosophy**
 
@@ -171,8 +161,6 @@ However, today's phone Type-C ports, external USB connections, and internal PCIe
 
 **Try it out below**:
 Compare the animations of serial and parallel transmission.
-
-<DataTransmissionDemo />
 
 **Why did "one small road" beat the "eight-lane highway"?**
 
@@ -208,8 +196,6 @@ In the one second after you press the shutter, an incredibly grand digital war h
 **Try it out below**:
 
 Click "Execute this step" to track the thrilling complete life journey of this data.
-
-<PhotoUploadJourneyDemo />
 
 ---
 

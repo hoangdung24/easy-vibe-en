@@ -598,6 +598,7 @@ If your project uses Docker and grows to multiple containers/services, use Kuber
 
 ```javascript
 // npm install @aws-sdk/client-s3 @aws-sdk/lib-storage
+import { S3Client, PutObjectCommand } from "@aws-sdk/client-s3";
 
 const s3 = new S3Client({ region: "us-east-1" });
 
@@ -838,6 +839,7 @@ If you're deploying AI Agents (not just regular web apps), there are platforms s
 - Only supports Python
 
 ```python
+import modal
 app = modal.App("my-ai-agent")
 
 @app.function(gpu="A10G", timeout=300)

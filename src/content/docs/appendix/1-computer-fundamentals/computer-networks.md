@@ -79,8 +79,6 @@ Open the package and see your desired product
 
 When you type `google.com` in your browser and press Enter, you are the "buyer." Through a series of operations, the browser eventually delivers the "product" (webpage content) from a distant server to your screen.
 
-<UrlToBrowserQuickStart />
-
 :::note
 The key to understanding how browsers work is: **map complex technical processes to familiar real-life scenarios.** The 5 steps of online shopping perfectly correspond to the 5 technical stages of a browser accessing a webpage.
 :::
@@ -113,8 +111,6 @@ A **URL (Uniform Resource Locator)** is the "product locator code" of the browse
 | **Path** `/path/page.html` | File location on the server | **Shelf location**: Daily goods aisle / Third row | Specifies the exact resource location on the server |
 | **Query parameters** `?id=123` | Additional information | **Order notes**: Red, size XL | Extra data passed to the server, such as search keywords and page numbers |
 | **Fragment** `#section` | Position within the page | **Manual page reference**: Turn to page 5 | Automatically scrolls to the specified position after the page loads; not sent to the server |
-
-<UrlParserDemo />
 
 :::note
 URLs exist so that **humans** can remember and type them. What computers ultimately need are **IP addresses** (just as couriers need the actual warehouse address, not just the name "Nike Official Store").
@@ -158,8 +154,6 @@ Return IP address to browser
 - **Recursive Query**: The browser sends only one request; the local DNS is responsible for querying all levels and returning the result
 - **Iterative Query**: Each level only tells the next level where to look; the browser needs multiple queries
 - **Caching mechanism**: Query results are cached for direct return next time, greatly speeding up access
-
-<DnsLookupDemo />
 
 :::note
 Imagine if the entire world had only one address book — billions of people querying it simultaneously would crash it instantly. The hierarchical design lets each level manage only its own "jurisdiction," making it both efficient and reliable.
@@ -213,8 +207,6 @@ The three-way handshake ensures: **both parties can send and both can receive** 
 - **Sequential reassembly**: Ensuring packets are assembled in the correct order
 - **Error retransmission**: Automatically resending lost packets
 - **Flow control**: Adjusting sending speed based on network conditions
-
-<TcpHandshakeDemo />
 
 > **HTTPS Extra Step**: For HTTPS (secure websites), after the TCP handshake, a **TLS handshake** (1-RTT or 2-RTT) is also performed. Both parties exchange encryption keys to ensure only they can understand the subsequent conversation — like communicating in secret code.
 
@@ -298,8 +290,6 @@ Set-Cookie: user_id=xyz789        ← Set Cookie
 | **502** | Bad Gateway | Upstream server unresponsive | "Main warehouse is out of stock, branch can't transfer either" |
 | **503** | Service Unavailable | Server overloaded or under maintenance | "Too many orders, temporarily paused" |
 
-<HttpExchangeDemo />
-
 ---
 
 ## 5. Browser Rendering Engine
@@ -377,8 +367,6 @@ After knowing the positions, the browser starts filling in pixels: painting back
 #### Step 6: Composite — Final Display
 
 Modern browsers divide the page into multiple **layers** for separate painting (e.g., 3D transforms, independent scrollbar layers), and the GPU composites them together like Photoshop layers onto the screen.
-
-<BrowserRenderingDemo />
 
 :::note
 **Layout and painting** are when the browser is busiest. The more elements and complex the structure on a page, the more time the browser needs to calculate positions and paint colors. This is why some complex pages can feel sluggish.

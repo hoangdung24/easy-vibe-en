@@ -52,8 +52,6 @@ The answer is a universal computing platform capable of executing arbitrary logi
 
 Let's start from the microscopic world. The component below demonstrates the basic principles of a transistor. Try operating it and observe how current flows:
 
-<TransistorDemo />
-
 ### 1.1 Transistor Overview
 
 :::tip
@@ -101,8 +99,6 @@ As mentioned earlier, a single transistor is just a simple control over current 
 
 Please experience the effect of combining switches through the logic gate demo below:
 
-<LogicGateDemo />
-
 ### 2.2 Basic Logic Gates
 
 In our computer architecture, there are several fundamental logic gates. All supercomputers are built from these building blocks:
@@ -127,11 +123,7 @@ In our computer architecture, there are several fundamental logic gates. All sup
 
 If the logic gates introduced above can only perform simple conditional judgments, how does a computer actually do mathematical operations?
 
-<BinaryAdditionRulesDemo />
-
 Therefore, by combining an XOR gate (responsible for computing the current bit) and an AND gate (responsible for computing the carry), we get a circuit that can perform single-digit addition. This is the most basic **half adder**.
-
-<HalfAdderDemo />
 
 But the half adder has a fatal flaw: physically, it **has only two input ports (A and B)**.
 
@@ -141,11 +133,7 @@ Imagine performing decimal column addition (e.g., `19 + 22`):
 
 Because the half adder has no third input port to accept the "carry-in from the lower digit," it can't be used for any digit except the rightmost one. To solve this problem, we need a **full adder** that can accept three signals:
 
-<FullAdderDemo />
-
 By cascading multiple full adders, multi-digit addition can be accomplished:
-
-<AdderChainDemo />
 
 :::tip
 To handle more complex numbers in the real world, adders need to be assembled like building blocks:
@@ -157,8 +145,6 @@ To handle more complex numbers in the real world, adders need to be assembled li
 3. **Ripple Carry Adder**: To handle 32-bit or 64-bit numbers, simply cascade dozens of full adders together. The carry signal ripples from the lower bits to the higher bits like a wave, completing addition of any size.
 :::
 Want to understand the complete process from logic gates to multi-digit addition all at once? Try this comprehensive demo:
-
-<CompleteAdderDemo />
 
 ---
 
@@ -179,11 +165,7 @@ When designing a CPU, there are time-tested classic prefabricated modules:
 
 To intuitively experience how these functional units work, you can operate the component below to view the internal logic of a **multiplexer** and a **decoder**:
 
-<FunctionalUnitDemo />
-
 Please explore the most fascinating part through the component below — **how memory emerges from nothing**:
-
-<RegisterDemo />
 
 ### 3.2 Registers: Data Storage Units
 
@@ -197,8 +179,6 @@ It's like an ingeniously balanced seesaw with two stable resting points. Without
 When we arrange 32 or 64 of these flip-flops in a neat row and apply a unified, powerful clock frequency signal to command them to act in unison, a **register** is born. It resides at the heart of the CPU system, serving as ultra-fast "scratch paper" that silently safeguards every one of your critical real-time variables.
 :::
 Please experience the process of breaking and restoring the closed loop through the interactive demo below:
-
-<FlipFlopDemo />
 
 ---
 
@@ -215,8 +195,6 @@ If we view the CPU as a machine with clear division of labor, each unit has its 
 - **Internal Bus**: The conveyor belt within the system, responsible for transporting data and signals between modules.
 - **Control Unit**: The commander-in-chief. Its mission is to read instructions composed of 0s and 1s from memory, parse what should be done, and transmit specific control signals to other modules, directing them to perform their duties.
 
-<MinCpuDemo />
-
 ### 4.2 CPU Instruction Execution Flow
 
 No matter how complex the high-level programming language you write, it ultimately becomes a series of底层 instructions in memory. The process of executing any instruction essentially repeats these four typical steps:
@@ -227,8 +205,6 @@ No matter how complex the high-level programming language you write, it ultimate
 4. **Write Back**: The moment of crystallization — carefully write the newly obtained answer to a specific register or back to the broader memory.
 
 Click "Clock Pulse" below to observe how instructions are decomposed and executed step by step in this cycle, and which hardware modules are involved:
-
-<CpuArchitectureDemo />
 
 :::tip
 If we had to wait for one instruction to complete all four steps before starting the next, efficiency would clearly be too low.

@@ -36,8 +36,6 @@ Imagine you built a house — fully functional, beautifully decorated — but fo
 
 Use the interactive component below to understand the three most common web attack principles (for educational purposes only):
 
-<WebSecurityDemo />
-
 ### 1.1 XSS (Cross-Site Scripting)
 
 An attacker injects malicious scripts into a web page. When other users visit the page, the script executes in their browser.
@@ -127,8 +125,6 @@ Strict-Transport-Security: max-age=31536000
 ## 3. Security Checklist
 
 Before going live, use the interactive component below to check your project's security status:
-
-<SecurityChecklistDemo />
 
 ### 3.1 Development Phase
 

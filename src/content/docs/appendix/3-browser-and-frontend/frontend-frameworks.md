@@ -78,8 +78,6 @@ The evolution of frontend technology is like the evolution of house construction
 :::tip
 **What were the earliest web pages like? Why weren't frameworks needed back then?** Understanding the limitations of this phase helps you see why later evolutions were necessary.
 :::
-<FrontendEvolutionDemo />
-
 ### 2.1 What Was ThOverview of Era Like
 
 **Development approach**:
@@ -127,8 +125,6 @@ A designer creates a page layout in Photoshop → the frontend developer slices 
 Every small image on a web page required a separate **network request** from the browser. More requests meant slower loading.
 
 👇 **Try it yourself**: Observe how image requests affect loading performance
-
-<SliceRequestDemo />
 
 :::tip
 To reduce the number of requests, the "CSS sprite" technique emerged: combining many small images into one large image.
@@ -183,8 +179,6 @@ $('ul').append('<li>New Item</li>')
 
 👇 **Try it yourself**: Compare jQuery and data-driven approaches
 
-<JQueryVsStateDemo />
-
 :::caution
 Imagine you're building a shopping cart:
 
@@ -229,8 +223,6 @@ Web pages had to adapt to different screens. This required **responsive layout**
 ```
 
 👇 **Try it yourself**: Resize your browser and observe responsive layout in action
-
-<ResponsiveGridDemo />
 
 :::tip
 Imagine viewing the same photo in different rooms:
@@ -285,8 +277,6 @@ data() {
 
 👇 **Try it yourself**: Compare imperative and declarative approaches
 
-<ImperativeVsDeclarativeDemo />
-
 :::tip
 It's like painting a picture:
 
@@ -312,7 +302,7 @@ Imagine you're building with LEGO:
 - **Maintainability**: Modify a component, and every place that uses it updates
 
 :::note
-- See `<ComponentName />` → This is a component
+- See `` → This is a component
 - See `import xxx from './xxx.vue'` → Importing a component
 - See `props: {...}` → Parameters the component receives
 - See `emit('xxx')` → Component sending an event to its parent
@@ -332,8 +322,6 @@ The **Vue / React** era brought another major shift: **from MPA to SPA**.
 - Like **switching chapters in the same book**: only erase the old content and write in the new
 
 👇 **Try it yourself**: Experience the difference between MPA and SPA
-
-<RoutingModeDemo />
 
 **SPA advantages**:
 
@@ -370,8 +358,6 @@ The **Vue / React** era brought another major shift: **from MPA to SPA**.
 - Cons: Not suitable for dynamic content
 
 👇 **Try it yourself**: Compare the characteristics of different rendering strategies
-
-<RenderingStrategyDemo />
 
 :::note
 - **Content sites** (blogs, documentation): Prefer SSG

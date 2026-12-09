@@ -41,15 +41,11 @@ Imagine you're a translator tasked with translating a Chinese novel into English
 
 A compiler does exactly the same thing, except it translates programming languages.
 
-<CompilerAnalogyDemo />
-
 ---
 
 ## 1. The Compiler's Six-Stage Pipeline
 
 A compiler's work can be divided into six stages, like a factory assembly line where each stage hands off to the next.
-
-<CompilerDemo />
 
 :::tip
 1. **Lexical Analysis**: Break source code into tokens (words)
@@ -73,8 +69,6 @@ A compiler's work can be divided into six stages, like a factory assembly line w
 ## 2. Lexical Analysis: Tokenization of Source Code
 
 Lexical analysis is the first step of compilation. The compiler scans each character of the source code from left to right, combining them into meaningful **tokens**.
-
-<LexerTokenDemo />
 
 Just as your brain automatically combines letters into words when reading an English sentence, the lexer combines characters into tokens:
 
@@ -134,8 +128,6 @@ AST is the "core data structure" of a compiler. Subsequent semantic analysis, op
 
 Above we described AST structure in text, but "seeing" is more intuitive than "reading." The interactive component below lets you select different expressions and observe their syntax trees in real time.
 
-<ASTVisualizerDemo />
-
 Through visualization, you'll find that the core patterns of AST are actually quite simple:
 
 | Code Structure | AST Root Node | Child Nodes |
@@ -156,8 +148,6 @@ You may not have written a compiler directly, but you use AST-based tools every 
 ## 5. Semantic Analysis and Code Optimization
 
 Syntax analysis ensures code is "structurally correct," but structural correctness doesn't mean "semantically correct." Semantic analysis checks whether the meaning of the code is valid, while code optimization makes programs run faster.
-
-<CompilationPracticeDemo />
 
 ### 5.1 Semantic Analysis and Type Checking
 
@@ -190,8 +180,6 @@ Before generating the final code, the compiler applies various optimizations to 
 
 Above we mentioned several optimization technique names. Now let's dive deeper into exactly how compilers do this. The interactive component below demonstrates 5 of the most common compiler optimizations. You can intuitively compare the code before and after optimization.
 
-<CodeOptimizationDemo />
-
 Modern compilers and JIT engines (such as V8, GCC, LLVM) automatically apply dozens of optimizations. As a developer, you don't need to perform these optimizations manually, but understanding them helps you:
 
 - **Write code that's easier to optimize**: For example, using `const` instead of `let` makes it easier for the compiler to apply constant folding
@@ -211,8 +199,6 @@ Modern compilers and JIT engines (such as V8, GCC, LLVM) automatically apply doz
 ## 7. Compiled vs Interpreted vs JIT
 
 After writing code, there are three "translation methods" to make it run. Each has its own strengths and weaknesses, directly determining the performance characteristics and use cases of the language.
-
-<CompileVsInterpretDemo />
 
 | Dimension | Compiled | Interpreted | JIT (Just-In-Time) |
 |------|-------|-------|------------|

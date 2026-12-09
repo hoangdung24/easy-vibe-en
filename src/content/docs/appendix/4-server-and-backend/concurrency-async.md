@@ -13,8 +13,6 @@ Before diving in, make sure you have these two foundational pieces:
 
 ## 0. Introduction: Motivation for Your Service "Freeze" During Peak Traffic
 
-<ProcessThreadCoroutineDemo />
-
 Many developers encounter situations like these in practice:
 
 - The service responds lightning-fast in local testing, but becomes a "slideshow" once deployed;
@@ -46,8 +44,6 @@ Imagine you run a restaurant and need to serve many customers at once:
 
 ### 1.2 In-Depth Comparison: The Essential Differences
 
-<ProcessIsolationDemo />
-
 #### Process: The "Container" of Resource Isolation
 
 **Key Characteristics**:
@@ -62,8 +58,6 @@ Imagine you run a restaurant and need to serve many customers at once:
 
 #### Thread: The "Light Cavalry" of Shared Memory
 
-<ThreadSchedulingDemo />
-
 **Key Characteristics**:
 - **Shared memory**: Threads within the same process share code, data, and heap segments
 - **Independent stack space**: Each thread has its own stack (typically ~1MB)
@@ -76,8 +70,6 @@ Imagine you run a restaurant and need to serve many customers at once:
 - Latency-sensitive background tasks
 
 #### Coroutine: The User-Space "Green Thread"
-
-<CoroutineLightweightDemo />
 
 **Key Characteristics**:
 - **User-space scheduling**: Scheduled by the program/runtime library, not the OS
@@ -140,6 +132,7 @@ gunicorn -w 4 -k sync app:app
 - Need to introduce distributed locks
 
 ```python
+import redis
 
 # Use Redis distributed lock
 lock = redis_client.lock("stock_lock", timeout=10)
@@ -157,6 +150,7 @@ if lock.acquire():
 ```python
 # Use FastAPI + asyncio
 from fastapi import FastAPI
+import asyncio
 
 app = FastAPI()
 
@@ -213,8 +207,6 @@ async def create_order(product_id: int):
 
 #### Memory Isolation Mechanism
 
-<ProcessIsolationDemo />
-
 Each process has its own independent virtual address space:
 
 ```
@@ -252,8 +244,6 @@ Process A Virtual Memory      Process B Virtual Memory
 
 #### Thread Scheduling Principles
 
-<ThreadSchedulingDemo />
-
 How the OS thread scheduler works:
 
 ```
@@ -281,8 +271,6 @@ Scheduler picks next to run by priority    Moved back to ready queue when I/O co
 | **Lock-Free Queue** | Implemented via CAS operations | Excellent performance under high concurrency | Complex implementation, ABA problem |
 
 ### 3.3 Coroutine Model: User-Space Scheduling
-
-<CoroutineLightweightDemo />
 
 #### Core Advantages of Coroutines
 
@@ -313,9 +301,8 @@ Switching: ~1μs                      Switching: ~100ns
 
 #### How async/await Works
 
-<AsyncAwaitDemo />
-
 ```python
+import asyncio
 
 async def fetch_data(url):
     # When await is hit, the coroutine suspends and yields the CPU
@@ -357,11 +344,11 @@ Legend: [ ] = CPU execution, === = I/O waiting, | = coroutine switch
 
 ### 3.4 Event Loop: The "Heart" of Coroutines
 
-<EventLoopDemo />
-
 The event loop is the core mechanism of coroutine scheduling:
 
 ```python
+import selectors
+import heapq
 
 class EventLoop:
     def __init__(self):
@@ -393,8 +380,6 @@ class EventLoop:
 ```
 
 ### 3.5 Concurrency vs. Parallelism: Not
-
-<ConcurrentVsParallelDemo />
 
 | Concept | Meaning | Analogy | Requirements |
 | :--- | :--- | :--- | :--- |
@@ -436,12 +421,12 @@ Multiple tasks are concurrently scheduled to different cores, then run in parall
 
 ### 4.1 Go's Concurrency Philosophy
 
-<GoroutineGreenThreadDemo />
-
 Go's concurrency design philosophy: **Don't communicate by sharing memory; share memory by communicating**.
 
 ```go
 package main
+
+import (
     "fmt"
     "time"
 )
@@ -525,7 +510,10 @@ Scheduling Strategy:
 ### 5.1 Python asyncio High-Concurrency Template
 
 ```python
+import asyncio
+import aiohttp
 from typing import List, Dict
+import time
 
 class AsyncHTTPClient:
     """High-performance HTTP client based on asyncio"""
@@ -610,6 +598,8 @@ if __name__ == "__main__":
 
 ```go
 package main
+
+import (
 	"context"
 	"encoding/json"
 	"fmt"

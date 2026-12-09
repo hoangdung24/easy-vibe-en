@@ -46,7 +46,23 @@ The more concrete the information, the more useful the answer will be. It is nor
 :::
 ## Chapter Overview
 
-</ClientOnly>
+
+
+Previously, we experienced AI programming on z.ai, but the web version has many limitations — you **can't save your work anytime**, it's **hard to manage files**, and you **can't handle complex projects**. This chapter helps you move your development environment to your own computer so you can **truly build things independently**.
+
+We'll first clarify **what the difference is between an IDE and an AI IDE**, and why the latter can **double your efficiency**. Then we'll **walk you through step by step** using Trae to build a Snake game locally, covering the **complete workflow** from installation to running. Finally, we'll share some **practical tips** for communicating with AI so you can avoid common pitfalls.
+
+After completing this chapter, you'll have **mastered a development workflow similar to that of professional programmers**.
+
+:::tip
+If you have some programming experience and want to use more powerful tools early on, you can refer to [Modern CLI Coding Tools](../../stage-2/backend/modern-cli/) to develop using the command line.
+:::
+<div style="margin: 50px 0;">
+  1. **Understanding the Environment** — IDE vs AI IDE
+1. **Hands-on Practice** — Build Snake with Trae
+1. **Tool Deep Dive** — Explore the IDE Interface
+1. **Communication Skills** — Talk to AI Effectively
+
 </div>
 
 ## 1. What Environment and Tools Do You Need to Write Code
@@ -206,14 +222,11 @@ Kiro is an AI programming IDE from AWS (Amazon Web Services), deeply integrated 
 > **Note**: If you want to use Anthropic Claude models, you'll need to use Cursor, Kiro, or Antigravity as your IDE. These IDEs have official partnerships or deep integrations with Anthropic, providing a more stable and complete Claude model experience.
 :::
 <div style="margin: 50px 0;">
-  <ClientOnly>
-    <StepBar :active="1" :items="[
-      { title: 'Understanding the Environment', description: 'IDE vs AI IDE' },
-      { title: 'Hands-on Practice', description: 'Build Snake with Trae' },
-      { title: 'Tool Deep Dive', description: 'Explore the IDE Interface' },
-      { title: 'Communication Skills', description: 'Talk to AI Effectively' }
-    ]" />
-  </ClientOnly>
+  1. **Understanding the Environment** — IDE vs AI IDE
+1. **Hands-on Practice** — Build Snake with Trae
+1. **Tool Deep Dive** — Explore the IDE Interface
+1. **Communication Skills** — Talk to AI Effectively
+
 </div>
 
 ## 4. Hands-on: Build a Snake Game Locally with an AI IDE
@@ -473,14 +486,11 @@ Finally, we can get page design styles highly similar to z.ai:
 ![](/zh-cn/stage-1/introduction-to-ai-ide/images/index-2026-01-09-11-00-57.webp)
 
 <div style="margin: 50px 0;">
-  <ClientOnly>
-    <StepBar :active="2" :items="[
-      { title: 'Understanding the Environment', description: 'IDE vs AI IDE' },
-      { title: 'Hands-on Practice', description: 'Build Snake with Trae' },
-      { title: 'Tool Deep Dive', description: 'Explore the IDE Interface' },
-      { title: 'Communication Skills', description: 'Talk to AI Effectively' }
-    ]" />
-  </ClientOnly>
+  1. **Understanding the Environment** — IDE vs AI IDE
+1. **Hands-on Practice** — Build Snake with Trae
+1. **Tool Deep Dive** — Explore the IDE Interface
+1. **Communication Skills** — Talk to AI Effectively
+
 </div>
 
 ## 5. What Each Button on the Interface Does
@@ -503,14 +513,11 @@ The specific function of each part is:
 For more detailed explanations, please refer to the [Virtual IDE Visualization section in the Appendix](/en/appendix/2-development-tools/ide-basics).
 
 <div style="margin: 50px 0;">
-  <ClientOnly>
-    <StepBar :active="3" :items="[
-      { title: 'Understanding the Environment', description: 'IDE vs AI IDE' },
-      { title: 'Hands-on Practice', description: 'Build Snake with Trae' },
-      { title: 'Tool Deep Dive', description: 'Explore the IDE Interface' },
-      { title: 'Communication Skills', description: 'Talk to AI Effectively' }
-    ]" />
-  </ClientOnly>
+  1. **Understanding the Environment** — IDE vs AI IDE
+1. **Hands-on Practice** — Build Snake with Trae
+1. **Tool Deep Dive** — Explore the IDE Interface
+1. **Communication Skills** — Talk to AI Effectively
+
 </div>
 
 ## 6. How to Talk to AI Effectively
@@ -697,7 +704,63 @@ In the next chapter, we'll shift focus from "knowing how to use tools" to "makin
 
 ## 8. 📚 Assignment: Make a More Complex Game with Local AI IDE
 
-<span style="font-size: 12px; color: #909399">When you see computer terms you don't understand, quickly look up their meanings here. Recommended to read through once.</span>
+
+
+<el-card shadow="hover" style="margin: 20px 0; border-radius: 12px;">
+  <template #header>
+    <div style="font-weight: bold; font-size: 16px;">🚀 Challenge Task: Build Your Own Game</div>
+  </template>
+
+  <p>
+    You've already made a Snake game with a local AI IDE. Now please challenge yourself with a slightly more complex small game, walking through the complete process of "describe requirements → generate project → run locally → debug and iterate."
+  </p>
+
+  <ol>
+    <li>
+      <strong>Choose a game more complex than Snake</strong>
+      <ul>
+        <li>Could be Tetris, Whack-a-Mole, Minesweeper, 2048, Aircraft Battle, etc.</li>
+        <li>Or a simple original game you imagine yourself</li>
+      </ul>
+    </li>
+    <li>
+      <strong>Must use local AI IDE to complete the entire process</strong>
+      <ul>
+        <li>Create a new empty folder and open it with AI IDE</li>
+        <li>Describe your game requirements clearly in the sidebar chat</li>
+        <li>Let AI be responsible for creating files, building project structure, and implementing main logic</li>
+        <li>Start the development server locally to ensure the game can run normally</li>
+      </ul>
+    </li>
+    <li>
+      <strong>Have basic "playability" and feedback</strong>
+      <ul>
+        <li>At least include three states: start, in-progress, and end</li>
+        <li>Players have clear operation methods (keyboard or mouse)</li>
+        <li>Clear score or progress feedback on the screen</li>
+      </ul>
+    </li>
+    <li>
+      <strong>At least 2+ rounds of iteration</strong>
+      <ul>
+        <li>First round: let AI make a "playable" version</li>
+        <li>Second round and beyond: gradually propose specific improvements (style, difficulty, interaction optimization, etc.)</li>
+      </ul>
+    </li>
+  </ol>
+</el-card>
+
+# Appendix
+
+<el-card id="appendix-nav" shadow="hover" style="margin-top: 40px; margin-bottom: 24px; border-left: 5px solid #E6A23C;">
+  <div style="font-weight: bold; margin-bottom: 8px;">Appendix Navigation</div>
+  <div style="color: #606266; font-size: 14px; line-height: 1.6; margin-bottom: 12px;">
+    Here are "look up when needed" supplementary materials: come back when you encounter terms you don't understand or can't find interface entries.
+  </div>
+  <el-row :gutter="16">
+    <el-col :span="12">
+      <a href="#appendix-1-map" style="text-decoration: none; color: inherit;"><b>Appendix 1: Common Computer Terminology Quick Reference</b></a><br/>
+      <span style="font-size: 12px; color: #909399">When you see computer terms you don't understand, quickly look up their meanings here. Recommended to read through once.</span>
     </el-col>
     <el-col :span="12">
       <a href="/en/appendix/2-development-tools/ide-basics" style="text-decoration: none; color: inherit;"><b>Appendix 2: Visual Studio Code Menu Bar Analysis</b></a><br/>
@@ -753,7 +816,7 @@ In the next chapter, we'll shift focus from "knowing how to use tools" to "makin
 
 You don't need to deliberately memorize this section. What's more important is to first establish an impression in your mind.
 
-</StageAssignmentCard>
+
 
 ## <span id="term-tool-ui">[1. Words Related to "Tool Interface"](#appendix-1-map)</span>
 

@@ -46,8 +46,6 @@ Traditional operations works like this: log into the cloud platform console, man
 
 The core idea of IaC is: **use declarative code to describe your desired infrastructure state, and let tools automatically implement it**. You don't need to tell the tool "first create a VPC, then create a subnet, then create a security group" (imperative). Instead, you simply say "I want this kind of network environment" (declarative), and the tool automatically calculates the steps needed.
 
-<IaCConceptDemo />
-
 | Dimension | Manual Operations | Infrastructure as Code |
 |-----------|------------------|----------------------|
 | Operation method | Log into console and click | Write code files |
@@ -68,8 +66,6 @@ The core idea of IaC is: **use declarative code to describe your desired infrast
 
 Terraform is currently the most popular IaC tool, developed by HashiCorp. Its workflow is clear and intuitive, divided into four stages, much like software development's "code → review → deploy → cleanup."
 
-<TerraformWorkflowDemo />
-
 :::tip
 1. **Write**: Write infrastructure definition files (.tf) using HCL (HashiCorp Configuration Language). Declare the resources you need: servers, databases, networks, etc.
 2. **Plan**: Run `terraform plan`. Terraform compares the current state with the desired state and generates an "execution plan" — telling you what resources it intends to create, modify, or delete. This is a safety net that lets you confirm changes before actually executing.
@@ -89,8 +85,6 @@ Terraform is currently the most popular IaC tool, developed by HashiCorp. Its wo
 ## 3. Tool Comparison: Choosing the Right IaC Tool for You
 
 There are multiple tools in the IaC space, each with different focuses. When choosing a tool, consider the team's tech stack, cloud platform, and project scale. There's no "best" tool — only the one most suitable for your scenario.
-
-<IaCToolComparisonDemo />
 
 | Tool | Language | Cloud Support | Learning Curve | Use Case |
 |------|----------|--------------|---------------|----------|
@@ -114,8 +108,6 @@ Configuration drift is the most insidious enemy in IaC practice. It refers to th
 
 How does this drift typically occur? Someone makes a "quick fix" for a production issue by directly logging into the console and manually changing a security group rule. Someone temporarily increases a server's configuration for debugging but forgets to change it back. These "small changes" accumulate over time, eventually causing serious misalignment between the code and the actual environment.
 
-<ConfigDriftDemo />
-
 :::tip
 1. **Irreproducible**: The environment described by the code is inconsistent with the actual environment, causing problems when creating new environments
 2. **Failed rollbacks**: You think rolling back to the previous version will restore everything, but the actual environment has been manually modified
@@ -134,8 +126,6 @@ How does this drift typically occur? Someone makes a "quick fix" for a productio
 ## 5. Best Practices: Making IaC Projects Sustainable
 
 IaC code, just like application code, needs good engineering practices to ensure maintainability. As infrastructure scales up, unstructured IaC code becomes another form of "technical debt."
-
-<IaCBestPracticeDemo />
 
 :::tip
 1. **Modularization**: Abstract reusable infrastructure into modules (like VPC modules, database modules) to avoid copy-pasting. Like writing functions — define once, call everywhere.

@@ -4,8 +4,6 @@ title: "Principles of Large Language Model Operation"
 
 > 💡 **Learning Guide**: This chapter requires no programming background. Through interactive demonstrations, it takes you deep into the inner workings of Large Language Models (LLMs). We'll start from the most basic concept of tokenization and go all the way to how GPT is trained and performs inference.
 
-<LlmQuickStartDemo />
-
 ## 0. Introduction: From Human Language to Machine Computation
 
 Humans communicate through language; computers compute through numbers.
@@ -77,8 +75,6 @@ index=171,   string='！'
 >
 > This mechanism guarantees that **no matter what characters are input, the model can process them — there is never an OOV (Out Of Vocabulary) problem**.
 
-<TokenizationDemo />
-
 **Key point**: LLMs process not words, but **Token IDs** (a sequence of numeric indices).
 
 ---
@@ -107,8 +103,6 @@ Instead of using a long 0/1 array, it uses a shorter array filled with decimals 
 - For example: `[0.8 (is fruit), 0.1 (red), 0.9 (sweet)...]`
   This way, we not only compress the data but also turn word meanings into computable "coordinates."
 
-<EmbeddingDemo />
-
 ---
 
 ## 3. From Words to Matrices
@@ -134,8 +128,6 @@ Let's review how data flows:
 2.  **Indexing**: Convert pieces into IDs.
 3.  **Embedding**: Convert IDs into vectors (for semantics and compression).
 4.  **Stacking**: Assemble vectors into matrices (for efficient GPU computation).
-
-<TokenizerToMatrix />
 
 ---
 
@@ -232,8 +224,6 @@ KV Cache is like an **"incremental notebook."**
 
 This is why long-context conversations consume so much VRAM — **it's not that the model is getting bigger, but that the notes (KV Cache) are getting too thick.**
 
-<RNNvsTransformer />
-
 ---
 
 ## 5. Revealed: From "Text Completion" to "Conversation"
@@ -263,8 +253,6 @@ The moment the model sees `<|assistant|>`, it knows: "Oh, it's my turn to play t
 ### 5.3 In-Depth Interactive Demo
 
 The demo below will walk you through the essence of LLMs step by step. Please click through **1. Instinct -> 2. Technique -> 3. Principles -> 4. Advanced** in order — give it a try!
-
-<TrainingInferenceDemo />
 
 ---
 
@@ -318,8 +306,6 @@ A Thinking Model is one that has learned this **slow thinking (System 2)** capab
 
 - **Fast Thinking (System 1)**: Intuitive, blurting out answers. Prone to mistakes.
 - **Slow Thinking (System 2)**: Generating a "Chain of Thought (CoT)," reasoning step by step, and finally giving an answer.
-
-<ThinkingModelDemo />
 
 ### 7.2 Training Revealed: From "Imitation" to "Exploration"
 
@@ -383,8 +369,6 @@ Thus, the **MoE (Mixture of Experts)** architecture emerged.
   - **Characteristics**: Although the total headcount is large (many parameters), only a few people work on each token (few activated parameters). **Both erudite and fast.**
   - **Representatives**: GPT-4, DeepSeek-V3, Mixtral.
 
-<MoEDemo />
-
 ### 7.6 The Efficiency Revolution: Breaking the Length Limit (Linear Attention)
 
 Beyond MoE, there's another core pain point: **context length**.
@@ -410,8 +394,6 @@ The fundamental difference is: **do you choose to "keep all original words," or 
 - **Linear Attention (Linear) — Why can it avoid looking back?**
   - **Principle**: The model learns to "take notes." After reading "apple," it compresses the information "there is an apple" into a **State**; when it reads "it," it directly consults the state in hand and knows "it = the apple."
   - **Cost**: Although fast, some details may be lost during the "compression" process (e.g., forgetting that the apple was red).
-
-<LinearAttentionDemo />
 
 ### 7.7 Architecture Showdown: RNN vs Transformer vs RWKV
 

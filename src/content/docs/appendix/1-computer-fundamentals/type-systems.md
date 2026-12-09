@@ -41,8 +41,6 @@ A **type system** is the rule system a programming language uses to manage these
 
 ## 1. Type Systems: Classification and Constraints of Data
 
-<TypeSystemDemo />
-
 The essence of a type system is a set of **constraint rules** that tell the compiler or interpreter:
 
 - What values can this variable hold?
@@ -63,8 +61,6 @@ A world without a type system is like a road without traffic rules — any data 
 ## 2. Static vs. Dynamic Typing
 
 This is the most important classification dimension of type systems — **check timing**.
-
-<StaticVsDynamicDemo />
 
 :::tip
 - **Static typing**: Variable types are determined at compile time. Type errors are caught before the code even runs. Representatives: Java, TypeScript, Rust, Go.
@@ -88,8 +84,6 @@ Python added Type Hints, and the JavaScript community shifted to TypeScript — 
 
 The second classification dimension is **strictness of type conversion**.
 
-<StrongVsWeakDemo />
-
 :::tip
 - **Strong typing**: Implicit type conversions are not allowed. Type mismatches cause errors. You must explicitly tell the language "I want to convert this string to a number."
 - **Weak typing**: Implicit type conversions are allowed. The language "helpfully" converts types automatically. But this "helpfulness" often introduces unexpected bugs.
@@ -107,8 +101,6 @@ The second classification dimension is **strictness of type conversion**.
 
 Early statically typed languages (like Java) required you to explicitly declare the type of every variable, which was verbose. Modern languages solve this through **type inference** — the compiler automatically infers types. You don't have to write them, but the compiler still checks strictly.
 
-<TypeInferenceFlowDemo />
-
 :::tip
 Write code as concisely as a dynamic language, with compiler checking as strict as a static language. This is the mainstream direction of modern programming languages.
 - **TypeScript**: `let x = 42` is automatically inferred as `number`
@@ -121,8 +113,6 @@ Write code as concisely as a dynamic language, with compiler checking as strict 
 ## 5. Generics: Write Once, Work for All Types
 
 When you write a function to "get the first element of an array," you'll find: you need one version for number arrays, another for string arrays, yet another for object arrays... The code is exactly the same, only the type differs. **Generics** solve this problem — use a "type parameter" in place of a concrete type, letting one piece of code work for all types.
-
-<GenericTypeDemo />
 
 :::tip
 - **Code reuse**: One function/class works for all types without repetition
@@ -142,8 +132,6 @@ When you write a function to "get the first element of an array," you'll find: y
 
 Having covered the theory, let's look at the most common type-related pitfalls in real development. These pitfalls span languages — almost every developer encounters them.
 
-<TypeSafetyPracticeDemo />
-
 :::tip
 1. **Enable strict mode**: TypeScript's `strict: true`, Python's `mypy --strict`
 2. **Avoid any**: Use `unknown` instead of `any`, forcing you to perform type checks before using the value
@@ -162,8 +150,6 @@ Having covered the theory, let's look at the most common type-related pitfalls i
 ## 7. Language Type Quadrant Chart
 
 Combining the "static/dynamic" and "strong/weak" dimensions creates a four-quadrant classification chart. Every programming language can be placed on this chart.
-
-<LanguageTypeModelDemo />
 
 | Quadrant | Characteristics | Representative Languages | Use Cases |
 |------|------|---------|---------|

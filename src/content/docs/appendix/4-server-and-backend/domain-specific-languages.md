@@ -394,6 +394,7 @@ Pulumi offers a different approach: **directly use general-purpose programming l
 The same server definition, expressed with Pulumi + TypeScript:
 
 ```typescript
+import * as aws from "@pulumi/aws";
 
 const server = new aws.ec2.Instance("my-server", {
     ami: "ami-0c55b159cbfafe1f0",

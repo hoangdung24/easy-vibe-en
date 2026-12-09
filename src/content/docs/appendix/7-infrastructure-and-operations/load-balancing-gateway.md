@@ -63,8 +63,6 @@ Imagine you run a popular bubble tea shop:
 - **Load balancer** (assignment person) → distributes requests to different servers
 - **Servers** (counters) → handle requests
 
-<LoadBalancerTypesDemo />
-
 ---
 
 ## 2. Overview of Load Balancing
@@ -130,7 +128,7 @@ Imagine one of your checkout counters breaks, but the assignment person doesn't 
 
 **Health checks are the "sentinels" that prevent this scenario**. They periodically "examine" each server, immediately removing any "sick" ones from the pool and bringing them back once they "recover."
 
-<!-- <HealthCheckDemo /> -->
+<!-- -->
 
 ### 3.2 Active Health Checks vs Passive Health Checks
 
@@ -172,8 +170,6 @@ Imagine you're a regular at a bubble tea shop, and the same staff member serves 
 
 **Session persistence (sticky sessions)** solves this problem: ensuring that requests from the same user are always routed to the same backend server.
 
-<SessionPersistenceDemo />
-
 ### 4.2 Comparison of Three Session Persistence Mechanisms
 
 | Mechanism        | How It Works                                         | Advantages                               | Disadvantages                                | Use Cases                      |
@@ -196,8 +192,6 @@ Imagine you're a regular at a bubble tea shop, and the same staff member serves 
 
 **Core idea**: Maintain two identical production environments (blue and green) simultaneously, but only one serves live traffic at any given time.
 
-<BlueGreenDeploymentDemo />
-
 **Workflow:**
 
 1. **Initial state**: Blue environment runs v1.0 (production), green environment stands by.
@@ -216,8 +210,6 @@ Imagine you're a regular at a bubble tea shop, and the same staff member serves 
 ### 5.2 Canary Release: "Small Steps, Fast Iteration" Canary Strategy
 
 The canary release is named after the historical "coal mine canary" — miners brought canaries into the mines; if the canary showed signs of distress, it indicated toxic gas leakage, and miners would evacuate immediately. In software releases, a canary release means exposing a small subset of users to the new version first, observing for issues, and then gradually expanding the rollout.
-
-<CanaryReleaseDemo />
 
 **Core idea:**
 
@@ -247,8 +239,6 @@ Imagine you run a restaurant:
 - If you always keep only 2: customers during peak hours can't wait and all leave
 
 **Auto Scaling** lets the system "flexibly schedule" like a restaurant — automatically adding servers when busy and removing them when idle.
-
-<AutoScalingDemo />
 
 ### 6.2 Choosing Scaling Metrics
 

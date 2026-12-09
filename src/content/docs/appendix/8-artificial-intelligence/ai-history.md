@@ -5,16 +5,11 @@ description: "Over 70 years, AI has experienced three waves and two winters, ult
 
 Over 70 years, AI has experienced **three waves and two winters** — from the logical deduction of symbolism, to the neural networks of connectionism, to the reinforcement learning of behaviorism — ultimately converging into today's era of large models. Understanding AI's history helps us see the true source of the "intelligence" behind modern large models.
 
-<AiEvolutionDemo />
-<DiscriminativeVsGenerativeDemo />
-
 ---
 
 ## I. Theoretical Foundations & the Birth of Symbolism (1940s–1950s)
 
 Before computers became widespread, pioneers were already asking: "Can machines think like humans?" Research in this period focused on mathematical modeling of brain neurons, exploration of computation theory, and automation of logical reasoning. The 1956 Dartmouth Conference officially declared "Artificial Intelligence" as an independent discipline.
-
-<FoundationDemo />
 
 ### 1.1 Core Theories & Milestone Events
 
@@ -71,8 +66,6 @@ In 1987, the AI hardware market collapsed entirely. The "Fifth Generation Comput
 
 Through these two boom-bust cycles, a completely different school of thought had been quietly developing — **Connectionism**, what we now call **neural networks**.
 
-<PerceptronDemo />
-
 Connectionism was proposed as early as 1958 by Frank Rosenblatt in the form of the **Perceptron**. It mimics the brain by adjusting connection weights between neurons to learn. Rather than teaching the machine explicit "rules," you show it massive "examples" and let it generalize on its own. However, in 1969, Minsky's book *Perceptrons* mathematically proved the limitations of single-layer networks (inability to solve even the simple XOR problem). This kept connectionism on the bench throughout symbolism's golden age — until the wheel of history turned to the 1990s.
 
 ---
@@ -95,8 +88,6 @@ Despite SVM's success on many tasks, it had a fatal weakness: **Feature Engineer
 
 The true foundation of deep learning was laid during this period:
 
-<BackpropagationDemo />
-
 During this hibernation, Geoffrey Hinton and others further clarified the core value of **Backpropagation**: when a multi-layer neural network makes an incorrect prediction, the error can ripple backward layer by layer, telling each hidden neuron: "Here's exactly how much responsibility you bear for this mistake — fix it next time!"
 
 This finally broke the 1960s shackles on neural networks, making networks with hidden layers viable. But with too little data and too weak hardware (not even decent GPUs), neural networks still couldn't fully defeat traditional ML models like SVM. That is, until **three ignition points** converged.
@@ -115,8 +106,6 @@ In 2012, **AlexNet** (a classic Convolutional Neural Network, CNN), developed by
 
 In the following years, AI technology advanced at breakneck speed:
 
-<NeuralNetworkVisualizationDemo />
-
 | Year | Landmark Achievement | Lasting Impact |
 | --- | --- | --- |
 | **2014** | **GAN (Generative Adversarial Network)** proposed | Two networks in an adversarial game (one forges, one detects), giving AI the ability to generate stunningly realistic images. |
@@ -129,8 +118,6 @@ AlphaGo represents a victory for another school — **Behaviorism**. It holds th
 ### 5.2 Transformer: The Cradle of Large Models
 
 In 2017, the gears of destiny began to turn. Google published the paper *Attention Is All You Need*, proposing an entirely new deep learning architecture — the **Transformer**.
-
-<AttentionMechanismDemo />
 
 Previously, when processing a sentence (e.g., with RNN models), AI could only read words one by one from left to right, easily forgetting earlier words by the time it reached the end. The Transformer's **Self-Attention mechanism** shattered this limitation: it lets the AI "see the entire sentence at once" and, upon encountering the word "apple," automatically determine from context whether it refers to the fruit or Steve Jobs' company.
 
@@ -149,8 +136,6 @@ Originally, building AI meant "one task, one small model": a dedicated translati
 First comes **Pre-training**, which constitutes 99% of a large language model's core intelligence. Scientists poured trillions of words from the entire internet — articles, classic literature, computer code, encyclopedic knowledge — into a massive Transformer network. And the training task? Simply **"next-word prediction."**
 
 To predict the next word in human language with extraordinary precision, the model is forced to internalize and compress the operating principles of the entire world within its hundreds of billions of neural parameters! It doesn't just master subject-verb-object grammar and learn that "apple" is a red fruit — it grasps the logic behind "Newton discovered gravity because of a falling apple." Like a child who never deliberately studied a grammar textbook but, through reading millions of books, automatically gained the ability to understand the complex world.
-
-<GPTEvolutionDemo />
 
 From GPT-2 (1.5 billion parameters) to GPT-3 (175 billion parameters), scientists were stunned to discover **Emergent Abilities** — when a model grows large enough, quantitative change triggers terrifying qualitative change. Without any deliberate training, the massive model spontaneously "figured out" logical reasoning, code writing, and in-context learning. No human needed to explicitly teach it through code.
 
@@ -182,4 +167,3 @@ Today's large models appear to have abandoned the manual coding of rigid "rules"
 
 In this spiraling technological journey, history is always strikingly similar but never repeats. We are witnessing the most exhilarating cross-section of history — the transition from "force-feeding algorithms with rigid rules" to "letting machines autonomously define the laws of the world."
 
-<AIErasComparisonDemo />

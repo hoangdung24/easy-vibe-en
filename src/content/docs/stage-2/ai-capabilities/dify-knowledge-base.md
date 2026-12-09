@@ -1027,6 +1027,7 @@ Note: replace `{DIFY_API_URL}` with your actual Dify API URL.
 
 ```python
 from flask import Flask, request, Response
+import requests
 
 app = Flask(__name__)
 

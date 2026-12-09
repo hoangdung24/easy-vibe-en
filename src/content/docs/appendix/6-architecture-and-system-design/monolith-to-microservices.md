@@ -36,8 +36,6 @@ Architecture evolution is not driven by technology — it is **driven by organiz
 | Expansion | SOA (Service-Oriented) | 50–200 people | Split into coarse-grained services by business line |
 | Scale | Microservices | 200+ people | Fine-grained services, each team develops and deploys independently |
 
-<ArchEvolutionDemo />
-
 :::tip
 "Organizations which design systems... produce designs which are copies of the communication structures of these organizations." — Melvin Conway
 

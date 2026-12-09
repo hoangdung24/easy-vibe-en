@@ -65,8 +65,6 @@ Imagine going to a popular restaurant:
 - **Queue** (the number dispenser) → Temporarily stores messages
 - **Consumer** (the chef) → Processes messages at their own pace
 
-<PeakShavingDemo />
-
 ---
 
 ## 2. Overview of a Message Queue (Definition + Core Three Elements)
@@ -187,8 +185,6 @@ Order service only sends messages, doesn't care who consumes:
        └──────────────┘      └──────────────┘      └──────────────┘
 ```
 
-<DecouplingDemo />
-
 :::tip
 | Dimension | Before Decoupling | After Decoupling |
 |------|--------|--------|
@@ -300,8 +296,6 @@ User requests ──→ App server ──→ Database
 └───────────────────────────────────────────────────────────────────────┘
 ```
 
-<PeakShavingDemo />
-
 ### 4.3 Mathematical Principles of Peak Shaving
 
 **Traffic smoothing effect:**
@@ -357,8 +351,6 @@ Messages can be lost at three stages: during producer sending, during Broker sto
 - If processing fails, don't confirm; Broker will redeliver
   :::
 
-<ReliabilityDemo />
-
 ### 5.2 Approach to handling Duplicate Message Consumption
 
 **Message duplication can occur in the following scenarios:**
@@ -378,8 +370,6 @@ Messages can be lost at three stages: during producer sending, during Broker sto
 
 **Technical solution**: Generate a unique ID for each message; check if already processed before handling.
 :::
-<IdempotenceDemo />
-
 ---
 
 ## 6. Practice: Approach to choosing a Message Queue

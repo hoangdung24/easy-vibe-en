@@ -161,8 +161,6 @@ fixedCount = 1  // ❌ Error! const can't be reassigned
 :::
 👇 **Try it yourself**: Modify the code below to see the difference between const and let
 
-<VariableBoxDemo />
-
 ### 2.2 Data Types: The Kinds of "Things" in JavaScript
 
 JavaScript categorizes data into several types. The three most commonly used are:
@@ -277,8 +275,6 @@ console.log(arr2)          // [1, 2, 3, 4]
 ```
 
 👇 **Try it yourself**: Observe how the original data changes when you modify a copy
-
-<ReferenceDemo />
 
 ### 2.5 Destructuring and Spread: Modern JavaScript Shortcuts
 
@@ -408,8 +404,6 @@ const greet = (name) => "Hello " + name
 
 👇 **Try it yourself**: Enter different names and see how the function works
 
-<FunctionMachineDemo />
-
 :::note
 - See `function` or `=>` → This is a function
 - See `fn()` → This function is being called
@@ -465,8 +459,6 @@ console.log(local)  // ❌ Error! Can't see into the room from outside
 
 👇 **Try it yourself**: Click on different scopes to see which variables are accessible
 
-<ScopeDemo />
-
 ### 3.5 Closures: Functions "Remember" the Environment They Were Born In
 
 **Don't treat this as an isolated concept — understand it from a concrete scenario:**
@@ -490,8 +482,6 @@ console.log(counter.getCount()) // 2
 **Core intuition:** When a function is created, it "remembers" the variables around it, even after the outer function has finished executing.
 
 👇 **Try it yourself**: Observe how closures let functions "remember" state
-
-<ClosureDemo />
 
 ### 3.6 this: Whoever Calls the Function
 
@@ -552,8 +542,6 @@ In JavaScript's view, a web page is a "tree," and every HTML tag is a "node" on 
 **JS controlling the page = finding nodes + modifying nodes + creating/deleting nodes**
 
 👇 **Try it yourself**: Click on nodes to see how the DOM tree is organized
-
-<DOMTreeDemo />
 
 ### 4.2 Finding and Modifying Elements
 
@@ -651,8 +639,6 @@ async function loadData() {
 
 👇 **Try it yourself**: Observe the execution order of asynchronous operations
 
-<AsyncRestaurantDemo />
-
 :::note
 - See `async/await` → Waiting for a time-consuming operation
 - See `fetch()` → Fetching data from a server
@@ -685,8 +671,6 @@ console.log("3")
 
 👇 **Try it yourself**: Observe the execution order of code
 
-<JSEventLoopDemo />
-
 :::note
 If the page renders before data is fetched in AI code, tell the AI: "The data hasn't finished loading but the page is already rendering — add a loading state and only render once the data arrives."
 :::
@@ -698,8 +682,11 @@ The first line of AI-generated React/Vue code is almost always `import`.
 
 ```javascript
 // Import a function from a utility file
+import { formatDate } from './utils'
 
 // Import from a third-party package
+import React from 'react'
+import { useState } from 'react'
 ```
 
 **export = expose functionality for others to use**
@@ -721,6 +708,7 @@ export default function formatDate(date) {
 ```javascript
 // Install package: npm install lodash
 // Use the package
+import _ from 'lodash'
 ```
 
 :::note

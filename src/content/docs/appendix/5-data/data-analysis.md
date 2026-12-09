@@ -28,8 +28,6 @@ Our goal is to build a systematic analysis framework that drives business growth
 
 When a dataset has tens of thousands of records, we need to use a small number of "representative metrics" to describe its overall profile.
 
-<DescriptiveStatsDemo />
-
 ### 1.1 Mean: The Baseline of Overall Level
 The mean (arithmetic average) is the most intuitive metric.
 - **Calculation logic**: The sum of all values divided by the total count of data.
@@ -54,8 +52,6 @@ It describes the magnitude of fluctuation of data points around the mean.
 
 Individual behavior is often random, but group behavior follows statistical patterns. The core of **Data Aggregation** lies in "slicing" populations along specific dimensions.
 
-<DataAggregationDemo />
-
 ### 2.1 The Core Logic of Aggregation: Split-Apply-Combine
 1. **Split**: Group by an attribute (e.g., city, registration channel, new vs. returning users).
 2. **Apply**: Execute aggregation functions within each group, such as `COUNT()`, `SUM()`, `AVG()`.
@@ -71,8 +67,6 @@ Aggregated data often hides problems. For example, overall conversion rates may 
 > You invested significant resources to acquire users, but conversions are minimal — was all the money wasted? The funnel model tells you exactly where users stumbled. Learning this section transforms "business optimization" from blind guessing into targeted development, directing resources to the points with the highest conversion returns.
 
 Users go through a层层筛选 process from entry to completing the final goal (such as payment). The Funnel model is not just about looking at the final conversion rate, but about seeing **where users were lost**.
-
-<FunnelAnalysisDemo />
 
 ### 3.1 Core Conversion Metrics
 - **Overall conversion rate**: Total users who completed the end / Total users who entered the start.
@@ -92,8 +86,6 @@ Investing effort in optimizing the narrowest part of the funnel typically yields
 > Retention is the primary gold standard for product value. If user acquisition is filling a bucket with water, retention is checking whether the bucket leaks. If you only know how to look at total visits (traffic) but can't analyze retention (keeping users), you can't determine whether the product is growing healthily or playing a numbers game destined to collapse.
 
 User growth doesn't equal success — retaining users is the core value. Retention rate measures the proportion of users who return after a specific time period.
-
-<RetentionAnalysisDemo />
 
 ### 4.1 Core Time Windows
 - **Day 1 Retention**: Focuses on "first impression." Did users perceive the core value within 24 hours of their first visit?

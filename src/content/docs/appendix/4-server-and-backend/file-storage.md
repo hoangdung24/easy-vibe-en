@@ -43,8 +43,6 @@ Object storage (like AWS S3, Alibaba Cloud OSS) solves all these problems: **inf
 
 There are three main storage types in the computing world, each solving problems at different levels.
 
-<FileStorageTypeDemo />
-
 | Dimension | Block Storage | File Storage | Object Storage |
 |------|--------|---------|---------|
 | Data unit | Fixed-size blocks | Files + directories | Objects (Key-Value) |
@@ -91,8 +89,6 @@ my-app-bucket/                    ← Bucket
 
 There are two mainstream approaches for file upload: server-side relay and client-side direct upload. For most scenarios, **client-side direct upload** is the better choice.
 
-<FileUploadFlowDemo />
-
 :::tip
 1. **Saves server bandwidth**: Files don't pass through your server; they go directly to OSS
 2. **Avoids timeouts**: Large file uploads won't trigger Nginx/gateway timeout limits
@@ -106,8 +102,6 @@ Implementation steps: Frontend requests a Pre-signed URL from the backend → Fr
 ## 4. CDN Acceleration: Making It Fast for Users Worldwide
 
 When your users are distributed globally, downloading files from a single origin server is slow. CDN (Content Delivery Network) deploys edge nodes worldwide, caching files at nodes closest to users, dramatically reducing access latency.
-
-<CDNAccelerationDemo />
 
 | CDN Concept | Description |
 |---------|------|
