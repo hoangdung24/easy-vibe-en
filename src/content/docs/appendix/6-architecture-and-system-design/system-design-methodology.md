@@ -1,5 +1,6 @@
 ---
 title: "System Design Methodology"
+description: "System design is not about sketching architecture diagrams on a whim — it's a structured methodology."
 ---
 
 :::tip

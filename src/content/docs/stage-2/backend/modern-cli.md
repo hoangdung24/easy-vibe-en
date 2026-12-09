@@ -1,5 +1,6 @@
 ---
 title: "CLI AI Coding Tools"
+description: "Above we explained how to replace Claude Code's Anthropic interface with the official GLM API."
 ---
 
 In this tutorial, we introduce AI coding agents that run directly in the command line. They are different from the agents we used earlier in Trae and Cursor. CLI AI coding tools can only be used in the terminal. Compared with agents integrated into AI IDEs, they usually have longer context windows, faster tool-calling speed, and compatibility with a wider range of large models. In the latest AI Vibe Coding practice, we often prioritize CLI AI coding tools over built-in IDE coding agents.

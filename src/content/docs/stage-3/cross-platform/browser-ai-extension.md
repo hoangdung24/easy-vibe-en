@@ -1,5 +1,6 @@
 ---
 title: "How to Build a Browser AI Assistant Extension: Summarize Any Webpage in One Click"
+description: "In this tutorial, we will complete a full closed loop: build an AI-driven Chrome browser extension from scratch."
 ---
 
 # Chapter 1: What Browser Extensions and Chrome Extension Development Are

@@ -1,5 +1,6 @@
 ---
 title: "An Introduction to Testing Strategies"
+description: "Is your code really \"bug-free\"? After every code change, you manually click through to see if anything broke — this works when the project is small."
 ---
 
 :::tip

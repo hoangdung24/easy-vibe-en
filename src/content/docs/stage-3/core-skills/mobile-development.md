@@ -1,5 +1,6 @@
 ---
 title: "Claude Code Remote Development on Mobile"
+description: "Happy Coder (Approach 2) Connection stability issues: disconnections happen often, and context is lost after disconnects Limited functionality: cannot use…"
 ---
 
 ## Introduction

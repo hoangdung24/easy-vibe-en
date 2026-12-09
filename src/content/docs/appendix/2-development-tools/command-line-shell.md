@@ -1,5 +1,6 @@
 ---
 title: "An Introduction to Command Line and Shell Scripts"
+description: " macOS (Mac) Press Command (⌘) + Space to open Spotlight Search. Type Terminal."
 ---
 
 > 💡 **Learning Guide**: This chapter aims to provide readers with zero prior experience a systematic understanding of how the terminal (Terminal) works. No computer science background is required — we will use interactive demonstrations to explain the terminal's operating mechanisms step by step.

@@ -1,5 +1,6 @@
 ---
 title: "An Introduction to Monolith-to-Microservices Evolution"
+description: "No architecture is \"the best\" — there is only \"the best fit for the current stage.\""
 ---
 
 :::tip

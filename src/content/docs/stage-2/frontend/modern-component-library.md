@@ -1,5 +1,6 @@
 ---
 title: "Upgrade Your Interface with Modern Component Libraries"
+description: "In previous lessons, you already learned how to design interfaces with design tools, turn designs into code with an AI IDE, and even complete a full…"
 ---
 
 In previous lessons, you already learned how to design interfaces with design tools, turn designs into code with an AI IDE, and even complete a full frontend project. But you may have noticed one issue: when you build buttons, forms, and modals from scratch, they work, but they still feel a bit short of a "professional product" - styles are not consistent enough, interaction details are not smooth enough, and adapting to different screens is painful.

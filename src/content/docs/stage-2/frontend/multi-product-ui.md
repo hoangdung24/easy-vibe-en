@@ -1,5 +1,6 @@
 ---
 title: "Designing Pages and Buttons with UI Design Guidelines"
+description: "Many people say \"I want the page to look more like Apple\" or \"I want the buttons to feel more premium,\" but when they actually start working, they often…"
 ---
 
 Many people say "I want the page to look more like Apple" or "I want the buttons to feel more premium," but when they actually start working, they often get stuck on one question:

@@ -1,5 +1,6 @@
 ---
 title: "How to Choose the Right Platform for Your Application"
+description: "If you already know the characteristics of each platform, you can jump directly to Section 2 for the decision process, or see the decision flowchart in…"
 ---
 
 You have an idea and want to turn it into a real product. But with so many platform options - WeChat Mini Programs, iOS apps, Android apps, websites, browser extensions, desktop applications - where should you start?

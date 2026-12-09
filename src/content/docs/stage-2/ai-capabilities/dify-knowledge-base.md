@@ -1,5 +1,6 @@
 ---
 title: "Dify Basics and Knowledge Base Integration"
+description: "In the previous lessons, we learned in groups the basics of AI coding, prompt engineering, and AI image generation."
 ---
 
 # Review of the Previous Lesson

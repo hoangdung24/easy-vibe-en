@@ -1,5 +1,6 @@
 ---
 title: "How to Build a Simple Android App - Native Compose Development"
+description: "In this tutorial, we will complete a full closed loop: from an idea in your mind to a real app that can be successfully installed and run on an Android…"
 ---
 
 # 1 What Android Apps and Android Development Are

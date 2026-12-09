@@ -1,5 +1,6 @@
 ---
 title: "An Introduction to Frontend Frameworks"
+description: "You've learned the basics of HTML, CSS, and JavaScript and can now build simple web pages."
 ---
 
 :::tip

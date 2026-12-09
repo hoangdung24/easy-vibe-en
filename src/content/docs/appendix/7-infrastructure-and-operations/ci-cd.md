@@ -1,5 +1,6 @@
 ---
 title: "An Introduction to CI/CD Automation"
+description: "Your code runs fine locally, but how do you make it accessible to people around the world?"
 ---
 
 :::tip

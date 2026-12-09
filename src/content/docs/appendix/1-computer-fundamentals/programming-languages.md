@@ -1,5 +1,6 @@
 ---
 title: "Programming Language Concepts: Paradigms, Evolution, and Selection"
+description: "Bottom line first: there is no best language, only the most suitable language for the scenario"
 ---
 
 :::tip

@@ -1,5 +1,6 @@
 ---
 title: "A Panorama of Cross-Platform Solutions"
+description: "\"In software engineering, why do we need cross-platform technologies? Can they completely replace native development?\""
 ---
 
 :::tip

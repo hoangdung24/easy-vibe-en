@@ -1,5 +1,6 @@
 ---
 title: "Principles of AI Agent Protocols: MCP and A2A"
+description: "How do AI Agents \"talk\" to the external world? Just as the internet needs the HTTP protocol, AI Agents also need standardized communication protocols."
 ---
 
 :::tip

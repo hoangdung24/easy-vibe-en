@@ -1,5 +1,6 @@
 ---
 title: "Advanced Development"
+description: "Welcome to the Advanced Development stage! Here, you will build complex cross-platform applications, master WeChat Mini Program development in practice…"
 ---
 
 Welcome to the **Advanced Development** stage! Here, you will build complex cross-platform applications, master WeChat Mini Program development in practice, and explore deeper AI-native application development.

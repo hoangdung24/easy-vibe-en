@@ -1,5 +1,6 @@
 ---
 title: "Make Interfaces Beautiful with LLMs and Skills: Prompts and Plugin Workflows"
+description: "In the previous chapters, you already learned how to turn designs into code with AI IDEs and how to use component libraries to build interfaces quickly."
 ---
 
 In the previous chapters, you already learned how to turn designs into code with AI IDEs and how to use component libraries to build interfaces quickly. But you may also have noticed an awkward problem: **even with the same requirement, AI-generated pages often feel a bit generic**. The font is always Inter, the color palette is some overused purple gradient, the layout is a perfectly symmetrical card grid, and the page gives off a strong "AI-generated" feeling.

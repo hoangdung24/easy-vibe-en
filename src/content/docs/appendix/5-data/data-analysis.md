@@ -1,5 +1,6 @@
 ---
 title: "Principles of Data Analysis"
+description: "How do you extract \"certainty\" from scattered data that can guide business decisions?"
 ---
 
 :::tip

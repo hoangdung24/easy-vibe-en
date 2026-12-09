@@ -1,5 +1,6 @@
 ---
 title: "Operating Systems Principles: Processes, Memory, and File Systems"
+description: "With a perfect CPU and unlimited memory, is a computer ready to use? In the previous chapter, we witnessed how transistors combine to form a powerful CPU."
 ---
 
 :::tip

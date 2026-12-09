@@ -1,5 +1,6 @@
 ---
 title: "Digital Circuit Basics: From Transistors to CPU"
+description: "How does a computer \"think\"? You probably know the CPU is the computer's \"brain,\" but how does this brain actually work?"
 ---
 
 :::tip

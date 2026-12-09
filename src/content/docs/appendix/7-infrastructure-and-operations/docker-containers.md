@@ -1,5 +1,6 @@
 ---
 title: "An Introduction to Docker Containerization"
+description: "\"It works on my machine\" is the most classic developer excuse, and Docker makes that excuse disappear completely."
 ---
 
 :::tip

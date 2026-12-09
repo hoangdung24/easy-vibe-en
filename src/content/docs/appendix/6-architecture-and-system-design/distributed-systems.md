@@ -1,5 +1,6 @@
 ---
 title: "Principles of Distributed Systems"
+description: "When one machine is no longer enough, the real problems begin."
 ---
 
 :::tip

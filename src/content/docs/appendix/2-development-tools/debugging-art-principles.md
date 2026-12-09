@@ -1,5 +1,6 @@
 ---
 title: "Principles of Debugging"
+description: "The code is done, you run it, and it throws an error — now what? Many beginners get stuck at this point, staring at the screen not knowing what to do."
 ---
 
 :::tip

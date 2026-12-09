@@ -1,5 +1,6 @@
 ---
 title: "An Introduction to Environment Variables and PATH"
+description: "Every time you type git or python in the terminal, the system has to find where that program is located."
 ---
 
 > 💡 **Learning Guide**: Every time you type `git` or `python` in the terminal, the system has to find where that program is located. Every time your code calls a large model API, the program needs to know which key to use. Both of these tasks rely on the same underlying mechanism — **environment variables**.

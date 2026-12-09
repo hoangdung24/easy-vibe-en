@@ -1,5 +1,6 @@
 ---
 title: "From Databases to Supabase"
+description: "In the previous lesson, we learned the basics of UI design tools Mastergo and Figma, how to use GitHub for code management and version control, and how to…"
 ---
 
 In the previous lesson, we learned the basics of UI design tools Mastergo and Figma, how to use GitHub for code management and version control, and how to deploy websites via Zeabur to make our applications accessible to more users.

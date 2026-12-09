@@ -1,5 +1,6 @@
 ---
 title: "How to Build a Cross-Platform Electron Desktop App: A Speech-to-Text Application"
+description: "In this tutorial, we will complete a full closed loop: build a speech-to-text desktop app from scratch with Electron, support both cloud API and local…"
 ---
 
 # Chapter 1: What Electron and Desktop App Development Are

@@ -1,5 +1,6 @@
 ---
 title: "Data Models: A Complete Overview — Document, Graph, Time-Series, and Vector"
+description: "Why can't you just stuff all your data into MySQL tables? When your data is a social network graph, millions of sensor readings per second, or semantic…"
 ---
 
 :::tip

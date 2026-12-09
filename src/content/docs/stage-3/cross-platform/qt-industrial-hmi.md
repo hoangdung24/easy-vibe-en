@@ -1,5 +1,6 @@
 ---
 title: "How to Build an Industrial Qt Desktop App: Pump Monitoring HMI System"
+description: "In this tutorial, we will complete a full closed loop: build an industrial-grade pump monitoring HMI (Human-Machine Interface) system from scratch with Qt."
 ---
 
 # Chapter 1: What Industrial HMI and Qt Development Are

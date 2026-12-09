@@ -1,5 +1,6 @@
 ---
 title: "Principles of Load Balancing and Gateways"
+description: "When a single server can't handle the load, how do you \"smartly\" distribute traffic across multiple server instances?"
 ---
 
 :::tip

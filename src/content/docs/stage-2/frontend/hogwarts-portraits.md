@@ -1,5 +1,6 @@
 ---
 title: "Project 4: Let's Build Hogwarts Portraits"
+description: "Before this section, it is recommended that you first complete Figma and MasterGo Basics, including: creating Design files and Frames using Auto Layout…"
 ---
 
 In previous chapters, we learned how to build more complex AI interactions through prompt engineering and API calls. We moved from simple chatbots to AI agents and workflows, and by adding richer branching logic and conditional behavior, we were able to create features with real practical value.

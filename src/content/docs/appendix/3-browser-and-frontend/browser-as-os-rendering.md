@@ -1,5 +1,6 @@
 ---
 title: "Principles of Browser Rendering"
+description: "Why are some web pages smooth as silk while others stutter like a slideshow?"
 ---
 
 :::tip

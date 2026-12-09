@@ -1,5 +1,6 @@
 ---
 title: "Principles of HTTP Protocol: Frontend-Backend Communication"
+description: "How does HTTP work? It's like asking: how do two people hold a conversation? They need to agree on a language, grammar, and conversation rules."
 ---
 
 :::tip

@@ -1,5 +1,6 @@
 ---
 title: "Go Traffic Data Analysis Platform"
+description: "Build a Go traffic data analysis platform with a full pipeline: data ingestion, aggregation, alerting, and trend visualization."
 ---
 
 ## Overview

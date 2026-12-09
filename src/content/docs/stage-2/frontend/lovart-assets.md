@@ -1,5 +1,6 @@
 ---
 title: "Starting from NanoBanana: Build Your Own Asset Production Agent"
+description: "Before we dive into design, style, or prompting, let's generate the first image with the fewest steps possible"
 ---
 
 ## Chapter 1: Generate Your First Image Asset in 1 Minute

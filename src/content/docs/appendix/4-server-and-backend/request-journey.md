@@ -1,5 +1,6 @@
 ---
 title: "A Panorama of Request Flow"
+description: "When you type a URL in your browser and press Enter, what exactly happens before the page appears?"
 ---
 
 :::tip

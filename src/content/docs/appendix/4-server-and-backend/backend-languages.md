@@ -1,5 +1,6 @@
 ---
 title: "An Introduction to Backend Languages"
+description: "\"What language should we use for our backend?\" This is like asking: \"What tool should I buy?\""
 ---
 
 :::tip

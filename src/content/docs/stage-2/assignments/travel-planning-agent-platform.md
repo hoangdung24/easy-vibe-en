@@ -1,5 +1,6 @@
 ---
 title: "Travel Planning Agent Platform"
+description: "Build an AI travel planning agent that takes structured input, generates daily itineraries, and saves and reuses plans."
 ---
 
 ## Overview

@@ -1,5 +1,6 @@
 ---
 title: "An Introduction to Incident Response and Troubleshooting"
+description: "At 3 AM, your phone buzzes frantically — the entire online service is down. What do you do?"
 ---
 
 :::tip

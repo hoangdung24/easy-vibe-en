@@ -1,5 +1,6 @@
 ---
 title: "Git and GitHub Workflow"
+description: "In previous chapters, we learned how to use web-based vibe coding tools to write code. Each conversation could generate a new version of the code."
 ---
 
 In previous chapters, we learned how to use web-based vibe coding tools to write code. Each conversation could generate a new version of the code. But that raises an important question: if we want to return to an earlier version, is there a convenient way to do it? Is there a tool that can record our code at different stages so we can switch between versions freely?

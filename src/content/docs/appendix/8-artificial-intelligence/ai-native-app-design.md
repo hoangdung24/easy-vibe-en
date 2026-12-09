@@ -1,5 +1,6 @@
 ---
 title: "An Introduction to AI-Native Application Design"
+description: "Why do some AI products feel magical while others just feel like \"ChatGPT in a wrapper\"?"
 ---
 
 :::tip

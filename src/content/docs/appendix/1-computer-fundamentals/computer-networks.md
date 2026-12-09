@@ -1,5 +1,6 @@
 ---
 title: "Computer Networks: From URL to Page Rendering"
+description: "When you type a URL in the address bar and press Enter, what happens behind the scenes?"
 ---
 
 :::tip

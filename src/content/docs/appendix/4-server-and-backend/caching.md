@@ -1,5 +1,6 @@
 ---
 title: "Principles of Caching: Strategies and Patterns"
+description: "Why do some websites load in 50 milliseconds while others take 5 seconds?"
 ---
 
 :::tip

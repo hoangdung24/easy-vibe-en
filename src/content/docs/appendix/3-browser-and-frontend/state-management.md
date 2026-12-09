@@ -1,5 +1,6 @@
 ---
 title: "Principles of State Management"
+description: "As applications grow larger, how do components elegantly share and synchronize data?"
 ---
 
 :::tip

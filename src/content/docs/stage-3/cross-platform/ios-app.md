@@ -1,5 +1,6 @@
 ---
 title: "How to Build an iOS App - Native SwiftUI Development"
+description: "In this tutorial, we will complete a full closed loop: from an idea in your mind to a real iOS app that can be successfully installed and run on an iPhone"
 ---
 
 ## Chapter 1: What an iOS App and iOS App Development Are

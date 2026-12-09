@@ -1,5 +1,6 @@
 ---
 title: "Modern AI Image Generation SaaS"
+description: "Build a Midjourney-inspired AI image generation SaaS from a real PRD: generation workspace, gallery, payments, and admin dashboard."
 ---
 
 ## Overview

@@ -1,5 +1,6 @@
 ---
 title: "An Introduction to Prompt Engineering"
+description: "This chapter introduces how to write effective prompts through interactive demonstrations."
 ---
 
 > 💡 **Learning Guide**: This chapter introduces how to write effective prompts through interactive demonstrations.

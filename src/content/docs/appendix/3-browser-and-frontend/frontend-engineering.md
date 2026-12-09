@@ -1,5 +1,6 @@
 ---
 title: "A Panorama of Frontend Engineering"
+description: "How do you turn the code you write into a website that runs in users' browsers?"
 ---
 
 :::tip

@@ -1,5 +1,6 @@
 ---
 title: "Fundamentals of Design Patterns"
+description: "Why is your code always \"works but messy\"? You may have encountered this: when requirements change, the code needs major rewrites; you want to reuse a…"
 ---
 
 :::tip

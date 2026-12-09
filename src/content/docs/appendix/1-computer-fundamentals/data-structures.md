@@ -1,5 +1,6 @@
 ---
 title: "Data Structures: An Introduction"
+description: "Programs = Data Structures + Algorithms. Previously, we learned how the CPU executes instructions and how the operating system manages resources."
 ---
 
 :::tip

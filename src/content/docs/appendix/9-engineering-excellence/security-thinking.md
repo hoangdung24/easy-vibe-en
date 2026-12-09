@@ -1,5 +1,6 @@
 ---
 title: "Fundamentals of Security Thinking: Offense and Defense"
+description: "Is your website secure? Many developers think \"security is the security team's job\" — until their own project gets attacked and user data is leaked."
 ---
 
 :::tip

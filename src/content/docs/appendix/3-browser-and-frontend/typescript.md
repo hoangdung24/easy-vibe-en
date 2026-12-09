@@ -1,5 +1,6 @@
 ---
 title: "Principles of TypeScript"
+description: "You already know JavaScript, but you may have encountered these problems: Assigning the wrong type to a variable, only discovering it at runtime…"
 ---
 
 :::tip

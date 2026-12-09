@@ -1,5 +1,6 @@
 ---
 title: "How to Make Claude Code Work for Long Durations"
+description: "Traditional AI coding assistants are \"conversational\": you say one thing, it replies once, and then stops."
 ---
 
 ## Introduction

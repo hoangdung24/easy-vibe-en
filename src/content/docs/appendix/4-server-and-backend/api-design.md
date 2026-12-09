@@ -1,5 +1,6 @@
 ---
 title: "Principles of API Design: Frontend-Backend Communication Protocols"
+description: "How do frontend and backend communicate efficiently? It's like asking: how should a restaurant design its menu so guests can understand it at a glance?"
 ---
 
 :::tip

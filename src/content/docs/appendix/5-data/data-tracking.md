@@ -1,5 +1,6 @@
 ---
 title: "An Introduction to Event Tracking"
+description: "How do we know what users are doing inside our app? Imagine you run a physical bubble tea shop."
 ---
 
 :::tip

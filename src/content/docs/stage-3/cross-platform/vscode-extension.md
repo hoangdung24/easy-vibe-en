@@ -1,5 +1,6 @@
 ---
 title: "How to Build a VS Code Extension: Create Your AI Project Assistant"
+description: "In this tutorial, we will complete a full closed loop: build a VS Code extension from scratch that acts as your AI project assistant, with one-click…"
 ---
 
 # Chapter 1: What VS Code Extension Development Is

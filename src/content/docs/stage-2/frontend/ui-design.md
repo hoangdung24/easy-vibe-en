@@ -1,5 +1,6 @@
 ---
 title: "Build Your First Modern Application - UI Design"
+description: "When faced with a beautifully designed app or website, how do you analyze how it was designed, and use AI design tools to recreate it until it's…"
 ---
 
 Remember the feeling of stumbling upon a beautifully designed product page for the first time? Even with similar features, other people's pages just look more "premium": clean colors, comfortable whitespace, perfectly rounded buttons. You can't help but wonder — **"How did they design that? Can we make pages like that too?"**

@@ -1,5 +1,6 @@
 ---
 title: "An Introduction to Data Governance"
+description: "Have you ever encountered this situation: the numbers on a report don't match the actual business, the same user's information is different across two…"
 ---
 
 :::tip

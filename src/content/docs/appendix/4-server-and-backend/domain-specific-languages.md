@@ -1,5 +1,6 @@
 ---
 title: "Principles of Domain-Specific Languages (DSL)"
+description: "A real-world walkthrough of building infrastructure with YAML, Pulumi, and SDK glue code, introducing domain-specific languages (DSLs) for beginners."
 ---
 
 :::tip

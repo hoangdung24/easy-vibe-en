@@ -1,5 +1,6 @@
 ---
 title: "Full-Stack Development: An Introduction — A Computer Map for the Vibe Coding Era"
+description: "What is Vibe Coding? Simply put, it's \"writing code with natural language\" — you describe what you want in Chinese or English, and AI generates the code…"
 ---
 
 :::tip

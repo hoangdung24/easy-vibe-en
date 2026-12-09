@@ -1,5 +1,6 @@
 ---
 title: "Principles of Message Queues and Event-Driven Architecture"
+description: "When systems are tightly coupled and traffic spikes, how do you ensure the critical path remains stable?"
 ---
 
 :::tip

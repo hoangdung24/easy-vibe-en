@@ -1,5 +1,6 @@
 ---
 title: "What You Will Learn in This Lesson"
+description: "As large language models (LLMs) are adopted more widely, enterprises face a very practical problem: how can a model answer questions accurately when those…"
 ---
 
 As large language models (LLMs) are adopted more widely, enterprises face a very practical problem: how can a model answer questions accurately when those questions depend on internal documents, real-time data, or domain-specific knowledge? After all, a model's training data is limited and time-bounded, so it cannot cover company-specific business knowledge or constantly updated information.

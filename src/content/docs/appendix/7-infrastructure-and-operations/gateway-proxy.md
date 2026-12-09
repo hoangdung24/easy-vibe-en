@@ -1,5 +1,6 @@
 ---
 title: "Principles of Gateways and Reverse Proxies"
+description: "In high-concurrency internet architectures, how do you route traffic to the right service safely and efficiently?"
 ---
 
 :::tip

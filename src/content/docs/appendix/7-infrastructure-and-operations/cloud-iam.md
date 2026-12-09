@@ -1,5 +1,6 @@
 ---
 title: "Principles of Cloud Identity and Access Management"
+description: "Prompt engineering solves \"how to say things clearly,\" while cloud account permission management solves \"who can do what.\""
 ---
 
 > **Learning Guide**: Prompt engineering solves "how to say things clearly," while cloud account permission management solves "who can do what." This chapter revolves around one question: **In the cloud world, how do you grant access conveniently without handing the keys to the wrong people?**

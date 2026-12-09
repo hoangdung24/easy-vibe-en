@@ -1,5 +1,6 @@
 ---
 title: "Put Your Website Online (Advanced): Set Up Your Own VPS"
+description: "Go live the advanced way: rent and configure your own VPS, then deploy and serve your website from it."
 ---
 
 > 💡 **What does "putting a website online" mean?** Also called "going live" or "deploying/publishing". A website you built on your own computer can only be opened by you. **Putting it online means placing it on a server that runs 24/7, so anyone can type a URL in their browser and visit it** — just like a Word doc only you can read becomes visible to everyone once you post it to a blog; the difference is that this time you're publishing a full website.

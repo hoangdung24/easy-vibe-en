@@ -1,5 +1,6 @@
 ---
 title: "Principles of Large Language Model Operation"
+description: "This chapter requires no programming background. Through interactive demonstrations, it takes you deep into the inner workings of Large Language Models…"
 ---
 
 > 💡 **Learning Guide**: This chapter requires no programming background. Through interactive demonstrations, it takes you deep into the inner workings of Large Language Models (LLMs). We'll start from the most basic concept of tokenization and go all the way to how GPT is trained and performs inference.

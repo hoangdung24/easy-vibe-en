@@ -1,5 +1,6 @@
 ---
 title: "Principles of Domain Names, DNS, and HTTPS"
+description: "When you type www.google.com in your browser and press Enter, what happens behind the scenes?"
 ---
 
 :::tip

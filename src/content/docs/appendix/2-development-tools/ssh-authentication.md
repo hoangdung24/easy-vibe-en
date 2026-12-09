@@ -1,5 +1,6 @@
 ---
 title: "An Introduction to SSH and Key Authentication"
+description: "Password login = sending the password each time for the other side to verify (the password could be intercepted); Key login = proving \"I have the key\"…"
 ---
 
 > 💡 **Learning Guide**: Tired of entering your password every time you `git push`? Getting "Permission denied" when connecting to a server? This chapter takes 5 minutes to explain how SSH key authentication works and how to set up password-free login to GitHub and servers with a single command.

@@ -1,5 +1,6 @@
 ---
 title: "How to Quickly Build and Mint an NFT: 10-Minute Starter Edition"
+description: "In this tutorial, we will complete a full closed loop: write an NFT smart contract from scratch, deploy it to the Ethereum testnet, mint your own NFT, and…"
 ---
 
 # Chapter 1: What NFTs and Smart Contracts Are

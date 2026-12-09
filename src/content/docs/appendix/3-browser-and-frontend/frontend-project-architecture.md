@@ -1,5 +1,6 @@
 ---
 title: "Principles of Frontend Project Architecture"
+description: "How do you choose the right architecture for projects of different sizes, from simple HTML pages to complex enterprise applications?"
 ---
 
 :::tip

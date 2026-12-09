@@ -1,5 +1,6 @@
 ---
 title: "How to Build a Local PWA App: Turn a Website into a \"Real App\""
+description: "In this tutorial, we will complete a full closed loop: from an ordinary web project to a \"real app\" that can be installed on a desktop and a phone home…"
 ---
 
 # 1 What PWA and PWA Development Are

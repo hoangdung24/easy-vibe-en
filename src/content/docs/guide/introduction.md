@@ -1,5 +1,6 @@
 ---
 title: "Project Introduction"
+description: "2025 is regarded by many as the first year of AI programming."
 ---
 
 2025 is regarded by many as the first year of AI programming. More and more people are starting to use AI to write code, but what they produce often remains at the toy level — they don't know how to use Vibe Coding to organize their development workflow, which tools to choose, or what critical steps lie between a prototype and a live product.

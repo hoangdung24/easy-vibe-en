@@ -1,5 +1,6 @@
 ---
 title: "Principles of Serialization: Data Translation"
+description: "How does data travel across a network? It's like asking: how does one person's speech become understandable to another?"
 ---
 
 :::tip

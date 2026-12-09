@@ -1,5 +1,6 @@
 ---
 title: "Principles of Embeddings and Vector Retrieval"
+description: "How does a computer understand that \"cats and dogs are similar, but neither is similar to a car\"?"
 ---
 
 :::tip

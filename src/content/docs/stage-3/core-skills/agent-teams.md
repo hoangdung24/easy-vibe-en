@@ -1,5 +1,6 @@
 ---
 title: "Claude Agent Teams Complete Guide"
+description: "Agent Teams is a revolutionary feature in Claude Code that allows multiple independent AI instances to collaborate like a real development team"
 ---
 
 ## Introduction to Agent Teams

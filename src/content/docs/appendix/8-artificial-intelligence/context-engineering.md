@@ -1,5 +1,6 @@
 ---
 title: "An Introduction to Context Engineering"
+description: "Prompt engineering solves \"how to say things clearly\"; context engineering solves \"how to let the model see the right information at the right time.\""
 ---
 
 > 💡 **Study Guide**: Prompt engineering solves "how to say things clearly"; context engineering solves "how to let the model see the right information at the right time." This chapter revolves around one question: **Within a limited context window, how do you make the model understand you without burning through your budget?**

@@ -1,5 +1,6 @@
 ---
 title: "Principles of Authentication and Authorization"
+description: "This chapter takes you deep into the \"access control system\" of backend architecture — authentication and authorization."
 ---
 
 > 💡 **Learning Guide**: This chapter takes you deep into the "access control system" of backend architecture — authentication and authorization. We'll start from the most basic "who are you" and progressively master modern authentication schemes like Session, JWT, OAuth 2.0, and more.

@@ -1,5 +1,6 @@
 ---
 title: "Compiler Principles"
+description: "When you press the \"Run\" button, how does your code become the result on screen?"
 ---
 
 :::tip

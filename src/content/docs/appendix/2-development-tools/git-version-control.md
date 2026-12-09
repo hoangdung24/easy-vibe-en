@@ -1,5 +1,6 @@
 ---
 title: "Principles of Git Version Control"
+description: "This chapter is written specifically for people who have never used Git. We won't start by making you memorize commands."
 ---
 
 > 💡 **Learning Guide**: This chapter is written specifically for people who have never used Git. We won't start by making you memorize commands. Instead, we'll first understand "what problem Git is solving for you," and then step-by-step connect commands and concepts. After reading, you should be able to independently: make local commits, create branches, and push to GitHub.

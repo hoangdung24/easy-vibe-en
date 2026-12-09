@@ -1,5 +1,6 @@
 ---
 title: "Principles of Multimodal Models: Vision, Audio, and Video"
+description: "This chapter requires no deep background in computer vision. Through interactive demonstrations, you'll understand how AI gains the ability to \"see.\""
 ---
 
 > 💡 **Learning Guide**: This chapter requires no deep background in computer vision. Through interactive demonstrations, you'll understand how AI gains the ability to "see." We'll uncover the core principles behind models like GPT-4V and Qwen-VL.

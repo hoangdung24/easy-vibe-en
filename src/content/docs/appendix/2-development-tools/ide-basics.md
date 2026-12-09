@@ -1,5 +1,6 @@
 ---
 title: "Fundamentals of Integrated Development Environment (IDE)"
+description: "Integrated Development Environment (IDE). We'll start from the design philosophy of IDEs, analyze their core components one by one, and demonstrate their…"
 ---
 
 :::tip

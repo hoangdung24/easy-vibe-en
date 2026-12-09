@@ -1,5 +1,6 @@
 ---
 title: "An Introduction to Backend Project Architecture"
+description: "From simple scripts to large distributed systems, how do you choose the right architecture for backend projects of different scales and languages?"
 ---
 
 :::tip

@@ -1,5 +1,6 @@
 ---
 title: "Claude Code Quickstart Core Guide"
+description: "You have two options: Use API token directly: buy a token from a provider compatible with Anthropic API and configure it with environment variables Use a…"
 ---
 
 Claude Code is Anthropic's official AI-native coding tool. It integrates large-language-model capability directly into the terminal, so you can complete programming tasks by collaborating with AI in natural language. Unlike traditional code-completion tools, Claude Code can understand the context of an entire project and execute complex development tasks. From code generation to refactoring, from debugging to documentation writing, it can handle all of them.

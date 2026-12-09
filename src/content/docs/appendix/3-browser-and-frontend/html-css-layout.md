@@ -1,5 +1,6 @@
 ---
 title: "Fundamentals of HTML/CSS Layout"
+description: "How are web pages made? Why do some pages only have text, while others are as interactive as applications?"
 ---
 
 :::tip

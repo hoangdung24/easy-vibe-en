@@ -1,5 +1,6 @@
 ---
 title: "Figma and MasterGo Basics"
+description: "How do you start using modern design tools from scratch to build web prototypes?"
 ---
 
 :::tip

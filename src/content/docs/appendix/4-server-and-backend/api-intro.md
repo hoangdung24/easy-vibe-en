@@ -1,5 +1,6 @@
 ---
 title: "An Introduction to APIs: Understanding Inter-Program Communication from Scratch"
+description: "What is an API? It's like asking: how should a restaurant design its menu so guests can understand it at a glance?"
 ---
 
 :::tip

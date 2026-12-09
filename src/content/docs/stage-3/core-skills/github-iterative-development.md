@@ -1,5 +1,6 @@
 ---
 title: "Building Software End to End with GitHub Issues: From Product Conversation to a macOS App"
+description: "From Vibe Coding to Spec Coding explains why specifications are becoming central to AI development."
 ---
 
 This tutorial follows one complete Spec-driven development cycle. We begin with a rough product idea, clarify it with an AI agent, turn the agreement into a written specification, publish prioritized GitHub Issues, implement them in dependency order, and review the finished software.

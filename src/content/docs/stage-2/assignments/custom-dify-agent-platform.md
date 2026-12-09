@@ -1,5 +1,6 @@
 ---
 title: "Custom Dify Agent Platform"
+description: "Build an agent platform that replicates the core Dify experience: user console, admin dashboard, agent management, and logging."
 ---
 
 ## Overview

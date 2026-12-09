@@ -1,5 +1,6 @@
 ---
 title: "Principles of AI Agents and Tool Calling"
+description: "This chapter requires no programming background. Through interactive demos, you'll gain a deep understanding of how AI Agents work."
 ---
 
 > 💡 **Learning Guide**: This chapter requires no programming background. Through interactive demos, you'll gain a deep understanding of how AI Agents work. We'll start from the basics of "tool calling" and work our way up to how Agents plan, remember, and collaborate.

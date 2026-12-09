@@ -1,5 +1,6 @@
 ---
 title: "Fundamentals of Neural Networks and Deep Learning"
+description: "Neural networks are the engine of the AI revolution. From ChatGPT's language understanding to image recognition in autonomous driving, neural networks are…"
 ---
 
 :::tip

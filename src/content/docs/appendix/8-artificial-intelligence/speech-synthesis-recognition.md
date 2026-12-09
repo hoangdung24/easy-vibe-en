@@ -1,5 +1,6 @@
 ---
 title: "Principles of Speech Synthesis and Recognition"
+description: "This chapter takes you deep into the underlying principles of AI audio."
 ---
 
 > 💡 **Learning Guide**: This chapter takes you deep into the underlying principles of AI audio. We'll explore not just the "dry" acoustic jargon (like STFT, flow matching, timbre embeddings), but also use intuitive analogies and interactive demos to help you thoroughly understand how AI "comprehends human speech" and "speaks aloud." Even if you're a complete beginner, you'll grasp these concepts with ease!

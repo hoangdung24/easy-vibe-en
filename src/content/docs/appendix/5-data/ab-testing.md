@@ -1,5 +1,6 @@
 ---
 title: "Principles of A/B Testing: Decision-Making with Data"
+description: "How do you scientifically validate the impact of product changes?"
 ---
 
 :::tip

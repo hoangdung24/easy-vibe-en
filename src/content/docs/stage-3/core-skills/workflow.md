@@ -1,5 +1,6 @@
 ---
 title: "AI-Assisted Development Workflow"
+description: "Understand AI's role in the development process and its capability boundaries Master AI-assisted development strategies for different project types Learn…"
 ---
 
 In the previous chapters, we learned how to use AI IDEs to write code, how to manage code versions with Git, and how to design and implement API interfaces. But when you face a real development task, you may run into questions like these:

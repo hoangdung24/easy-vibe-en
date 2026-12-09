@@ -1,5 +1,6 @@
 ---
 title: "AI Marketing Copywriting SaaS"
+description: "Build an AI marketing copywriting SaaS with Supabase as the backend and Stripe for payments, from a real PRD."
 ---
 
 ## Overview

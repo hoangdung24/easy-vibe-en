@@ -28,7 +28,17 @@ function pageTitle(absFile) {
 	const fm = text.match(/^---\n([\s\S]*?)\n---/);
 	if (fm) {
 		const t = fm[1].match(/^title:\s*(.+)$/m);
-		if (t) return t[1].replace(/^["']|["']$/g, '');
+		if (t) {
+			const raw = t[1].trim();
+			// Unquote a double- or single-quoted scalar and undo YAML escapes,
+			// so a title like "Say \"hi\"" does not leak backslashes into labels.
+			const q = raw[0];
+			if ((q === '"' || q === "'") && raw.endsWith(q) && raw.length > 1) {
+				const inner = raw.slice(1, -1);
+				return q === '"' ? inner.replace(/\\"/g, '"').replace(/\\\\/g, '\\') : inner.replace(/''/g, "'");
+			}
+			return raw;
+		}
 	}
 	const h = text.match(/^#\s+(.+)$/m);
 	return h ? h[1] : path.basename(absFile, '.md');

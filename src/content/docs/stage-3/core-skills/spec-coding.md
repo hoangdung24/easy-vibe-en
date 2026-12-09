@@ -1,5 +1,6 @@
 ---
 title: "From Vibe Coding to Spec Coding: The Evolution of AI Programming"
+description: "Understand the key ideas in Sean Grove's \"The New Code\" talk Master the core concepts and methodology of Spec Coding Recognize both the value and the…"
 ---
 
 > "Code is a lossy projection of intent."

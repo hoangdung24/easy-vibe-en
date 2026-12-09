@@ -1,5 +1,6 @@
 ---
 title: "An Introduction to Package Managers"
+description: "You don't have to reinvent the wheel when writing code — 99% of the functionality you need has already been written and published online by someone else."
 ---
 
 > 💡 **Learning Guide**: You don't have to reinvent the wheel when writing code — 99% of the functionality you need has already been written and published online by someone else. A **package manager** is the tool that helps you find, download, and manage these "ready-made parts." This chapter revolves around one core question: **how to make code dependencies reproducible, collaborative, and maintainable?**

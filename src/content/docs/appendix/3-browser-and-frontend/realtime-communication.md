@@ -1,5 +1,6 @@
 ---
 title: "Principles of Real-Time Communication: Polling, SSE, and WebSocket"
+description: "How does the browser achieve real-time data updates? The traditional HTTP protocol is based on a \"request-response\" model, where the client must…"
 ---
 
 :::tip

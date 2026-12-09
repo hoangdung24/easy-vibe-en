@@ -1,5 +1,6 @@
 ---
 title: "An Introduction to Code Quality and Refactoring"
+description: "Is it enough that your code just works? You may have written code like this: the feature works, but two weeks later even you can't understand it."
 ---
 
 :::tip

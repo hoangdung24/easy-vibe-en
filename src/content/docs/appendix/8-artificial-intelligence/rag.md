@@ -1,5 +1,6 @@
 ---
 title: "Principles of RAG: Retrieval-Augmented Generation"
+description: "Why does ChatGPT sometimes \"make things up with confidence\"?"
 ---
 
 :::tip

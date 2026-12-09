@@ -1,5 +1,6 @@
 ---
 title: "An Introduction to Routing and Navigation"
+description: "Why do some websites switch pages without a white-screen refresh, as smooth as a native app? This is the magic of frontend routing."
 ---
 
 :::tip

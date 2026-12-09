@@ -1,5 +1,6 @@
 ---
 title: "Principles of Web Performance Optimization"
+description: "Why is your webpage loading slowly, with users furiously complaining about lag?"
 ---
 
 :::tip

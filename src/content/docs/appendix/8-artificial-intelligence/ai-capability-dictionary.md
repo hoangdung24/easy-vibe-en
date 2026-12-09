@@ -1,5 +1,6 @@
 ---
 title: "AI Capability Dictionary"
+description: "As generative AI technologies become widely adopted across various products and business scenarios, an increasingly practical question confronts each of…"
 ---
 
 As generative AI technologies become widely adopted across various products and business scenarios, an increasingly practical question confronts each of us: **What AI capabilities are actually available?** And for a specific requirement, **which capability, which type of model, or which product should be chosen to implement it?**

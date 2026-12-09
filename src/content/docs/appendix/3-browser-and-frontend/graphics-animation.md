@@ -1,5 +1,6 @@
 ---
 title: "Fundamentals of Graphics and Animation: Canvas and Related Technologies"
+description: "Canvas was born. This guide will take you from drawing your first line all the way to building a particle engine that runs smoothly at 60 FPS in the…"
 ---
 
 :::tip

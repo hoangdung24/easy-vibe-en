@@ -1,5 +1,6 @@
 ---
 title: "Appendix"
+description: "Welcome to the Appendix section! This is a collection of artificial intelligence fundamentals and full-stack development basics, serving as an important…"
 ---
 
 Welcome to the **Appendix** section! This is a collection of artificial intelligence fundamentals and full-stack development basics, serving as an important reference library during your learning journey.

@@ -1,5 +1,6 @@
 ---
 title: "Principles of Frontend Frameworks"
+description: "This article answers a fundamental question — What exactly do frontend frameworks (Vue, React, Svelte, etc.) do?"
 ---
 
 > **Learning Guide**: This article answers a fundamental question — **What exactly do frontend frameworks (Vue, React, Svelte, etc.) do?** If you've only learned HTML, CSS, and a bit of JavaScript, that's perfectly fine — we'll start from the very beginning.

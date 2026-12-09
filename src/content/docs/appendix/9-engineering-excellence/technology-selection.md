@@ -1,5 +1,6 @@
 ---
 title: "Technology Selection Methodology"
+description: "React or Vue? MySQL or PostgreSQL? Technology selection is one of the most important decisions at the start of any project."
 ---
 
 :::tip

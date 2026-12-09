@@ -1,5 +1,6 @@
 ---
 title: "Principles of Data Visualization"
+description: "A good chart is worth a thousand rows of data. Data visualization transforms abstract numbers into intuitive visual representations, allowing people to…"
 ---
 
 :::tip

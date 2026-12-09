@@ -1,5 +1,6 @@
 ---
 title: "How to Build Your Own Personal Website and Academic Blog - Static Deployment with GitHub Pages"
+description: "In this tutorial, we will run through a complete closed loop: from finding an existing website template, to modifying it into a personal homepage for Elon…"
 ---
 
 # 1. What Is a Personal Website and Academic Blog?

@@ -1,5 +1,6 @@
 ---
 title: "Principles of JavaScript Runtime"
+description: "You've already learned JavaScript basics, but have you ever wondered: Where exactly does your code run?"
 ---
 
 :::tip

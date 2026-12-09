@@ -1,5 +1,6 @@
 ---
 title: "Claude Agent SDK Complete Guide"
+description: "You may already have used Claude's basic API: send one message, get one reply, just like chatting."
 ---
 
 ## Introduction

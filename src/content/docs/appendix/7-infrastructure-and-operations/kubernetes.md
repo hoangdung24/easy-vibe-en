@@ -1,5 +1,6 @@
 ---
 title: "Principles of Kubernetes Orchestration"
+description: "Docker solved the \"packaging\" problem, and Kubernetes solves the \"management\" problem."
 ---
 
 :::tip

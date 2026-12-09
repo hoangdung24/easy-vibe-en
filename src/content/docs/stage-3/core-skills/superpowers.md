@@ -1,5 +1,6 @@
 ---
 title: "Claude Code Superpowers for Engineering-Grade Development"
+description: "Superpowers is an open-source agent skills framework created by Jesse Vincent (online handle: obra), specifically designed to solve a core problem in AI…"
 ---
 
 ## Introduction to Superpowers

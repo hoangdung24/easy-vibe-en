@@ -1,5 +1,6 @@
 ---
 title: "Computer Organization Principles"
+description: "After building a CPU from transistors, how do computers form a complete system?"
 ---
 
 :::tip

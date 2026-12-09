@@ -1,8 +1,37 @@
 ---
 // Starlight's default <head> emits the charset meta, viewport, and theme script.
-// Render it, then add our font preload alongside it.
+// Render it, then add our font preload, social card, and structured data.
 import Default from '@astrojs/starlight/components/Head.astro';
 import woff2 from '@fontsource-variable/mulish/files/mulish-latin-wght-normal.woff2?url';
+
+const ogImage = new URL('/og-image.png', Astro.site).href;
+const siteName = 'Easy-Vibe';
+
+const jsonLd = {
+	'@context': 'https://schema.org',
+	'@graph': [
+		{
+			'@type': 'WebSite',
+			'@id': new URL('/#website', Astro.site).href,
+			name: siteName,
+			url: Astro.site.href,
+			description:
+				'English edition of the Easy-Vibe AI coding guide (datawhalechina/easy-vibe)',
+			inLanguage: 'en',
+		},
+		{
+			'@type': 'Organization',
+			'@id': new URL('/#organization', Astro.site).href,
+			name: siteName,
+			url: Astro.site.href,
+			logo: {
+				'@type': 'ImageObject',
+				url: ogImage,
+			},
+			sameAs: ['https://github.com/datawhalechina/easy-vibe'],
+		},
+	],
+};
 ---
 
 <Default><slot /></Default>
@@ -11,6 +40,14 @@ import woff2 from '@fontsource-variable/mulish/files/mulish-latin-wght-normal.wo
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
 <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png" />
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+
+<meta property="og:image" content={ogImage} />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Easy-Vibe: learn AI coding and ship real products" />
+<meta name="twitter:image" content={ogImage} />
+
+<script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
 
 <link
 	rel="preload"

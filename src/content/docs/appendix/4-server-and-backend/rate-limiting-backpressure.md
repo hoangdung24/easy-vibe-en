@@ -1,5 +1,6 @@
 ---
 title: "Principles of Rate Limiting and Backpressure"
+description: "On Double 11 at midnight, hundreds of millions of users flood in simultaneously — can the servers handle it? Every system has a processing capacity limit."
 ---
 
 :::tip

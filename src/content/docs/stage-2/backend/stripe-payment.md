@@ -1,5 +1,6 @@
 ---
 title: "How to Integrate Stripe and Other Billing Systems"
+description: "The frontend can handle redirections; the backend must handle pricing and confirmation."
 ---
 
 When your product already has pages, authentication, a database, and a basic backend, the next practical question is: **how do you charge for it**.

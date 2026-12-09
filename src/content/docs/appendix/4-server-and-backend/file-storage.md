@@ -1,5 +1,6 @@
 ---
 title: "An Introduction to File and Object Storage"
+description: "A user uploads an avatar, and you save it in the server's /uploads directory — then the server's disk fills up, or you add a second server and the user…"
 ---
 
 :::tip

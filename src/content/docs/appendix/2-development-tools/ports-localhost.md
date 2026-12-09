@@ -1,5 +1,6 @@
 ---
 title: "Principles of Ports and Localhost"
+description: "When you run npm run dev and the terminal shows http://localhost:5173, have you ever wondered: what is localhost? What does 5173 represent?"
 ---
 
 > 💡 **Learning Guide**: When you run `npm run dev` and the terminal shows `http://localhost:5173`, have you ever wondered: what is `localhost`? What does `5173` represent? Why do you sometimes get an `EADDRINUSE` error? This chapter will thoroughly explain these concepts you see every day in development but rarely dig into.

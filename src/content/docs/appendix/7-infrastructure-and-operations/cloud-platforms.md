@@ -1,5 +1,6 @@
 ---
 title: "Fundamentals of Cloud Platforms in Practice"
+description: "Cloud service providers are not \"websites for buying servers\" — they are \"infrastructure that provides computing power like utility companies.\""
 ---
 
 > **Learning Guide**: Cloud service providers are not "websites for buying servers" — they are "infrastructure that provides computing power like utility companies." This chapter revolves around one core question: **Starting from scratch, how do you understand and use cloud services?** We'll use real-world scenarios, vivid analogies, and hands-on steps to help you build a complete cognitive map of cloud services.

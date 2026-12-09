@@ -1,5 +1,6 @@
 ---
 title: "Principles of JavaScript"
+description: "By now you've learned HTML and CSS and can make decent-looking web pages."
 ---
 
 :::tip

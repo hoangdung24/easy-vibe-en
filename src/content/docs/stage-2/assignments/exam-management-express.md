@@ -1,5 +1,6 @@
 ---
 title: "Online Exam & Management System"
+description: "Build an online exam and management system with a multi-role design for students and admins, using Express and a real PRD."
 ---
 
 ## Overview

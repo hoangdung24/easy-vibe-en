@@ -1,5 +1,6 @@
 ---
 title: "An Introduction to Open-Source Collaboration"
+description: "Want to contribute to open source but don't know where to start?"
 ---
 
 :::tip

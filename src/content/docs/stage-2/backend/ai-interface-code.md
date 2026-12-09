@@ -1,5 +1,6 @@
 ---
 title: "Using LLMs to Write API Code and API Documentation"
+description: "deploy that service to a public server so your product can be accessed by real users"
 ---
 
 In the previous chapters, we learned how to use tools like Figma to create UI drafts, how to use AI to quickly generate static frontend pages, and how to use Supabase to build databases and basic authentication. That naturally leads to a new question: when someone clicks those lively buttons on the frontend, how does the data actually get stored in Supabase? And when we need more complex business logic such as concurrent payments, scheduled pushes, or sensitive data processing, is it still safe to let the frontend talk directly to the database?

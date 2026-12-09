@@ -1,5 +1,6 @@
 ---
 title: "Claude Code MCP Complete Guide"
+description: "Claude Code is Anthropic's official AI command-line tool, while MCP (Model Context Protocol) is the protocol that allows Claude Code to connect to…"
 ---
 
 ## What is Claude Code MCP?

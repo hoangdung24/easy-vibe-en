@@ -1,5 +1,6 @@
 ---
 title: "Principles of Search Engines"
+description: "You search for \"red dress\" on Taobao and find the most relevant results from billions of products in 0.1 seconds — how is this possible?"
 ---
 
 :::tip

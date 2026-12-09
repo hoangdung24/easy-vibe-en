@@ -1,5 +1,6 @@
 ---
 title: "Principles of Databases: Indexes, Transactions, and Query Optimization"
+description: "Why does your Excel query take 10 seconds, while Taobao's search takes only 0.01 seconds?"
 ---
 
 :::tip

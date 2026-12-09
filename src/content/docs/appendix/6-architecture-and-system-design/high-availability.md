@@ -1,5 +1,6 @@
 ---
 title: "Principles of High Availability and Disaster Recovery"
+description: "One minute of downtime can mean losses in the hundreds of thousands."
 ---
 
 :::tip

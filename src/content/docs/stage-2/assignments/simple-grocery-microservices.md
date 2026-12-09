@@ -1,5 +1,6 @@
 ---
 title: "Grocery E-Commerce Microservices System"
+description: "Build a grocery e-commerce microservices system split by business domain, unified through an API gateway."
 ---
 
 ## Overview

@@ -1,5 +1,6 @@
 ---
 title: "Introduction to Algorithms"
+description: "How do you solve problems efficiently? You may have encountered this frustration: for the same problem, someone's code finishes in seconds while another's…"
 ---
 
 :::tip

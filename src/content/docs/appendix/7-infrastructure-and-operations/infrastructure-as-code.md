@@ -1,5 +1,6 @@
 ---
 title: "Principles of Infrastructure as Code"
+description: "Have you ever experienced this nightmare: a production server goes down, but nobody remembers how it was originally configured?"
 ---
 
 :::tip

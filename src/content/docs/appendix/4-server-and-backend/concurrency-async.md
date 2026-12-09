@@ -1,5 +1,6 @@
 ---
 title: "Principles of Concurrency, Asynchrony, and Multithreading"
+description: "Concurrent programming is the \"Achilles' heel\" for many backend engineers — you get stumped in interviews, hit bugs in production, and have no clue where…"
 ---
 
 > 💡 **Learning Guide**: Concurrent programming is the "Achilles' heel" for many backend engineers — you get stumped in interviews, hit bugs in production, and have no clue where to start with performance tuning. This chapter revolves around one core question: **When 100,000 users hit your service simultaneously, will your code collapse?**

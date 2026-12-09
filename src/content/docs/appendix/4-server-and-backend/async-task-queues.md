@@ -1,5 +1,6 @@
 ---
 title: "Principles of Asynchronous Task Queues"
+description: "A user clicks \"Export Report\" and stares at a spinning loading animation for 30 seconds — is this reasonable?"
 ---
 
 :::tip

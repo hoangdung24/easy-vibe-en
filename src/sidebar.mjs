@@ -4,15 +4,15 @@ export const sidebar = [
     "label": "Vibe Stories",
     "items": [
       {
-        "label": "He Left a Five-Figure Monthly Salary to Help Rural School Kids \\\"Use AI to Block Flies",
+        "label": "He Left a Five-Figure Monthly Salary to Help Rural School Kids \"Use AI to Block Flies\"",
         "slug": "vibe-stories/story-1"
       },
       {
-        "label": "During Finals Week, I Secretly Built a \\\"Campus Xianyu\\\" with AI",
+        "label": "During Finals Week, I Secretly Built a \"Campus Xianyu\" with AI",
         "slug": "vibe-stories/story-2"
       },
       {
-        "label": "I Built Each Student a Tireless \\\"Straight-A Study Buddy",
+        "label": "I Built Each Student a Tireless \"Straight-A Study Buddy\"",
         "slug": "vibe-stories/story-3"
       },
       {
@@ -299,7 +299,7 @@ export const sidebar = [
         "slug": "stage-3/cross-platform/nft-minting"
       },
       {
-        "label": "How to Build a Local PWA App: Turn a Website into a \\\"Real App\\\"",
+        "label": "How to Build a Local PWA App: Turn a Website into a \"Real App\"",
         "slug": "stage-3/cross-platform/pwa-local-app"
       },
       {

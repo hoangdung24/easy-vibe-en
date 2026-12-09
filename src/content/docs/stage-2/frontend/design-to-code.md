@@ -1,5 +1,6 @@
 ---
 title: "From Design Prototype to Project Code"
+description: "How can you turn a prototype from a design tool into frontend code that actually runs in the browser?"
 ---
 
 :::tip

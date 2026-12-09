@@ -1,5 +1,6 @@
 ---
 title: "An Introduction to Technical Writing"
+description: "Does anyone read the documentation you write? Many developers think \"if the code works, that's enough — documentation can wait.\""
 ---
 
 :::tip

@@ -1,5 +1,6 @@
 ---
 title: "How to Build the Simplest WeChat Mini Program"
+description: "In this tutorial, we will complete a full closed loop: from an idea in your mind to a real mini program that can be searched and opened by QR code inside…"
 ---
 
 # 1. What WeChat Mini Programs and Mini Program Development Are

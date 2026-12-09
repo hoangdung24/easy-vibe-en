@@ -1,5 +1,6 @@
 ---
 title: "Computer System Overview: From Boot to Web Visit"
+description: "relay race — hardware powers up and wakes the firmware, the firmware finishes checking and passes the baton to the operating system, the OS prepares the…"
 ---
 
 :::tip

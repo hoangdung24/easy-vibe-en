@@ -1,5 +1,6 @@
 ---
 title: "Fundamentals of Regular Expressions"
+description: "Regular expressions use special symbols to describe text patterns: \\d means a digit, + means one or more, so \\d+ matches one or more digits."
 ---
 
 > 💡 **Learning Guide**: Regular expressions look like gibberish? They're actually just a mini "language for describing text patterns." This chapter takes you from zero to understanding the core ideas of regex, and teaches you to solve 80% of text search and validation problems with just a few key symbols.

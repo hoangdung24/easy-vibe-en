@@ -1,5 +1,6 @@
 ---
 title: "Type Systems: An Introduction"
+description: "Why does \"1\" + 1 produce \"11\" in JavaScript but throw an error in Python? Behind this is the type system at work."
 ---
 
 :::tip

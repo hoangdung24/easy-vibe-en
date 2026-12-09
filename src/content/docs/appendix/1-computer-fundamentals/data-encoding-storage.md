@@ -1,5 +1,6 @@
 ---
 title: "Data Representation Principles: Encoding, Storage, and Transmission"
+description: "Why did my received file turn into garbled text? Following this question, we'll thoroughly uncover the three foundational pillars of computing: encoding…"
 ---
 
 :::tip

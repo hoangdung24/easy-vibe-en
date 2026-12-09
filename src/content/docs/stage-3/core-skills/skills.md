@@ -1,5 +1,6 @@
 ---
 title: "Claude Code Skills Complete Guide"
+description: "Claude Code Skills is a feature that packages specialized knowledge, workflows, and best practices into reusable \"skill packs.\""
 ---
 
 ## Introduction to Skills

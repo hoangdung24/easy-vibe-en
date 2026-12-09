@@ -1,5 +1,6 @@
 ---
 title: "Principles of Backend Layered Architecture"
+description: "Core Question: As code grows more chaotic, how should you organize it to stay clear and understandable?"
 ---
 
 > **Core Question**: As code grows more chaotic, how should you organize it to stay clear and understandable?

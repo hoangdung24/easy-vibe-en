@@ -1,5 +1,6 @@
 ---
 title: "Spring Boot Movie Recommendation System"
+description: "Build a Spring Boot movie website with recommendations, focused on how user behavior drives recommendation results."
 ---
 
 ## Overview
