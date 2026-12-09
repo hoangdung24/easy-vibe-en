@@ -218,8 +218,19 @@ function main() {
 		}
 	}
 
-	// Copy image assets: root public (images, assets) and referenced zh-cn dirs.
-	copyTree(path.join(SRC_ROOT, 'public'), OUT_PUBLIC);
+	// Copy image assets: root public (images and referenced files). Skip files
+	// this repo owns itself, so a re-run does not clobber our robots.txt,
+	// sitemap, or the favicons copied from the happy-llm template.
+	const PUBLIC_SKIP = new Set([
+		'robots.txt',
+		'sitemap.xml',
+		'llms.txt',
+		'logo.png',
+		'hero-logo.png',
+		'style.css',
+		'assets',
+	]);
+	copyTree(path.join(SRC_ROOT, 'public'), OUT_PUBLIC, PUBLIC_SKIP);
 
 	const zhFiles = walk(path.join(SRC_ROOT, 'zh-cn')).filter((f) => !f.endsWith('.md'));
 	let copied = 0;
@@ -237,9 +248,10 @@ function main() {
 	fs.writeFileSync(path.join(root, 'scripts/.slugs.json'), JSON.stringify(slugs.sort(), null, 2));
 }
 
-function copyTree(src, dest) {
+function copyTree(src, dest, skip = new Set()) {
 	if (!fs.existsSync(src)) return;
 	for (const entry of fs.readdirSync(src, { withFileTypes: true })) {
+		if (skip.has(entry.name)) continue;
 		const s = path.join(src, entry.name);
 		const d = path.join(dest, entry.name);
 		if (entry.isDirectory()) copyTree(s, d);

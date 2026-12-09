@@ -1,11 +1,6 @@
-# robots.txt for Easy-Vibe
-# https://datawhalechina.github.io/easy-vibe
-
+# robots.txt for the Easy-Vibe English edition.
 User-agent: *
 Allow: /
+Disallow: /pagefind/
 
-# Sitemap location
-Sitemap: https://datawhalechina.github.io/easy-vibe/sitemap.xml
-
-# Crawl-delay for polite crawling
-Crawl-delay: 1
+Sitemap: https://easy-vibe-en.hoangdung24.workers.dev/sitemap-index.xml
